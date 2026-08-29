@@ -86,3 +86,7 @@ Updates werden angeboten, aber nicht während einer laufenden Bestimmungsrunde a
 - `e2e/`: mobile End-to-End- und Offline-Prüfung
 
 Die App speichert keine Runde, sendet keine Nutzungsdaten und benötigt zur Laufzeit kein Backend.
+
+## Lizenz
+
+Der selbst entwickelte Programmcode steht unter der [MIT-Lizenz](LICENSE). Fischbilder und wissenschaftliche Quellen können abweichenden Bedingungen unterliegen; Einzelheiten und Bildnachweise stehen in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), `src/data/images.json` und [DATA_SOURCES.md](DATA_SOURCES.md).

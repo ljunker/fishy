@@ -12,6 +12,13 @@ vi.mock('virtual:pwa-register/react', () => ({
 }));
 
 describe('Fishinator-Oberfläche', () => {
+  it('zeigt die reduzierte fishy-Wortmarke ohne Artenplakette', () => {
+    render(<App/>);
+
+    expect(screen.getByRole('link', {name: /fishy – Startseite/i})).toHaveTextContent('fishy');
+    expect(screen.queryByText(/Arten im GfI-Schlüssel/i)).not.toBeInTheDocument();
+  });
+
   it('startet eine Runde und zeigt den Fortschritt', () => {
     render(<App/>);
     fireEvent.click(screen.getByRole('button', {name: /Bestimmung starten/i}));

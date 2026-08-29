@@ -64,15 +64,14 @@ function UpdatePrompt({canReload}: { canReload: boolean }) {
   );
 }
 
-function AppHeader({fishCount}: { fishCount: number }) {
+function AppHeader() {
   return (
       <header className="app-header">
-        <a className="wordmark" href="./" aria-label="Fishinator Deutschland – Startseite">
+        <a className="wordmark" href="./" aria-label="fishy – Startseite">
           <span className="brand-dot" aria-hidden="true"/>
-          <span>Fishinator</span>
+          <span>fishy</span>
           <small>Deutschland</small>
         </a>
-        <span className="local-badge">{fishCount} Arten im GfI-Schlüssel</span>
       </header>
   );
 }
@@ -277,7 +276,7 @@ function FishinatorExperience({data}: { data: FishinatorData }) {
 
   return (
       <main className="app-shell">
-        <AppHeader fishCount={data.fish.length}/>
+        <AppHeader/>
         <div className="content-wrap">
           {snapshot.phase === 'idle' ? (
               <StartScreen

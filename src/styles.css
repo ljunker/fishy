@@ -78,7 +78,7 @@ button {
   min-height: 84px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
   gap: 16px;
 }
 
@@ -112,16 +112,6 @@ button {
   border-right-color: transparent;
   border-radius: 50%;
   transform: rotate(-18deg);
-}
-
-.local-badge {
-  padding: 8px 12px;
-  border: 1px solid rgb(203 232 232 / 16%);
-  border-radius: 999px;
-  color: #b7d1d3;
-  font-size: .72rem;
-  font-weight: 700;
-  letter-spacing: .04em;
 }
 
 .content-wrap {
@@ -574,10 +564,6 @@ a:focus-visible {
 @media (max-width: 620px) {
   .app-header {
     min-height: 70px;
-  }
-
-  .local-badge {
-    display: none;
   }
 
   .content-wrap {
