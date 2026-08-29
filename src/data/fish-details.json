@@ -6,6 +6,9 @@
       "kein Kiemendeckel; mehrere einzelne Kiemenöffnungen",
       "Mundscheibe ohne viele kreisförmig angeordnete Zähne",
       "mehrere Reihen exolateraler Zähne"
+    ],
+    "gfiStatuses": [
+      "sehr selten"
     ]
   },
   {
@@ -16,6 +19,9 @@
       "Mundscheibe ohne viele kreisförmig angeordnete Zähne",
       "nur eine Reihe exolateraler Zähne",
       "adult eher in Flüssen und bis etwa 45 cm lang"
+    ],
+    "gfiStatuses": [
+      "sehr selten"
     ]
   },
   {
@@ -26,6 +32,9 @@
       "Mundscheibe ohne viele kreisförmig angeordnete Zähne",
       "nur eine Reihe exolateraler Zähne",
       "adult eher in Bächen oder kleinen Flüssen und bis etwa 19 cm lang"
+    ],
+    "gfiStatuses": [
+      "mäßig häufig"
     ]
   },
   {
@@ -34,6 +43,9 @@
     "characteristics": [
       "kein Kiemendeckel; mehrere einzelne Kiemenöffnungen",
       "viele Zähne in Kreisformation auf der Mundscheibe"
+    ],
+    "gfiStatuses": [
+      "sehr selten"
     ]
   },
   {
@@ -44,6 +56,9 @@
       "heterocerke Schwanzflosse",
       "ungefranste Barteln",
       "fächerförmige Kiemenreusendornen"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch"
     ]
   },
   {
@@ -55,6 +70,9 @@
       "ungefranste Barteln",
       "stabförmige Kiemenreusendornen",
       "Fontanelle am Schädeldach vorhanden"
+    ],
+    "gfiStatuses": [
+      "ausgestorben"
     ]
   },
   {
@@ -64,6 +82,9 @@
       "geschlossener Kiemendeckel vorhanden",
       "heterocerke Schwanzflosse",
       "deutlich gefranste Barteln"
+    ],
+    "gfiStatuses": [
+      "extrem selten"
     ]
   },
   {
@@ -75,6 +96,9 @@
       "ungefranste Barteln",
       "stabförmige Kiemenreusendornen",
       "keine Fontanelle am Schädeldach"
+    ],
+    "gfiStatuses": [
+      "ausgestorben"
     ]
   },
   {
@@ -97,6 +121,9 @@
       "Seitenlinie fehlt; Bauchflossen können verwachsen oder getrennt sein",
       "Bauchflossen voneinander getrennt",
       "mehr als 90 dünne, die Kiemenfilamente überragende Reusendornen"
+    ],
+    "gfiStatuses": [
+      "extrem selten"
     ],
     "ambiguityNote": "Nach dem GfI-Schlüssel ist die Anzahl der Kiemenreusendornen das einzige sichere Merkmal zur Unterscheidung von Maifisch (Alosa alosa) und Finte (Alosa fallax). Gezählt werden die Kiemenreusendornen am ersten Kiemenbogen. Die Anzahl schwarzer Flecken auf der Körperseite ist dagegen variabel und eignet sich nicht zur sicheren Trennung (Taillebois et al. 2020)."
   },
@@ -121,6 +148,10 @@
       "Barteln vorhanden",
       "dunkel gefärbter Rücken und dunkle Seiten",
       "nicht stark gesägter Brustflossenstachel und oft einfarbig dunkler Körper"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch",
+      "sehr selten"
     ]
   },
   {
@@ -133,6 +164,10 @@
       "Barteln vorhanden",
       "dunkel gefärbter Rücken und dunkle Seiten",
       "stark gesägter Brustflossenstachel und oft marmorierter Körper"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch",
+      "sehr selten"
     ]
   },
   {
@@ -145,6 +180,9 @@
       "Fettflosse vorhanden",
       "Barteln vorhanden",
       "hellbrauner Körper mit länglichen braunen Flecken"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch"
     ]
   },
   {
@@ -157,6 +195,9 @@
       "Fettflosse vorhanden",
       "keine Barteln",
       "sehr große, kopflange Rückenflosse"
+    ],
+    "gfiStatuses": [
+      "selten"
     ]
   },
   {
@@ -167,6 +208,9 @@
       "großes Maul mit gut erkennbaren Zähnen",
       "schlanker, silbriger und leicht durchscheinender Körper",
       "tief gegabelte Schwanzflosse"
+    ],
+    "gfiStatuses": [
+      "selten"
     ]
   },
   {
@@ -179,6 +223,9 @@
       "auffälliges seitliches Punkt-, Fleck- oder Streifenmuster",
       "elliptische, wenig überlappende Seitenlinienschuppen",
       "schwarze fast runde Punkte und abgeflachte Kopf- und Körperform"
+    ],
+    "gfiStatuses": [
+      "sehr selten"
     ]
   },
   {
@@ -191,6 +238,10 @@
       "auffälliges seitliches Punkt-, Fleck- oder Streifenmuster",
       "nahezu runde, überlappende Seitenlinienschuppen",
       "viele schwarze Punkte auf der Schwanzflosse"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch",
+      "sehr selten"
     ]
   },
   {
@@ -203,6 +254,9 @@
       "nahezu runde, überlappende Seitenlinienschuppen",
       "keine oder nur wenige schwarze Punkte auf der Schwanzflosse",
       "kürzere Maulspalte, schlanker Schwanzstiel und stärker eingebuchtete Schwanzflosse"
+    ],
+    "gfiStatuses": [
+      "extrem selten"
     ]
   },
   {
@@ -215,6 +269,9 @@
       "nahezu runde, überlappende Seitenlinienschuppen",
       "keine oder nur wenige schwarze Punkte auf der Schwanzflosse",
       "längere Maulspalte, dickerer Schwanzstiel und fast gerade Schwanzflosse"
+    ],
+    "gfiStatuses": [
+      "mäßig häufig"
     ]
   },
   {
@@ -227,6 +284,9 @@
       "Punkte überwiegend blass oder rot und Kopf nicht abgeflacht",
       "Unterkiefer im Oberkiefer eingeschlossen; Endemit aus Ammer- oder Bodensee",
       "Ammersee-Endemit mit hyalin-weißen Flossenrändern"
+    ],
+    "gfiStatuses": [
+      "extrem selten"
     ]
   },
   {
@@ -239,6 +299,10 @@
       "Punkte überwiegend blass oder rot und Kopf nicht abgeflacht",
       "Unterkiefer nicht vollständig eingeschlossen; kein Ammer-/Bodensee-Endemit",
       "Kiefer reicht weit hinter das Auge"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch",
+      "sehr selten"
     ]
   },
   {
@@ -251,6 +315,9 @@
       "Punkte überwiegend blass oder rot und Kopf nicht abgeflacht",
       "Unterkiefer im Oberkiefer eingeschlossen; Endemit aus Ammer- oder Bodensee",
       "Bodensee-Endemit mit bräunlichen bis rötlichen Flossen ohne weiße Ränder"
+    ],
+    "gfiStatuses": [
+      "extrem selten"
     ]
   },
   {
@@ -263,6 +330,9 @@
       "Punkte überwiegend blass oder rot und Kopf nicht abgeflacht",
       "Unterkiefer nicht vollständig eingeschlossen; kein Ammer-/Bodensee-Endemit",
       "Kiefer reicht nur kurz hinter das Auge"
+    ],
+    "gfiStatuses": [
+      "sehr selten"
     ]
   },
   {
@@ -275,6 +345,9 @@
       "kein auffälliges seitliches Muster",
       "oberständiges Maul",
       "Herbst-/Frühwinterlaicher mit 76–88 Seitenlinienschuppen"
+    ],
+    "gfiStatuses": [
+      "sehr selten"
     ]
   },
   {
@@ -287,6 +360,9 @@
       "endständiges oder unterständiges Maul",
       "endemisch im Bodensee",
       "18–27 Kiemenreusendornen"
+    ],
+    "gfiStatuses": [
+      "extrem selten"
     ]
   },
   {
@@ -299,6 +375,9 @@
       "endständiges oder unterständiges Maul",
       "kein Bodensee-Endemit",
       "Ammersee-Endemit mit 21–24 Kiemenreusendornen"
+    ],
+    "gfiStatuses": [
+      "extrem selten"
     ]
   },
   {
@@ -311,6 +390,9 @@
       "oberständiges Maul",
       "andere Kombination aus Laichzeit, Schuppen und Körpermaßen",
       "69–77 Seitenlinienschuppen und Kopfweite 8,2–9,7 % der Standardlänge"
+    ],
+    "gfiStatuses": [
+      "extrem selten"
     ]
   },
   {
@@ -323,6 +405,9 @@
       "kein Bodensee-Endemit",
       "andere Verbreitung oder Reusendornenzahl",
       "Chiemsee-Endemit mit 26–28 Kiemenreusendornen"
+    ],
+    "gfiStatuses": [
+      "extrem selten"
     ]
   },
   {
@@ -335,6 +420,9 @@
       "andere Verbreitung oder Reusendornenzahl",
       "andere Verbreitung oder Reusendornenzahl",
       "Drewitzer See, 22–27 Kiemenreusendornen, Schnauze kaum verlängert"
+    ],
+    "gfiStatuses": [
+      "extrem selten"
     ]
   },
   {
@@ -347,6 +435,9 @@
       "oberständiges Maul",
       "andere Kombination aus Laichzeit, Schuppen und Körpermaßen",
       "72–82 Seitenlinienschuppen und Kopfweite 7,1–8,3 % der Standardlänge"
+    ],
+    "gfiStatuses": [
+      "extrem selten"
     ]
   },
   {
@@ -359,6 +450,9 @@
       "mehr als 29 Kiemenreusendornen",
       "normalerweise weniger als 49 Kiemenreusendornen",
       "31–49 Kiemenreusendornen, brauner Rücken, helle bis rötliche Flossen"
+    ],
+    "gfiStatuses": [
+      "sehr selten"
     ]
   },
   {
@@ -371,6 +465,9 @@
       "andere Verbreitung oder Reusendornenzahl",
       "andere Kombination aus Vorkommen, Reusendornen und Schnauze",
       "lange nasenartige Schnauze und unterständiges Maul"
+    ],
+    "gfiStatuses": [
+      "sehr selten"
     ]
   },
   {
@@ -383,6 +480,10 @@
       "andere Kombination aus Vorkommen, Reusendornen und Schnauze",
       "Schnauze nicht nasenartig",
       "30–45 Kiemenreusendornen"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch",
+      "sehr selten"
     ]
   },
   {
@@ -395,6 +496,9 @@
       "endemisch im Bodensee",
       "mehr als 29 Kiemenreusendornen",
       "normalerweise mehr als 49 Kiemenreusendornen"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch"
     ]
   },
   {
@@ -407,6 +511,9 @@
       "mehr als 29 Kiemenreusendornen",
       "normalerweise weniger als 49 Kiemenreusendornen",
       "29–46 Kiemenreusendornen, blauer Rücken, graue bis schwarze Flossen"
+    ],
+    "gfiStatuses": [
+      "sehr selten"
     ]
   },
   {
@@ -419,6 +526,9 @@
       "andere Kombination aus Vorkommen, Reusendornen und Schnauze",
       "Schnauze nicht nasenartig",
       "21–32 Kiemenreusendornen"
+    ],
+    "gfiStatuses": [
+      "unbekannt"
     ]
   },
   {
@@ -429,6 +539,9 @@
       "harte Knochenplatten an den Körperseiten",
       "schmaler Schwanzstiel",
       "kleines, leicht oberständiges Maul"
+    ],
+    "gfiStatuses": [
+      "mäßig häufig"
     ]
   },
   {
@@ -441,6 +554,9 @@
       "keine Fettflosse",
       "freie Einzelstacheln vor der Rückenflosse",
       "sieben bis elf freie Stacheln vor der Rückenflosse"
+    ],
+    "gfiStatuses": [
+      "selten"
     ]
   },
   {
@@ -461,6 +577,9 @@
       "zwei Rückenflossen; die zweite ist sehr lang",
       "braun-gelblich marmorierter, langgestreckter Körper",
       "abgerundete Schwanzflosse und sehr kleine Schuppen"
+    ],
+    "gfiStatuses": [
+      "selten"
     ]
   },
   {
@@ -473,6 +592,10 @@
       "Bauchflossen zu einem Saugorgan verwachsen",
       "8–10½ verzweigte Strahlen und nicht hervorstehende Nasenöffnungen",
       "andere Schuppenzahl oder anderer Lebensraum"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch",
+      "extrem selten"
     ]
   },
   {
@@ -495,6 +618,9 @@
       "Nasenöffnungen ragen nicht über die Oberlippe",
       "erster und vorletzter Strahl der zweiten Rückenflosse ähnlich lang",
       "unbeschuppte Nackenmittellinie mit diagonalen Seitenstreifen"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch"
     ]
   },
   {
@@ -507,6 +633,10 @@
       "mehr Rückenflossenstrahlen oder röhrenförmig hervorstehende Nasenöffnungen",
       "Nasenöffnungen ragen nicht über die Oberlippe",
       "erster Strahl der zweiten Rückenflosse etwa doppelt so lang wie der vorletzte"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch",
+      "sehr selten"
     ]
   },
   {
@@ -517,6 +647,10 @@
       "breiter Kopf mit großen, hoch sitzenden Augen",
       "schwarzer Fleck am hinteren Teil der ersten Rückenflosse",
       "braun bis grau marmorierter Körper mit zwei Rückenflossen"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch",
+      "mäßig häufig"
     ]
   },
   {
@@ -529,6 +663,10 @@
       "erster und vorletzter Strahl der zweiten Rückenflosse ähnlich lang",
       "beschuppte Nackenmittellinie ohne diagonales Seitenstreifenmuster",
       "eckiges Frenum, kein schwarzer Rückenflossenfleck und spitzerer Kopf"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch",
+      "sehr selten"
     ]
   },
   {
@@ -541,6 +679,10 @@
       "Bauchflossen zu einem Saugorgan verwachsen",
       "mehr Rückenflossenstrahlen oder röhrenförmig hervorstehende Nasenöffnungen",
       "röhrenförmige Nasenöffnungen über der Oberlippe"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch",
+      "sehr selten"
     ]
   },
   {
@@ -565,6 +707,9 @@
       "kein oder nur unter den Brustflossen vorhandenes „Prickling“",
       "vollständige Seitenlinie",
       "erhöhte erste Rückenflosse mit rundem Rand"
+    ],
+    "gfiStatuses": [
+      "mäßig häufig"
     ]
   },
   {
@@ -577,6 +722,9 @@
       "keine kinnständige Bartel",
       "Schuppen fehlen",
       "Querfurche zwischen den Nasenöffnungen"
+    ],
+    "gfiStatuses": [
+      "sehr selten"
     ]
   },
   {
@@ -589,6 +737,9 @@
       "Schuppen fehlen",
       "keine Querfurche zwischen den Nasenöffnungen",
       "raue Haut durch feines „Prickling“"
+    ],
+    "gfiStatuses": [
+      "sehr selten"
     ]
   },
   {
@@ -601,6 +752,9 @@
       "kein oder nur unter den Brustflossen vorhandenes „Prickling“",
       "vollständige Seitenlinie",
       "niedrige erste Rückenflosse mit geradem bis leicht gerundetem Rand"
+    ],
+    "gfiStatuses": [
+      "selten"
     ]
   },
   {
@@ -613,6 +767,9 @@
       "keine kinnständige Bartel",
       "Schuppen vorhanden",
       "erste Rückenflosse ohne Stachelstrahlen"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch"
     ]
   },
   {
@@ -625,6 +782,9 @@
       "keine solchen Seitenstreifen",
       "steiler Nacken und wenige große Flecken",
       "Vorkommen im Ammersee"
+    ],
+    "gfiStatuses": [
+      "extrem selten"
     ]
   },
   {
@@ -637,6 +797,9 @@
       "keine solchen Seitenstreifen",
       "steiler Nacken und wenige große Flecken",
       "Vorkommen im Donaueinzugsgebiet"
+    ],
+    "gfiStatuses": [
+      "sehr selten"
     ]
   },
   {
@@ -647,6 +810,9 @@
       "unregelmäßige dunkle Flecken auf Körper und Flossen",
       "stumpfer Kopf mit relativ kleinem Maul",
       "keine klaren, breiten Querbänder wie beim Flussbarsch"
+    ],
+    "gfiStatuses": [
+      "mäßig häufig"
     ]
   },
   {
@@ -659,6 +825,9 @@
       "ein bis zwei Stachelstrahlen in der Afterflosse",
       "eine zusammenhängende, zweiteilige Rückenflosse",
       "etwa drei unterbrochene dunkle Seitenstreifen"
+    ],
+    "gfiStatuses": [
+      "sehr selten"
     ]
   },
   {
@@ -669,6 +838,9 @@
       "zwei klar getrennte Rückenflossen; die vordere mit Stachelstrahlen",
       "schwarzer Fleck am hinteren Ende der ersten Rückenflosse",
       "Bauch-, After- und Schwanzflossen häufig orange bis rot"
+    ],
+    "gfiStatuses": [
+      "sehr häufig"
     ]
   },
   {
@@ -679,6 +851,9 @@
       "zwei getrennte Rückenflossen; die erste mit kräftigen Stachelstrahlen",
       "großes Maul mit auffälligen Fangzähnen",
       "meist verwaschene dunkle Querbänder auf den Flanken"
+    ],
+    "gfiStatuses": [
+      "mäßig häufig"
     ]
   },
   {
@@ -691,6 +866,10 @@
       "kein schwarzer Fleck in der ersten Rückenflosse",
       "endständiges Maul",
       "keine großen Eckzähne"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch",
+      "sehr selten"
     ]
   },
   {
@@ -703,6 +882,9 @@
       "kein schwarzer Fleck in der ersten Rückenflosse",
       "unterständiges Maul",
       "weniger als elf Stachelstrahlen in der ersten Rückenflosse"
+    ],
+    "gfiStatuses": [
+      "sehr selten"
     ]
   },
   {
@@ -715,6 +897,9 @@
       "kein schwarzer Fleck in der ersten Rückenflosse",
       "unterständiges Maul",
       "mehr als zwölf Stachelstrahlen in der ersten Rückenflosse"
+    ],
+    "gfiStatuses": [
+      "sehr selten"
     ]
   },
   {
@@ -727,6 +912,9 @@
       "erste Rückenflosse mit Stachelstrahlen",
       "drei bis vier Stachelstrahlen in der Afterflosse",
       "ungeteilte Rückenflosse, kurzer Kopf und hochrückiger Körper"
+    ],
+    "gfiStatuses": [
+      "selten"
     ]
   },
   {
@@ -739,6 +927,9 @@
       "erste Rückenflosse mit Stachelstrahlen",
       "drei bis vier Stachelstrahlen in der Afterflosse",
       "fast zweigeteilte Rückenflosse, großer Kopf, gestreckter Körper"
+    ],
+    "gfiStatuses": [
+      "extrem selten"
     ]
   },
   {
@@ -749,6 +940,9 @@
       "zwei lange Oberkieferbarteln und vier kürzere Unterkieferbarteln",
       "vollständig schuppenlose Haut",
       "sehr lange Afterflosse und auffällig kleine Rückenflosse"
+    ],
+    "gfiStatuses": [
+      "selten"
     ]
   },
   {
@@ -759,6 +953,9 @@
       "zahlreiche scharfe Zähne im großen Maul",
       "Rücken- und Afterflosse weit hinten, fast gegenüberliegend",
       "olivgrüne Flanken mit hellen Flecken oder Marmorierung"
+    ],
+    "gfiStatuses": [
+      "häufig"
     ]
   },
   {
@@ -771,6 +968,10 @@
       "Barteln fehlen oder sind kürzer als der Kopf",
       "anders geformtes Maul",
       "mittige Bauchflossen, Rückenflosse über Afterflosse, konvexe Schwanzflosse"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch",
+      "sehr selten"
     ]
   },
   {
@@ -783,6 +984,10 @@
       "null bis zwei kurze bartelähnliche Auswüchse an der Unterlippe",
       "ein dorsaler und vier seitliche Längsbereiche",
       "zwei schwarze Punkte an der Schwanzflossenbasis"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch",
+      "extrem selten"
     ]
   },
   {
@@ -795,6 +1000,9 @@
       "ein dorsaler und vier seitliche Längsbereiche",
       "keine zwei schwarzen Punkte an der Schwanzflossenbasis",
       "Schwanzflossenpunkt meist mindestens augengroß"
+    ],
+    "gfiStatuses": [
+      "sehr selten"
     ]
   },
   {
@@ -805,6 +1013,9 @@
       "drei Bartelpaare um das unterständige Maul",
       "kleiner zweispitziger Dorn unter jedem Auge",
       "sehr kleine Schuppen und abgerundete Schwanzflosse"
+    ],
+    "gfiStatuses": [
+      "selten"
     ]
   },
   {
@@ -817,6 +1028,10 @@
       "diese Streifenkombination fehlt",
       "schwarzer Punkt an oberer Schwanzflossenbasis; lamina circularis rund",
       "Schwanzstiel- und Flossenabstände entsprechend dem Ostasiatischen Schlammpeitzger"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch",
+      "sehr selten"
     ]
   },
   {
@@ -829,6 +1044,10 @@
       "diese Streifenkombination fehlt",
       "schwarzer Punkt an oberer Schwanzflossenbasis; lamina circularis rund",
       "Schwanzstiel- und Flossenabstände entsprechend dem Nordchinesischen Schlammpeitzger"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch",
+      "sehr selten"
     ]
   },
   {
@@ -841,6 +1060,9 @@
       "Punkte, Längsbereiche oder Längsstreifen an der Seite",
       "vier lange bartelähnliche Auswüchse an der Unterlippe",
       "breiter Augen-Schwanz-Streifen plus schmaler unterer Streifen"
+    ],
+    "gfiStatuses": [
+      "selten"
     ]
   },
   {
@@ -853,6 +1075,9 @@
       "vier lange bartelähnliche Auswüchse an der Unterlippe",
       "diese Streifenkombination fehlt",
       "schwarzer Punkt normalerweise fehlend; lamina circularis zapfenförmig"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch"
     ]
   },
   {
@@ -865,6 +1090,9 @@
       "null bis zwei kurze bartelähnliche Auswüchse an der Unterlippe",
       "andersartiges Seitenmuster",
       "keine schwarze Pigmentierung zwischen den Seitenflecken"
+    ],
+    "gfiStatuses": [
+      "extrem selten"
     ]
   },
   {
@@ -877,6 +1105,9 @@
       "null bis zwei kurze bartelähnliche Auswüchse an der Unterlippe",
       "andersartiges Seitenmuster",
       "meist schwarze Pigmentierung zwischen den Seitenflecken"
+    ],
+    "gfiStatuses": [
+      "extrem selten"
     ]
   },
   {
@@ -889,6 +1120,9 @@
       "diese Flossenanordnung fehlt",
       "sechs oder mehr Barteln",
       "andersartiges, marmoriertes Seitenmuster"
+    ],
+    "gfiStatuses": [
+      "häufig"
     ]
   },
   {
@@ -901,6 +1135,9 @@
       "zwei Bartelpaare oder charakteristische Karpfenfisch-Flossenstrahlen",
       "zwei Bartelpaare",
       "etwa 8½ verzweigte Rückenflossenstrahlen"
+    ],
+    "gfiStatuses": [
+      "mäßig häufig"
     ]
   },
   {
@@ -913,6 +1150,10 @@
       "zwei Bartelpaare oder charakteristische Karpfenfisch-Flossenstrahlen",
       "keine Barteln",
       "gerade bis konkave Rückenflosse, kräftiger gesägter Strahl und schwärzliches Bauchfell"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch",
+      "mäßig häufig"
     ]
   },
   {
@@ -923,6 +1164,9 @@
       "keine Barteln an den Mundwinkeln",
       "lange, nach außen gewölbte Rückenflosse",
       "Schwanzflosse nur schwach eingebuchtet; Schwanzstiel oft mit dunklem Fleck"
+    ],
+    "gfiStatuses": [
+      "selten"
     ]
   },
   {
@@ -933,6 +1177,10 @@
       "keine Barteln",
       "lange Rückenflosse mit kräftigem, gesägtem Hartstrahl",
       "Schwanzflosse deutlicher eingebuchtet als bei der Karausche"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch",
+      "unbekannt"
     ]
   },
   {
@@ -955,6 +1203,9 @@
       "lange Rückenflosse mit kräftigem erstem Strahl",
       "große Schuppen bei der vollständig beschuppten Wild- und Schuppenform",
       "dickes, vorstülpbares und leicht unterständiges Maul"
+    ],
+    "gfiStatuses": [
+      "selten"
     ]
   },
   {
@@ -965,6 +1216,9 @@
       "orange-rote Iris",
       "je ein kurzer Bartfaden an den Mundwinkeln",
       "abgerundete Flossen und kräftiger Schwanzstiel"
+    ],
+    "gfiStatuses": [
+      "mäßig häufig"
     ]
   },
   {
@@ -975,6 +1229,9 @@
       "unterständiges Maul und abgeflachte Bauchseite",
       "Reihe dunkler Flecken entlang der Flanken",
       "relativ große Schuppen und kräftige Brustflossen"
+    ],
+    "gfiStatuses": [
+      "häufig"
     ]
   },
   {
@@ -987,6 +1244,10 @@
       "genau ein Bartelpaar",
       "39–44 Seitenlinienschuppen, braungraue Färbung und langgestreckter Körper",
       "keine Barteln und oberständiges Maul"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch",
+      "selten"
     ]
   },
   {
@@ -999,6 +1260,9 @@
       "relativ tiefer Schwanzstiel",
       "keine Epithelkämme auf dorsalen Schuppen",
       "Rhein-, Elbe- oder Odergebiet; After eher nahe der Bauchflossenbasis"
+    ],
+    "gfiStatuses": [
+      "sehr selten"
     ]
   },
   {
@@ -1011,6 +1275,9 @@
       "ein Bartelpaar und unterständiges Maul",
       "relativ tiefer Schwanzstiel",
       "Epithelkämme auf dorsalen Schuppen"
+    ],
+    "gfiStatuses": [
+      "extrem selten"
     ]
   },
   {
@@ -1023,6 +1290,9 @@
       "relativ tiefer Schwanzstiel",
       "keine Epithelkämme auf dorsalen Schuppen",
       "Donaueinzugsgebiet; After eher mittig"
+    ],
+    "gfiStatuses": [
+      "selten"
     ]
   },
   {
@@ -1033,6 +1303,9 @@
       "blaugrüner dunkler Längsstreifen am Schwanzstiel",
       "relativ große Schuppen",
       "kleines endständiges Maul ohne Barteln"
+    ],
+    "gfiStatuses": [
+      "mäßig häufig"
     ]
   },
   {
@@ -1045,6 +1318,9 @@
       "kein bläulich-graues Längsband auf dem Schwanzstiel",
       "tief oder mittig liegende, relativ kleine Augen",
       "40–45 große Seitenlinienschuppen"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch"
     ]
   },
   {
@@ -1057,6 +1333,9 @@
       "tief oder mittig liegende, relativ kleine Augen",
       "91–124 kleine Seitenlinienschuppen",
       "kürzere Brustflossen und kielförmige vordere Bauchkante"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch"
     ]
   },
   {
@@ -1069,6 +1348,9 @@
       "tief oder mittig liegende, relativ kleine Augen",
       "91–124 kleine Seitenlinienschuppen",
       "lange Brustflossen und abgerundete vordere Bauchkante"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch"
     ]
   },
   {
@@ -1079,6 +1361,9 @@
       "kleines unterständiges und vorstülpbares Maul",
       "auffällig lange Afterflosse",
       "unbeschuppte Bauchkante zwischen Bauch- und Afterflossen"
+    ],
+    "gfiStatuses": [
+      "häufig"
     ]
   },
   {
@@ -1091,6 +1376,9 @@
       "kein Unterkieferhöcker und kürzere Maulspalte",
       "kein dunkler nasenartiger Schnauzenfortsatz",
       "schwarz pigmentierte Seitenlinie, dunkler Seitenstreifen und rötliche Flossenansätze"
+    ],
+    "gfiStatuses": [
+      "selten"
     ]
   },
   {
@@ -1101,6 +1389,9 @@
       "deutlich oberständiges Maul",
       "lange Afterflosse und scharfe, unbeschuppte Bauchkante",
       "tief gegabelte Schwanzflosse; Schuppen lösen sich leicht"
+    ],
+    "gfiStatuses": [
+      "mäßig häufig"
     ]
   },
   {
@@ -1113,6 +1404,9 @@
       "diese Pigment- und Flossenkombination fehlt",
       "andere Kombination aus Körperform, Flossenfarbe und Strahlenzahl",
       "15–17½ verzweigte Afterflossenstrahlen"
+    ],
+    "gfiStatuses": [
+      "sehr selten"
     ]
   },
   {
@@ -1125,6 +1419,9 @@
       "23–48½ verzweigte Afterflossenstrahlen",
       "33–48½ verzweigte Afterflossenstrahlen und nicht vorstülpbares Maul",
       "endständiges bis leicht oberständiges Maul"
+    ],
+    "gfiStatuses": [
+      "sehr selten"
     ]
   },
   {
@@ -1137,6 +1434,9 @@
       "23–48½ verzweigte Afterflossenstrahlen",
       "33–48½ verzweigte Afterflossenstrahlen und nicht vorstülpbares Maul",
       "leicht unterständiges Maul"
+    ],
+    "gfiStatuses": [
+      "sehr selten"
     ]
   },
   {
@@ -1147,6 +1447,9 @@
       "relativ große Schuppen und großes Auge",
       "Brust- und Bauchflossen am Ansatz häufig rötlich",
       "lange Afterflosse und schuppenfreie Bauchkante"
+    ],
+    "gfiStatuses": [
+      "mäßig häufig"
     ]
   },
   {
@@ -1159,6 +1462,9 @@
       "mittig oder hoch liegende, relativ große Augen",
       "gerade, leicht gebogene, unvollständige oder fehlende Seitenlinie",
       "gerades Maul, scharfkantig verhornte Unterlippe und nasenartige Schnauze"
+    ],
+    "gfiStatuses": [
+      "selten"
     ]
   },
   {
@@ -1169,6 +1475,9 @@
       "oberständiges Maul",
       "dunkelblauer Längsstreifen auf der Körperseite",
       "unvollständige, nur vorn erkennbare Seitenlinie"
+    ],
+    "gfiStatuses": [
+      "mäßig häufig"
     ]
   },
   {
@@ -1179,6 +1488,9 @@
       "großes endständiges Maul ohne sichtbare Zähne",
       "Unterkiefer ragt vor und greift in eine Kerbe des Oberkiefers",
       "tief gegabelte Schwanzflosse"
+    ],
+    "gfiStatuses": [
+      "selten"
     ]
   },
   {
@@ -1189,6 +1501,9 @@
       "kleines endständiges Maul",
       "silbrige bis goldene Flanken",
       "Bauch- und Afterflossen häufig orange bis rot"
+    ],
+    "gfiStatuses": [
+      "mäßig häufig"
     ]
   },
   {
@@ -1201,6 +1516,9 @@
       "meist hochrückiger, seitlich abgeflachter Körper mit 41–60 Seitenlinienschuppen",
       "leicht unterständiges Maul",
       "8–10½ verzweigte Afterflossenstrahlen"
+    ],
+    "gfiStatuses": [
+      "häufig"
     ]
   },
   {
@@ -1213,6 +1531,9 @@
       "kein bläulich-graues Längsband auf dem Schwanzstiel",
       "mittig oder hoch liegende, relativ große Augen",
       "vollständige, auffällig gewellte Seitenlinie"
+    ],
+    "gfiStatuses": [
+      "extrem selten"
     ]
   },
   {
@@ -1249,6 +1570,9 @@
       "konvexer bis gerader Afterflossenrand",
       "letzter einfacher Rückenflossenstrahl etwa so lang wie der erste gegabelte",
       "kleine Schuppen und weit hinten beginnende Rückenflosse"
+    ],
+    "gfiStatuses": [
+      "mäßig häufig"
     ]
   },
   {
@@ -1261,6 +1585,9 @@
       "konvexer bis gerader Afterflossenrand",
       "letzter einfacher Rückenflossenstrahl etwa so lang wie der erste gegabelte",
       "kleine Schuppen und weit hinten beginnende Rückenflosse"
+    ],
+    "gfiStatuses": [
+      "selten"
     ]
   },
   {
@@ -1273,6 +1600,9 @@
       "endständiges oder unterständiges Maul",
       "konvexer bis gerader Afterflossenrand",
       "verlängerter, gesägter letzter einfacher Rückenflossenstrahl"
+    ],
+    "gfiStatuses": [
+      "nichtheimisch"
     ]
   },
   {
@@ -1285,6 +1615,9 @@
       "konkaver Afterflossenrand",
       "keine orange Pigmentierung; Mittelstreifen fehlt oder ist blass",
       "langgestreckter, fast runder Körper mit 62–67 Seitenlinienschuppen"
+    ],
+    "gfiStatuses": [
+      "extrem selten"
     ]
   },
   {
@@ -1295,6 +1628,9 @@
       "Iris meist deutlich rötlich",
       "Bauch- und Afterflossen oft rot bis orange",
       "endständiges Maul; die Maulspalte zeigt nicht deutlich nach oben"
+    ],
+    "gfiStatuses": [
+      "sehr häufig"
     ]
   },
   {
@@ -1307,6 +1643,9 @@
       "meist hochrückiger, seitlich abgeflachter Körper mit 41–60 Seitenlinienschuppen",
       "leicht unterständiges Maul",
       "11–12½ verzweigte Afterflossenstrahlen"
+    ],
+    "gfiStatuses": [
+      "sehr selten"
     ]
   },
   {
@@ -1317,6 +1656,9 @@
       "kräftig rote Bauch-, After- und Schwanzflossen",
       "golden bis messingfarben schimmernde Flanken",
       "Rückenflosse beginnt hinter dem Ansatz der Bauchflossen"
+    ],
+    "gfiStatuses": [
+      "mäßig häufig"
     ]
   },
   {
@@ -1327,6 +1669,9 @@
       "große Schuppen mit dunkler Randzeichnung",
       "kräftiger, fast walzenförmiger Körper",
       "Bauch- und Afterflossen oft orange bis rötlich"
+    ],
+    "gfiStatuses": [
+      "häufig"
     ]
   },
   {
@@ -1339,6 +1684,9 @@
       "endständiges oder unterständiges Maul",
       "konkaver Afterflossenrand",
       "orange Pigmente an der Seitenlinie und meist deutlicher Mittelstreifen"
+    ],
+    "gfiStatuses": [
+      "sehr selten"
     ]
   },
   {
@@ -1351,6 +1699,9 @@
       "vollständige Seitenlinie",
       "kein Unterkieferhöcker und kürzere Maulspalte",
       "dunkler nasenartiger Schnauzenfortsatz"
+    ],
+    "gfiStatuses": [
+      "sehr selten"
     ]
   }
 ]

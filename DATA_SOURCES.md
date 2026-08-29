@@ -29,7 +29,10 @@ Die maschinenlesbaren Quellen und Seitenverweise stehen in `src/data/sources.jso
 in `fish.json`. `npm run data:report` weist Umfang und identische Merkmalsprofile automatisch aus.
 
 Die Ergebnisbeschreibungen in `src/data/fish-details.json` fassen die jeweils entscheidenden GfI-Merkmale in
-nutzerfreundlicher Sprache zusammen. Sie werden vollständig gegen alle 119 Arten validiert.
+nutzerfreundlicher Sprache zusammen. Die dort im Schlüssel hinter den Artnamen gedruckten Angaben zu Häufigkeit,
+Aussterben und nichtheimischen Arten werden ebenfalls übernommen. Abkürzungen und die einzelne englische Angabe
+„very rare“ sind dabei einheitlich auf Deutsch ausgeschrieben. Die Daten werden vollständig gegen alle 119 Arten
+validiert.
 
 ## Bilder und Lizenzen
 

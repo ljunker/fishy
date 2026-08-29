@@ -232,7 +232,17 @@ function FishProfile({
           </figcaption>
         </figure>
         <div className="fish-profile-copy">
-          <h2 id={titleId}>{fish.name}</h2>
+          <div className="fish-name-line">
+            <h2 id={titleId}>{fish.name}</h2>
+            {detail.gfiStatuses ? (
+                <span
+                    className="gfi-status"
+                    aria-label={`Status im GfI-Schlüssel: ${detail.gfiStatuses.join(', ')}`}
+                >
+                  [{detail.gfiStatuses.join(', ')}]
+                </span>
+            ) : null}
+          </div>
           <p className="scientific-name">{fish.scientificName}</p>
           <p className="species-description">{detail.description}</p>
           <h3>Daran erkennst du die Art</h3>

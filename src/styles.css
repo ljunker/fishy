@@ -453,6 +453,19 @@ a:focus-visible {
   letter-spacing: -.04em;
 }
 
+.fish-name-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 7px 12px;
+}
+
+.gfi-status {
+  color: #f1ad5d;
+  font: 750 .76rem/1.35 ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: .015em;
+}
+
 .scientific-name {
   margin: 7px 0 20px;
   color: #91b7b9;

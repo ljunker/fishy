@@ -40,6 +40,19 @@ describe('Fachdaten', () => {
     expect(notes[1]).toBe(notes[0]);
   });
 
+  it('übernimmt die im GfI-Schlüssel gedruckten Statusangaben', () => {
+    const statusesByFishId = new Map(
+        data.details.map((detail) => [detail.fishId, detail.gfiStatuses]),
+    );
+
+    expect(data.details.filter((detail) => detail.gfiStatuses)).toHaveLength(111);
+    expect(statusesByFishId.get('alosa-alosa')).toEqual(['extrem selten']);
+    expect(statusesByFishId.get('acipenser-oxyrinchus')).toEqual(['ausgestorben']);
+    expect(statusesByFishId.get('ameiurus-melas')).toEqual(['nichtheimisch', 'sehr selten']);
+    expect(statusesByFishId.get('perch')).toEqual(['sehr häufig']);
+    expect(statusesByFishId.get('eel')).toBeUndefined();
+  });
+
   it('besitzt je Art ein vollständiges binäres Merkmalsprofil', () => {
     const featureIds = data.questions.map((question) => question.feature).sort();
     for (const fish of data.fish) {

@@ -92,6 +92,8 @@ describe('Fishinator-Oberfläche', () => {
 
     expect(screen.getByText('Flussbarsch')).toBeInTheDocument();
     expect(screen.getByText('Perca fluviatilis')).toBeInTheDocument();
+    expect(screen.getByText('[sehr häufig]')).toBeInTheDocument();
+    expect(screen.getByLabelText('Status im GfI-Schlüssel: sehr häufig')).toBeInTheDocument();
     expect(screen.getByRole('img', {name: /Flussbarsch/i})).toBeInTheDocument();
     expect(screen.getByRole('heading', {name: /Daran erkennst du die Art/i})).toBeInTheDocument();
     expect(screen.getByText(/dunkle Querbänder auf den Flanken/i)).toBeInTheDocument();

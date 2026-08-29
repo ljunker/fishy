@@ -35,10 +35,22 @@ export interface Question {
   sourceRefs: SourceReference[];
 }
 
+export type GfiStatus =
+    | 'ausgestorben'
+    | 'extrem selten'
+    | 'sehr selten'
+    | 'selten'
+    | 'mäßig häufig'
+    | 'häufig'
+    | 'sehr häufig'
+    | 'unbekannt'
+    | 'nichtheimisch';
+
 export interface FishDetail {
   fishId: string;
   description: string;
   characteristics: string[];
+  gfiStatuses?: GfiStatus[];
   ambiguityNote?: string;
 }
 

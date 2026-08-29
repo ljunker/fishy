@@ -33,10 +33,23 @@ const questionSchema = z.object({
   sourceRefs: z.array(sourceReferenceSchema).min(1),
 });
 
+const gfiStatusSchema = z.enum([
+  'ausgestorben',
+  'extrem selten',
+  'sehr selten',
+  'selten',
+  'mäßig häufig',
+  'häufig',
+  'sehr häufig',
+  'unbekannt',
+  'nichtheimisch',
+]);
+
 const fishDetailSchema = z.object({
   fishId: z.string().trim().min(1),
   description: z.string().trim().min(1),
   characteristics: z.array(z.string().trim().min(1)).min(2).max(6),
+  gfiStatuses: z.array(gfiStatusSchema).min(1).max(2).optional(),
   ambiguityNote: z.string().trim().min(1).optional(),
 });
 
