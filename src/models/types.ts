@@ -28,6 +28,9 @@ export interface Question {
   id: string;
   text: string;
   feature: FeatureId;
+  appliesToFishIds?: string[];
+  yesDescription?: string;
+  noDescription?: string;
   sourceRefs: SourceReference[];
 }
 
@@ -46,6 +49,7 @@ export interface FishImage {
   licenseUrl: string | null;
   sourceUrl: string;
   sourceFile: string;
+  isPlaceholder: boolean;
 }
 
 export type EnginePhase = 'idle' | 'asking' | 'finished';

@@ -11,9 +11,9 @@ export default defineConfig({
       includeAssets: ['favicon-32.png', 'apple-touch-icon.png'],
       manifest: {
         id: './',
-        name: 'Fishinator Hamburg',
+        name: 'Fishinator Deutschland',
         short_name: 'Fishinator',
-        description: 'Bestimme typische Hamburger Fischarten mit höchstens 20 Ja-/Nein-Fragen.',
+        description: 'Bestimme 119 Süßwasserfische Deutschlands mit dem grafischen GfI-Schlüssel.',
         lang: 'de',
         start_url: './',
         scope: './',
@@ -33,7 +33,7 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,json,png,jpg,jpeg,woff2}'],
+        globPatterns: ['**/*.{js,css,html,json,png,jpg,jpeg,webp,woff2}'],
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,
       },

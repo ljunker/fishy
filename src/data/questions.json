@@ -1,397 +1,3400 @@
 [
   {
-    "id": "q-eel-like",
-    "text": "Ist der Körper schlangenförmig?",
-    "feature": "body_eel_like",
+    "id": "q-family-gill-cover",
+    "text": "Ist ein geschlossener Kiemendeckel vorhanden?",
+    "feature": "family-gill-cover",
+    "appliesToFishIds": [
+      "acipenser-ruthenus",
+      "acipenser-baerii",
+      "acipenser-oxyrinchus",
+      "acipenser-sturio",
+      "eel",
+      "common-goby",
+      "knipowitschia-caucasica",
+      "proterorhinus-semilunaris",
+      "neogobius-fluviatilis",
+      "babka-gymnotrachelus",
+      "round-goby",
+      "ponticola-kessleri",
+      "alosa-alosa",
+      "twaite-shad",
+      "ameiurus-nebulosus",
+      "ameiurus-melas",
+      "tachysurus-sinensis",
+      "thymallus-thymallus",
+      "smelt",
+      "hucho-hucho",
+      "salvelinus-evasus",
+      "salvelinus-profundus",
+      "salvelinus-fontinalis",
+      "salvelinus-umbla",
+      "oncorhynchus-mykiss",
+      "salmo-salar",
+      "brown-trout",
+      "coregonus-albula",
+      "coregonus-lucinensis",
+      "coregonus-fontanae",
+      "coregonus-arenicolus",
+      "coregonus-peled",
+      "coregonus-wartmanni",
+      "coregonus-macrophthalmus",
+      "coregonus-bavaricus",
+      "coregonus-hoferi",
+      "coregonus-holsatus",
+      "coregonus-maraena",
+      "coregonus-widegreni",
+      "coregonus-maraenoides",
+      "pungitius-pungitius",
+      "three-spined-stickleback",
+      "flounder",
+      "burbot",
+      "perccottus-glenii",
+      "perch",
+      "zander",
+      "sander-volgensis",
+      "zingel-streber",
+      "zingel-zingel",
+      "gymnocephalus-schraetser",
+      "ruffe",
+      "gymnocephalus-baloni",
+      "gymnocephalus-ambriaelacus",
+      "micropterus-salmoides",
+      "lepomis-gibbosus",
+      "cottus-microstomus",
+      "cottus-perifretum",
+      "alpinocottus-poecilopus",
+      "cottus-rhenanus",
+      "cottus-gobio",
+      "wels-catfish",
+      "pike",
+      "umbra-pygmaea",
+      "misgurnus-fossilis",
+      "misgurnus-anguillicaudatus",
+      "misgurnus-bipartitus",
+      "paramisgurnus-dabryanus",
+      "cobitis-bilineata",
+      "cobitis-elongatoides",
+      "spined-loach",
+      "sabanejewia-balcanica",
+      "sabanejewia-baltica",
+      "barbatula-barbatula",
+      "carp",
+      "barbus-barbus",
+      "crucian-carp",
+      "carassius-auratus",
+      "prussian-carp",
+      "carassius-langsdorfii",
+      "tench",
+      "romanogobio-uranoscopus",
+      "romanogobio-belingi",
+      "romanogobio-vladykovi",
+      "gudgeon",
+      "pseudorasbora-parva",
+      "bitterling",
+      "ctenopharyngodon-idella",
+      "hypophthalmichthys-nobilis",
+      "hypophthalmichthys-molitrix",
+      "pelecus-cultratus",
+      "chondrostoma-nasus",
+      "sunbleak",
+      "asp",
+      "vimba-vimba",
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento",
+      "bream",
+      "ballerus-ballerus",
+      "ballerus-sapa",
+      "rudd",
+      "pimephales-promelas",
+      "phoxinus-csikii",
+      "phoxinus-marsilii",
+      "phoxinus-morella",
+      "phoxinus-phoxinus",
+      "chub",
+      "telestes-souffia",
+      "rutilus-meidingeri",
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo",
+      "petromyzon-marinus",
+      "eudontomyzon-vladykovi",
+      "lampetra-fluviatilis",
+      "lampetra-planeri"
+    ],
+    "yesDescription": "geschlossener Kiemendeckel vorhanden",
+    "noDescription": "kein Kiemendeckel; mehrere einzelne Kiemenöffnungen",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-flatfish",
-    "text": "Liegen beide Augen auf derselben Körperseite?",
-    "feature": "eyes_one_side",
+    "id": "q-family-heterocercal-tail",
+    "text": "Ist die Schwanzflosse heterocerk, also mit deutlich verlängertem oberen Lappen?",
+    "feature": "family-heterocercal-tail",
+    "appliesToFishIds": [
+      "acipenser-ruthenus",
+      "acipenser-baerii",
+      "acipenser-oxyrinchus",
+      "acipenser-sturio",
+      "eel",
+      "common-goby",
+      "knipowitschia-caucasica",
+      "proterorhinus-semilunaris",
+      "neogobius-fluviatilis",
+      "babka-gymnotrachelus",
+      "round-goby",
+      "ponticola-kessleri",
+      "alosa-alosa",
+      "twaite-shad",
+      "ameiurus-nebulosus",
+      "ameiurus-melas",
+      "tachysurus-sinensis",
+      "thymallus-thymallus",
+      "smelt",
+      "hucho-hucho",
+      "salvelinus-evasus",
+      "salvelinus-profundus",
+      "salvelinus-fontinalis",
+      "salvelinus-umbla",
+      "oncorhynchus-mykiss",
+      "salmo-salar",
+      "brown-trout",
+      "coregonus-albula",
+      "coregonus-lucinensis",
+      "coregonus-fontanae",
+      "coregonus-arenicolus",
+      "coregonus-peled",
+      "coregonus-wartmanni",
+      "coregonus-macrophthalmus",
+      "coregonus-bavaricus",
+      "coregonus-hoferi",
+      "coregonus-holsatus",
+      "coregonus-maraena",
+      "coregonus-widegreni",
+      "coregonus-maraenoides",
+      "pungitius-pungitius",
+      "three-spined-stickleback",
+      "flounder",
+      "burbot",
+      "perccottus-glenii",
+      "perch",
+      "zander",
+      "sander-volgensis",
+      "zingel-streber",
+      "zingel-zingel",
+      "gymnocephalus-schraetser",
+      "ruffe",
+      "gymnocephalus-baloni",
+      "gymnocephalus-ambriaelacus",
+      "micropterus-salmoides",
+      "lepomis-gibbosus",
+      "cottus-microstomus",
+      "cottus-perifretum",
+      "alpinocottus-poecilopus",
+      "cottus-rhenanus",
+      "cottus-gobio",
+      "wels-catfish",
+      "pike",
+      "umbra-pygmaea",
+      "misgurnus-fossilis",
+      "misgurnus-anguillicaudatus",
+      "misgurnus-bipartitus",
+      "paramisgurnus-dabryanus",
+      "cobitis-bilineata",
+      "cobitis-elongatoides",
+      "spined-loach",
+      "sabanejewia-balcanica",
+      "sabanejewia-baltica",
+      "barbatula-barbatula",
+      "carp",
+      "barbus-barbus",
+      "crucian-carp",
+      "carassius-auratus",
+      "prussian-carp",
+      "carassius-langsdorfii",
+      "tench",
+      "romanogobio-uranoscopus",
+      "romanogobio-belingi",
+      "romanogobio-vladykovi",
+      "gudgeon",
+      "pseudorasbora-parva",
+      "bitterling",
+      "ctenopharyngodon-idella",
+      "hypophthalmichthys-nobilis",
+      "hypophthalmichthys-molitrix",
+      "pelecus-cultratus",
+      "chondrostoma-nasus",
+      "sunbleak",
+      "asp",
+      "vimba-vimba",
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento",
+      "bream",
+      "ballerus-ballerus",
+      "ballerus-sapa",
+      "rudd",
+      "pimephales-promelas",
+      "phoxinus-csikii",
+      "phoxinus-marsilii",
+      "phoxinus-morella",
+      "phoxinus-phoxinus",
+      "chub",
+      "telestes-souffia",
+      "rutilus-meidingeri",
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "heterocerke Schwanzflosse",
+    "noDescription": "homocerke oder protocerke Schwanzflosse",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-suction-disc",
-    "text": "Sind die Bauchflossen zu einer Saugscheibe verwachsen?",
-    "feature": "pelvic_suction_disc",
+    "id": "q-sturgeon-fringed-barbels",
+    "text": "Sind die Barteln deutlich gefranst?",
+    "feature": "sturgeon-fringed-barbels",
+    "appliesToFishIds": [
+      "acipenser-ruthenus",
+      "acipenser-baerii",
+      "acipenser-oxyrinchus",
+      "acipenser-sturio"
+    ],
+    "yesDescription": "deutlich gefranste Barteln",
+    "noDescription": "ungefranste Barteln",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-three-spines",
-    "text": "Stehen vor der Rückenflosse drei einzelne Stacheln?",
-    "feature": "three_free_dorsal_spines",
+    "id": "q-sturgeon-gill-rakers",
+    "text": "Sind die Kiemenreusendornen fächerförmig?",
+    "feature": "sturgeon-gill-rakers",
+    "appliesToFishIds": [
+      "acipenser-baerii",
+      "acipenser-oxyrinchus",
+      "acipenser-sturio"
+    ],
+    "yesDescription": "fächerförmige Kiemenreusendornen",
+    "noDescription": "stabförmige Kiemenreusendornen",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-elongated",
-    "text": "Ist der Körper auffällig lang und schlank?",
-    "feature": "body_very_elongated",
+    "id": "q-sturgeon-fontanelle",
+    "text": "Ist am Schädeldach eine Fontanelle vorhanden?",
+    "feature": "sturgeon-fontanelle",
+    "appliesToFishIds": [
+      "acipenser-oxyrinchus",
+      "acipenser-sturio"
+    ],
+    "yesDescription": "Fontanelle am Schädeldach vorhanden",
+    "noDescription": "keine Fontanelle am Schädeldach",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-high-backed",
-    "text": "Ist der Fisch auffällig hochrückig?",
-    "feature": "body_high_backed",
+    "id": "q-family-fins-fused",
+    "text": "Sind Rücken-, Schwanz- und Afterflosse zu einem Flossensaum verwachsen?",
+    "feature": "family-fins-fused",
+    "appliesToFishIds": [
+      "eel",
+      "common-goby",
+      "knipowitschia-caucasica",
+      "proterorhinus-semilunaris",
+      "neogobius-fluviatilis",
+      "babka-gymnotrachelus",
+      "round-goby",
+      "ponticola-kessleri",
+      "alosa-alosa",
+      "twaite-shad",
+      "ameiurus-nebulosus",
+      "ameiurus-melas",
+      "tachysurus-sinensis",
+      "thymallus-thymallus",
+      "smelt",
+      "hucho-hucho",
+      "salvelinus-evasus",
+      "salvelinus-profundus",
+      "salvelinus-fontinalis",
+      "salvelinus-umbla",
+      "oncorhynchus-mykiss",
+      "salmo-salar",
+      "brown-trout",
+      "coregonus-albula",
+      "coregonus-lucinensis",
+      "coregonus-fontanae",
+      "coregonus-arenicolus",
+      "coregonus-peled",
+      "coregonus-wartmanni",
+      "coregonus-macrophthalmus",
+      "coregonus-bavaricus",
+      "coregonus-hoferi",
+      "coregonus-holsatus",
+      "coregonus-maraena",
+      "coregonus-widegreni",
+      "coregonus-maraenoides",
+      "pungitius-pungitius",
+      "three-spined-stickleback",
+      "flounder",
+      "burbot",
+      "perccottus-glenii",
+      "perch",
+      "zander",
+      "sander-volgensis",
+      "zingel-streber",
+      "zingel-zingel",
+      "gymnocephalus-schraetser",
+      "ruffe",
+      "gymnocephalus-baloni",
+      "gymnocephalus-ambriaelacus",
+      "micropterus-salmoides",
+      "lepomis-gibbosus",
+      "cottus-microstomus",
+      "cottus-perifretum",
+      "alpinocottus-poecilopus",
+      "cottus-rhenanus",
+      "cottus-gobio",
+      "wels-catfish",
+      "pike",
+      "umbra-pygmaea",
+      "misgurnus-fossilis",
+      "misgurnus-anguillicaudatus",
+      "misgurnus-bipartitus",
+      "paramisgurnus-dabryanus",
+      "cobitis-bilineata",
+      "cobitis-elongatoides",
+      "spined-loach",
+      "sabanejewia-balcanica",
+      "sabanejewia-baltica",
+      "barbatula-barbatula",
+      "carp",
+      "barbus-barbus",
+      "crucian-carp",
+      "carassius-auratus",
+      "prussian-carp",
+      "carassius-langsdorfii",
+      "tench",
+      "romanogobio-uranoscopus",
+      "romanogobio-belingi",
+      "romanogobio-vladykovi",
+      "gudgeon",
+      "pseudorasbora-parva",
+      "bitterling",
+      "ctenopharyngodon-idella",
+      "hypophthalmichthys-nobilis",
+      "hypophthalmichthys-molitrix",
+      "pelecus-cultratus",
+      "chondrostoma-nasus",
+      "sunbleak",
+      "asp",
+      "vimba-vimba",
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento",
+      "bream",
+      "ballerus-ballerus",
+      "ballerus-sapa",
+      "rudd",
+      "pimephales-promelas",
+      "phoxinus-csikii",
+      "phoxinus-marsilii",
+      "phoxinus-morella",
+      "phoxinus-phoxinus",
+      "chub",
+      "telestes-souffia",
+      "rutilus-meidingeri",
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "Rücken-, Schwanz- und Afterflosse verwachsen",
+    "noDescription": "Flossen nicht zu einem Saum verwachsen",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-silvery",
-    "text": "Wirken Körper und Flanken überwiegend silbern?",
-    "feature": "body_silvery",
+    "id": "q-family-line-pelvics",
+    "text": "Fehlt die Seitenlinie und sind die Bauchflossen entweder verwachsen oder getrennt?",
+    "feature": "family-line-pelvics",
+    "appliesToFishIds": [
+      "common-goby",
+      "knipowitschia-caucasica",
+      "proterorhinus-semilunaris",
+      "neogobius-fluviatilis",
+      "babka-gymnotrachelus",
+      "round-goby",
+      "ponticola-kessleri",
+      "alosa-alosa",
+      "twaite-shad",
+      "ameiurus-nebulosus",
+      "ameiurus-melas",
+      "tachysurus-sinensis",
+      "thymallus-thymallus",
+      "smelt",
+      "hucho-hucho",
+      "salvelinus-evasus",
+      "salvelinus-profundus",
+      "salvelinus-fontinalis",
+      "salvelinus-umbla",
+      "oncorhynchus-mykiss",
+      "salmo-salar",
+      "brown-trout",
+      "coregonus-albula",
+      "coregonus-lucinensis",
+      "coregonus-fontanae",
+      "coregonus-arenicolus",
+      "coregonus-peled",
+      "coregonus-wartmanni",
+      "coregonus-macrophthalmus",
+      "coregonus-bavaricus",
+      "coregonus-hoferi",
+      "coregonus-holsatus",
+      "coregonus-maraena",
+      "coregonus-widegreni",
+      "coregonus-maraenoides",
+      "pungitius-pungitius",
+      "three-spined-stickleback",
+      "flounder",
+      "burbot",
+      "perccottus-glenii",
+      "perch",
+      "zander",
+      "sander-volgensis",
+      "zingel-streber",
+      "zingel-zingel",
+      "gymnocephalus-schraetser",
+      "ruffe",
+      "gymnocephalus-baloni",
+      "gymnocephalus-ambriaelacus",
+      "micropterus-salmoides",
+      "lepomis-gibbosus",
+      "cottus-microstomus",
+      "cottus-perifretum",
+      "alpinocottus-poecilopus",
+      "cottus-rhenanus",
+      "cottus-gobio",
+      "wels-catfish",
+      "pike",
+      "umbra-pygmaea",
+      "misgurnus-fossilis",
+      "misgurnus-anguillicaudatus",
+      "misgurnus-bipartitus",
+      "paramisgurnus-dabryanus",
+      "cobitis-bilineata",
+      "cobitis-elongatoides",
+      "spined-loach",
+      "sabanejewia-balcanica",
+      "sabanejewia-baltica",
+      "barbatula-barbatula",
+      "carp",
+      "barbus-barbus",
+      "crucian-carp",
+      "carassius-auratus",
+      "prussian-carp",
+      "carassius-langsdorfii",
+      "tench",
+      "romanogobio-uranoscopus",
+      "romanogobio-belingi",
+      "romanogobio-vladykovi",
+      "gudgeon",
+      "pseudorasbora-parva",
+      "bitterling",
+      "ctenopharyngodon-idella",
+      "hypophthalmichthys-nobilis",
+      "hypophthalmichthys-molitrix",
+      "pelecus-cultratus",
+      "chondrostoma-nasus",
+      "sunbleak",
+      "asp",
+      "vimba-vimba",
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento",
+      "bream",
+      "ballerus-ballerus",
+      "ballerus-sapa",
+      "rudd",
+      "pimephales-promelas",
+      "phoxinus-csikii",
+      "phoxinus-marsilii",
+      "phoxinus-morella",
+      "phoxinus-phoxinus",
+      "chub",
+      "telestes-souffia",
+      "rutilus-meidingeri",
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "Seitenlinie fehlt; Bauchflossen können verwachsen oder getrennt sein",
+    "noDescription": "Seitenlinie zumindest teilweise vorhanden; Bauchflossen immer getrennt",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-olive",
-    "text": "Wirken Rücken und Flanken überwiegend oliv, braun oder goldbraun?",
-    "feature": "body_olive_brown",
+    "id": "q-family-pelvic-suction",
+    "text": "Sind die Bauchflossen zu einem Saugorgan verwachsen?",
+    "feature": "family-pelvic-suction",
+    "appliesToFishIds": [
+      "common-goby",
+      "knipowitschia-caucasica",
+      "proterorhinus-semilunaris",
+      "neogobius-fluviatilis",
+      "babka-gymnotrachelus",
+      "round-goby",
+      "ponticola-kessleri",
+      "alosa-alosa",
+      "twaite-shad"
+    ],
+    "yesDescription": "Bauchflossen zu einem Saugorgan verwachsen",
+    "noDescription": "Bauchflossen voneinander getrennt",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-bars",
-    "text": "Hat der Fisch dunkle senkrechte Streifen oder Bänder?",
-    "feature": "vertical_dark_bars",
+    "id": "q-family-goby-dorsal-rays",
+    "text": "Hat die zweite Rückenflosse 8–10½ verzweigte Strahlen und ragen die Nasenöffnungen nie hervor?",
+    "feature": "family-goby-dorsal-rays",
+    "appliesToFishIds": [
+      "common-goby",
+      "knipowitschia-caucasica",
+      "proterorhinus-semilunaris",
+      "neogobius-fluviatilis",
+      "babka-gymnotrachelus",
+      "round-goby",
+      "ponticola-kessleri"
+    ],
+    "yesDescription": "8–10½ verzweigte Strahlen und nicht hervorstehende Nasenöffnungen",
+    "noDescription": "mehr Rückenflossenstrahlen oder röhrenförmig hervorstehende Nasenöffnungen",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-spots",
-    "text": "Sind auf dem Körper deutlich dunkle Punkte oder Flecken zu sehen?",
-    "feature": "dark_body_spots",
+    "id": "q-oxuderc-scales-habitat",
+    "text": "Hat der Fisch 39–52 mittellaterale Schuppen und stammt aus einem Flussunterlauf?",
+    "feature": "oxuderc-scales-habitat",
+    "appliesToFishIds": [
+      "common-goby",
+      "knipowitschia-caucasica"
+    ],
+    "yesDescription": "39–52 mittellaterale Schuppen und Vorkommen im Flussunterlauf",
+    "noDescription": "andere Schuppenzahl oder anderer Lebensraum",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-red-fins",
-    "text": "Sind mehrere Flossen deutlich rot oder orange gefärbt?",
-    "feature": "reddish_fins",
+    "id": "q-goby-tubular-nostrils",
+    "text": "Ragen röhrenförmige Nasenöffnungen über die Oberlippe hinaus?",
+    "feature": "goby-tubular-nostrils",
+    "appliesToFishIds": [
+      "proterorhinus-semilunaris",
+      "neogobius-fluviatilis",
+      "babka-gymnotrachelus",
+      "round-goby",
+      "ponticola-kessleri"
+    ],
+    "yesDescription": "röhrenförmige Nasenöffnungen über der Oberlippe",
+    "noDescription": "Nasenöffnungen ragen nicht über die Oberlippe",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-red-eye",
-    "text": "Ist die Iris deutlich rötlich?",
-    "feature": "reddish_eye",
+    "id": "q-goby-dorsal-ray",
+    "text": "Ist der erste Strahl der zweiten Rückenflosse etwa doppelt so lang wie der vorletzte?",
+    "feature": "goby-dorsal-ray",
+    "appliesToFishIds": [
+      "neogobius-fluviatilis",
+      "babka-gymnotrachelus",
+      "round-goby",
+      "ponticola-kessleri"
+    ],
+    "yesDescription": "erster Strahl der zweiten Rückenflosse etwa doppelt so lang wie der vorletzte",
+    "noDescription": "erster und vorletzter Strahl der zweiten Rückenflosse ähnlich lang",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-barbels",
-    "text": "Hat der Fisch Bartfäden am Maul?",
-    "feature": "barbels_present",
+    "id": "q-goby-neck-stripes",
+    "text": "Ist die Nackenmittellinie unbeschuppt und ein diagonales Seitenstreifenmuster vorhanden?",
+    "feature": "goby-neck-stripes",
+    "appliesToFishIds": [
+      "babka-gymnotrachelus",
+      "round-goby",
+      "ponticola-kessleri"
+    ],
+    "yesDescription": "unbeschuppte Nackenmittellinie mit diagonalen Seitenstreifen",
+    "noDescription": "beschuppte Nackenmittellinie ohne diagonales Seitenstreifenmuster",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-large-mouth",
-    "text": "Ist das Maul im Verhältnis zum Kopf auffällig groß?",
-    "feature": "mouth_large",
+    "id": "q-goby-suction-disc",
+    "text": "Ist das Frenum der Saugscheibe rundlich und die erste Rückenflosse meist schwarz gefleckt?",
+    "feature": "goby-suction-disc",
+    "appliesToFishIds": [
+      "round-goby",
+      "ponticola-kessleri"
+    ],
+    "yesDescription": "rundliches Frenum, oft schwarzer Fleck in erster Rückenflosse und rundlicher Kopf",
+    "noDescription": "eckiges Frenum, kein schwarzer Rückenflossenfleck und spitzerer Kopf",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-teeth",
-    "text": "Sind deutlich einzelne Fangzähne zu erkennen?",
-    "feature": "visible_canine_teeth",
+    "id": "q-shad-gill-rakers",
+    "text": "Hat der erste Kiemenbogen mehr als 90 dünne, lange Kiemenreusendornen?",
+    "feature": "shad-gill-rakers",
+    "appliesToFishIds": [
+      "alosa-alosa",
+      "twaite-shad"
+    ],
+    "yesDescription": "mehr als 90 dünne, die Kiemenfilamente überragende Reusendornen",
+    "noDescription": "weniger als 60 dicke, höchstens filamentlange Reusendornen",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-duckbill",
-    "text": "Ist die Schnauze lang, flach und entenartig?",
-    "feature": "duckbill_snout",
+    "id": "q-family-adipose-fin",
+    "text": "Ist eine Fettflosse vorhanden?",
+    "feature": "family-adipose-fin",
+    "appliesToFishIds": [
+      "ameiurus-nebulosus",
+      "ameiurus-melas",
+      "tachysurus-sinensis",
+      "thymallus-thymallus",
+      "smelt",
+      "hucho-hucho",
+      "salvelinus-evasus",
+      "salvelinus-profundus",
+      "salvelinus-fontinalis",
+      "salvelinus-umbla",
+      "oncorhynchus-mykiss",
+      "salmo-salar",
+      "brown-trout",
+      "coregonus-albula",
+      "coregonus-lucinensis",
+      "coregonus-fontanae",
+      "coregonus-arenicolus",
+      "coregonus-peled",
+      "coregonus-wartmanni",
+      "coregonus-macrophthalmus",
+      "coregonus-bavaricus",
+      "coregonus-hoferi",
+      "coregonus-holsatus",
+      "coregonus-maraena",
+      "coregonus-widegreni",
+      "coregonus-maraenoides",
+      "pungitius-pungitius",
+      "three-spined-stickleback",
+      "flounder",
+      "burbot",
+      "perccottus-glenii",
+      "perch",
+      "zander",
+      "sander-volgensis",
+      "zingel-streber",
+      "zingel-zingel",
+      "gymnocephalus-schraetser",
+      "ruffe",
+      "gymnocephalus-baloni",
+      "gymnocephalus-ambriaelacus",
+      "micropterus-salmoides",
+      "lepomis-gibbosus",
+      "cottus-microstomus",
+      "cottus-perifretum",
+      "alpinocottus-poecilopus",
+      "cottus-rhenanus",
+      "cottus-gobio",
+      "wels-catfish",
+      "pike",
+      "umbra-pygmaea",
+      "misgurnus-fossilis",
+      "misgurnus-anguillicaudatus",
+      "misgurnus-bipartitus",
+      "paramisgurnus-dabryanus",
+      "cobitis-bilineata",
+      "cobitis-elongatoides",
+      "spined-loach",
+      "sabanejewia-balcanica",
+      "sabanejewia-baltica",
+      "barbatula-barbatula",
+      "carp",
+      "barbus-barbus",
+      "crucian-carp",
+      "carassius-auratus",
+      "prussian-carp",
+      "carassius-langsdorfii",
+      "tench",
+      "romanogobio-uranoscopus",
+      "romanogobio-belingi",
+      "romanogobio-vladykovi",
+      "gudgeon",
+      "pseudorasbora-parva",
+      "bitterling",
+      "ctenopharyngodon-idella",
+      "hypophthalmichthys-nobilis",
+      "hypophthalmichthys-molitrix",
+      "pelecus-cultratus",
+      "chondrostoma-nasus",
+      "sunbleak",
+      "asp",
+      "vimba-vimba",
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento",
+      "bream",
+      "ballerus-ballerus",
+      "ballerus-sapa",
+      "rudd",
+      "pimephales-promelas",
+      "phoxinus-csikii",
+      "phoxinus-marsilii",
+      "phoxinus-morella",
+      "phoxinus-phoxinus",
+      "chub",
+      "telestes-souffia",
+      "rutilus-meidingeri",
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "Fettflosse vorhanden",
+    "noDescription": "keine Fettflosse",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-two-dorsals",
-    "text": "Hat der Fisch zwei deutlich getrennte Rückenflossen?",
-    "feature": "two_separate_dorsal_fins",
+    "id": "q-family-adipose-barbels",
+    "text": "Sind Barteln vorhanden?",
+    "feature": "family-adipose-barbels",
+    "appliesToFishIds": [
+      "ameiurus-nebulosus",
+      "ameiurus-melas",
+      "tachysurus-sinensis",
+      "thymallus-thymallus",
+      "smelt",
+      "hucho-hucho",
+      "salvelinus-evasus",
+      "salvelinus-profundus",
+      "salvelinus-fontinalis",
+      "salvelinus-umbla",
+      "oncorhynchus-mykiss",
+      "salmo-salar",
+      "brown-trout",
+      "coregonus-albula",
+      "coregonus-lucinensis",
+      "coregonus-fontanae",
+      "coregonus-arenicolus",
+      "coregonus-peled",
+      "coregonus-wartmanni",
+      "coregonus-macrophthalmus",
+      "coregonus-bavaricus",
+      "coregonus-hoferi",
+      "coregonus-holsatus",
+      "coregonus-maraena",
+      "coregonus-widegreni",
+      "coregonus-maraenoides"
+    ],
+    "yesDescription": "Barteln vorhanden",
+    "noDescription": "keine Barteln",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-dorsal-back",
-    "text": "Sitzt die Rückenflosse sehr weit hinten am Körper?",
-    "feature": "dorsal_fin_far_back",
+    "id": "q-family-catfish-color",
+    "text": "Sind Rücken und Seiten dunkel gefärbt?",
+    "feature": "family-catfish-color",
+    "appliesToFishIds": [
+      "ameiurus-nebulosus",
+      "ameiurus-melas",
+      "tachysurus-sinensis"
+    ],
+    "yesDescription": "dunkel gefärbter Rücken und dunkle Seiten",
+    "noDescription": "hellbrauner Körper mit länglichen braunen Flecken",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-spiny-dorsal",
-    "text": "Hat die Rückenflosse kräftige, gut sichtbare Stachelstrahlen?",
-    "feature": "spiny_dorsal_fin",
+    "id": "q-bullhead-catfish-spine-color",
+    "text": "Ist der Brustflossenstachel bei größeren Tieren stark gesägt und der Körper oft marmoriert?",
+    "feature": "bullhead-catfish-spine-color",
+    "appliesToFishIds": [
+      "ameiurus-nebulosus",
+      "ameiurus-melas"
+    ],
+    "yesDescription": "stark gesägter Brustflossenstachel und oft marmorierter Körper",
+    "noDescription": "nicht stark gesägter Brustflossenstachel und oft einfarbig dunkler Körper",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-forked-tail",
-    "text": "Ist die Schwanzflosse stark gegabelt?",
-    "feature": "tail_strongly_forked",
+    "id": "q-family-large-dorsal",
+    "text": "Ist die Rückenflosse länger als der Kopf?",
+    "feature": "family-large-dorsal",
+    "appliesToFishIds": [
+      "thymallus-thymallus",
+      "smelt",
+      "hucho-hucho",
+      "salvelinus-evasus",
+      "salvelinus-profundus",
+      "salvelinus-fontinalis",
+      "salvelinus-umbla",
+      "oncorhynchus-mykiss",
+      "salmo-salar",
+      "brown-trout",
+      "coregonus-albula",
+      "coregonus-lucinensis",
+      "coregonus-fontanae",
+      "coregonus-arenicolus",
+      "coregonus-peled",
+      "coregonus-wartmanni",
+      "coregonus-macrophthalmus",
+      "coregonus-bavaricus",
+      "coregonus-hoferi",
+      "coregonus-holsatus",
+      "coregonus-maraena",
+      "coregonus-widegreni",
+      "coregonus-maraenoides"
+    ],
+    "yesDescription": "sehr große, kopflange Rückenflosse",
+    "noDescription": "Rückenflosse nicht länger als der Kopf",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-broad-head",
-    "text": "Ist der Kopf auffällig breit und abgeflacht?",
-    "feature": "head_broad_flat",
+    "id": "q-family-lateral-line-complete",
+    "text": "Ist die Seitenlinie unvollständig?",
+    "feature": "family-lateral-line-complete",
+    "appliesToFishIds": [
+      "smelt",
+      "hucho-hucho",
+      "salvelinus-evasus",
+      "salvelinus-profundus",
+      "salvelinus-fontinalis",
+      "salvelinus-umbla",
+      "oncorhynchus-mykiss",
+      "salmo-salar",
+      "brown-trout",
+      "coregonus-albula",
+      "coregonus-lucinensis",
+      "coregonus-fontanae",
+      "coregonus-arenicolus",
+      "coregonus-peled",
+      "coregonus-wartmanni",
+      "coregonus-macrophthalmus",
+      "coregonus-bavaricus",
+      "coregonus-hoferi",
+      "coregonus-holsatus",
+      "coregonus-maraena",
+      "coregonus-widegreni",
+      "coregonus-maraenoides"
+    ],
+    "yesDescription": "unvollständige Seitenlinie",
+    "noDescription": "vollständige Seitenlinie",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-long-dorsal",
-    "text": "Bildet die Rückenflosse einen auffällig langen Flossensaum?",
-    "feature": "dorsal_fin_long",
+    "id": "q-family-salmon-pattern",
+    "text": "Ist an den Seiten ein auffälliges Punkt-, Fleck- oder Streifenmuster vorhanden?",
+    "feature": "family-salmon-pattern",
+    "appliesToFishIds": [
+      "hucho-hucho",
+      "salvelinus-evasus",
+      "salvelinus-profundus",
+      "salvelinus-fontinalis",
+      "salvelinus-umbla",
+      "oncorhynchus-mykiss",
+      "salmo-salar",
+      "brown-trout",
+      "coregonus-albula",
+      "coregonus-lucinensis",
+      "coregonus-fontanae",
+      "coregonus-arenicolus",
+      "coregonus-peled",
+      "coregonus-wartmanni",
+      "coregonus-macrophthalmus",
+      "coregonus-bavaricus",
+      "coregonus-hoferi",
+      "coregonus-holsatus",
+      "coregonus-maraena",
+      "coregonus-widegreni",
+      "coregonus-maraenoides"
+    ],
+    "yesDescription": "auffälliges seitliches Punkt-, Fleck- oder Streifenmuster",
+    "noDescription": "kein auffälliges seitliches Muster",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-tiny-scales",
-    "text": "Wirkt der Körper schuppenlos oder sind die Schuppen kaum erkennbar?",
-    "feature": "scales_absent_or_tiny",
+    "id": "q-salmon-scale-shape",
+    "text": "Sind die Seitenlinienschuppen elliptisch und kaum überlappend?",
+    "feature": "salmon-scale-shape",
+    "appliesToFishIds": [
+      "hucho-hucho",
+      "salvelinus-evasus",
+      "salvelinus-profundus",
+      "salvelinus-fontinalis",
+      "salvelinus-umbla",
+      "oncorhynchus-mykiss",
+      "salmo-salar",
+      "brown-trout"
+    ],
+    "yesDescription": "elliptische, wenig überlappende Seitenlinienschuppen",
+    "noDescription": "nahezu runde, überlappende Seitenlinienschuppen",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-large-scales",
-    "text": "Sind die einzelnen Schuppen auffällig groß und deutlich sichtbar?",
-    "feature": "scales_large",
+    "id": "q-salmon-hucho-shape",
+    "text": "Sind die Körperpunkte schwarz und fast rund und wirkt der Kopf abgeflacht?",
+    "feature": "salmon-hucho-shape",
+    "appliesToFishIds": [
+      "hucho-hucho",
+      "salvelinus-evasus",
+      "salvelinus-profundus",
+      "salvelinus-fontinalis",
+      "salvelinus-umbla"
+    ],
+    "yesDescription": "schwarze fast runde Punkte und abgeflachte Kopf- und Körperform",
+    "noDescription": "Punkte überwiegend blass oder rot und Kopf nicht abgeflacht",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-upturned-mouth",
-    "text": "Ist die Maulöffnung deutlich nach oben gerichtet?",
-    "feature": "mouth_upturned",
+    "id": "q-char-endemism-jaw",
+    "text": "Ist der Unterkiefer im Oberkiefer eingeschlossen und stammt der Fisch aus Ammer- oder Bodensee?",
+    "feature": "char-endemism-jaw",
+    "appliesToFishIds": [
+      "salvelinus-evasus",
+      "salvelinus-profundus",
+      "salvelinus-fontinalis",
+      "salvelinus-umbla"
+    ],
+    "yesDescription": "Unterkiefer im Oberkiefer eingeschlossen; Endemit aus Ammer- oder Bodensee",
+    "noDescription": "Unterkiefer nicht vollständig eingeschlossen; kein Ammer-/Bodensee-Endemit",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-downturned-mouth",
-    "text": "Ist die Maulöffnung deutlich nach unten gerichtet?",
-    "feature": "mouth_downturned",
+    "id": "q-char-ammer-bodensee",
+    "text": "Stammt der Fisch aus dem Ammersee und sind die Flossen hyalin-weiß gerandet?",
+    "feature": "char-ammer-bodensee",
+    "appliesToFishIds": [
+      "salvelinus-evasus",
+      "salvelinus-profundus"
+    ],
+    "yesDescription": "Ammersee-Endemit mit hyalin-weißen Flossenrändern",
+    "noDescription": "Bodensee-Endemit mit bräunlichen bis rötlichen Flossen ohne weiße Ränder",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-compressed",
-    "text": "Ist der Körper von der Seite gesehen stark zusammengedrückt?",
-    "feature": "body_laterally_compressed",
+    "id": "q-char-jaw-length",
+    "text": "Reicht der Kiefer weit hinter das Auge?",
+    "feature": "char-jaw-length",
+    "appliesToFishIds": [
+      "salvelinus-fontinalis",
+      "salvelinus-umbla"
+    ],
+    "yesDescription": "Kiefer reicht weit hinter das Auge",
+    "noDescription": "Kiefer reicht nur kurz hinter das Auge",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-dorsal-spot",
-    "text": "Hat die vordere Rückenflosse einen auffälligen schwarzen Fleck?",
-    "feature": "dorsal_black_spot",
+    "id": "q-salmon-tail-spots",
+    "text": "Trägt die Schwanzflosse viele schwarze Punkte?",
+    "feature": "salmon-tail-spots",
+    "appliesToFishIds": [
+      "oncorhynchus-mykiss",
+      "salmo-salar",
+      "brown-trout"
+    ],
+    "yesDescription": "viele schwarze Punkte auf der Schwanzflosse",
+    "noDescription": "keine oder nur wenige schwarze Punkte auf der Schwanzflosse",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-chin-barbel",
-    "text": "Sitzt genau ein einzelner Bartfaden mittig am Kinn?",
-    "feature": "single_chin_barbel",
+    "id": "q-salmo-mouth-tail",
+    "text": "Reicht die Maulspalte höchstens bis unter die Augenmitte und ist die Schwanzflosse stärker eingebuchtet?",
+    "feature": "salmo-mouth-tail",
+    "appliesToFishIds": [
+      "salmo-salar",
+      "brown-trout"
+    ],
+    "yesDescription": "kürzere Maulspalte, schlanker Schwanzstiel und stärker eingebuchtete Schwanzflosse",
+    "noDescription": "längere Maulspalte, dickerer Schwanzstiel und fast gerade Schwanzflosse",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-adipose-fin",
-    "text": "Gibt es zwischen Rücken- und Schwanzflosse eine kleine Fettflosse?",
-    "feature": "adipose_fin",
+    "id": "q-coregon-mouth-upturned",
+    "text": "Ist das Maul oberständig?",
+    "feature": "coregon-mouth-upturned",
+    "appliesToFishIds": [
+      "coregonus-albula",
+      "coregonus-lucinensis",
+      "coregonus-fontanae",
+      "coregonus-arenicolus",
+      "coregonus-peled",
+      "coregonus-wartmanni",
+      "coregonus-macrophthalmus",
+      "coregonus-bavaricus",
+      "coregonus-hoferi",
+      "coregonus-holsatus",
+      "coregonus-maraena",
+      "coregonus-widegreni",
+      "coregonus-maraenoides"
+    ],
+    "yesDescription": "oberständiges Maul",
+    "noDescription": "endständiges oder unterständiges Maul",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-lateral-stripe",
-    "text": "Verläuft ein klarer dunkler Längsstreifen über die Körperseite?",
-    "feature": "dark_lateral_stripe",
+    "id": "q-coregon-albula-combination",
+    "text": "Laicht der Fisch im Herbst oder frühen Winter und hat 76–88 Seitenlinienschuppen?",
+    "feature": "coregon-albula-combination",
+    "appliesToFishIds": [
+      "coregonus-albula",
+      "coregonus-lucinensis",
+      "coregonus-fontanae"
+    ],
+    "yesDescription": "Herbst-/Frühwinterlaicher mit 76–88 Seitenlinienschuppen",
+    "noDescription": "andere Kombination aus Laichzeit, Schuppen und Körpermaßen",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-belly-keel",
-    "text": "Ist an der Bauchunterseite eine scharfe, schuppenfreie Kante erkennbar?",
-    "feature": "belly_keel",
+    "id": "q-coregon-lakes-scales",
+    "text": "Hat der Fisch 72–82 Seitenlinienschuppen und eine Kopfweite von 7,1–8,3 % der Standardlänge?",
+    "feature": "coregon-lakes-scales",
+    "appliesToFishIds": [
+      "coregonus-lucinensis",
+      "coregonus-fontanae"
+    ],
+    "yesDescription": "72–82 Seitenlinienschuppen und Kopfweite 7,1–8,3 % der Standardlänge",
+    "noDescription": "69–77 Seitenlinienschuppen und Kopfweite 8,2–9,7 % der Standardlänge",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-mottled",
-    "text": "Zeigt der Körper ein unregelmäßig marmoriertes Muster?",
-    "feature": "mottled_pattern",
+    "id": "q-coregon-bodensee",
+    "text": "Ist die Art im Bodensee endemisch?",
+    "feature": "coregon-bodensee",
+    "appliesToFishIds": [
+      "coregonus-arenicolus",
+      "coregonus-peled",
+      "coregonus-wartmanni",
+      "coregonus-macrophthalmus",
+      "coregonus-bavaricus",
+      "coregonus-hoferi",
+      "coregonus-holsatus",
+      "coregonus-maraena",
+      "coregonus-widegreni",
+      "coregonus-maraenoides"
+    ],
+    "yesDescription": "endemisch im Bodensee",
+    "noDescription": "kein Bodensee-Endemit",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-long-anal",
-    "text": "Ist die Afterflosse auffällig lang?",
-    "feature": "anal_fin_long",
+    "id": "q-coregon-sandfelchen-rakers",
+    "text": "Sind 18–27 Kiemenreusendornen vorhanden?",
+    "feature": "coregon-sandfelchen-rakers",
+    "appliesToFishIds": [
+      "coregonus-arenicolus",
+      "coregonus-peled",
+      "coregonus-wartmanni",
+      "coregonus-macrophthalmus"
+    ],
+    "yesDescription": "18–27 Kiemenreusendornen",
+    "noDescription": "mehr als 29 Kiemenreusendornen",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-rounded-tail",
-    "text": "Ist der hintere Rand der Schwanzflosse deutlich gerundet?",
-    "feature": "tail_rounded",
+    "id": "q-coregon-peled-rakers",
+    "text": "Sind normalerweise mehr als 49 Kiemenreusendornen vorhanden?",
+    "feature": "coregon-peled-rakers",
+    "appliesToFishIds": [
+      "coregonus-peled",
+      "coregonus-wartmanni",
+      "coregonus-macrophthalmus"
+    ],
+    "yesDescription": "normalerweise mehr als 49 Kiemenreusendornen",
+    "noDescription": "normalerweise weniger als 49 Kiemenreusendornen",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   },
   {
-    "id": "q-side-plates",
-    "text": "Trägt der Fisch harte Knochenplatten entlang der Körperseiten?",
-    "feature": "bony_side_plates",
+    "id": "q-coregon-bodensee-color",
+    "text": "Sind es 29–46 Kiemenreusendornen, mit blauem Rücken und grauen bis schwarzen Flossen?",
+    "feature": "coregon-bodensee-color",
+    "appliesToFishIds": [
+      "coregonus-wartmanni",
+      "coregonus-macrophthalmus"
+    ],
+    "yesDescription": "29–46 Kiemenreusendornen, blauer Rücken, graue bis schwarze Flossen",
+    "noDescription": "31–49 Kiemenreusendornen, brauner Rücken, helle bis rötliche Flossen",
     "sourceRefs": [
       {
         "sourceId": "gfi-key-2025",
-        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-coregon-ammersee",
+    "text": "Stammt die Art aus dem Ammersee und hat 21–24 Kiemenreusendornen?",
+    "feature": "coregon-ammersee",
+    "appliesToFishIds": [
+      "coregonus-bavaricus",
+      "coregonus-hoferi",
+      "coregonus-holsatus",
+      "coregonus-maraena",
+      "coregonus-widegreni",
+      "coregonus-maraenoides"
+    ],
+    "yesDescription": "Ammersee-Endemit mit 21–24 Kiemenreusendornen",
+    "noDescription": "andere Verbreitung oder Reusendornenzahl",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-coregon-chiemsee",
+    "text": "Stammt die Art aus dem Chiemsee und hat 26–28 Kiemenreusendornen?",
+    "feature": "coregon-chiemsee",
+    "appliesToFishIds": [
+      "coregonus-hoferi",
+      "coregonus-holsatus",
+      "coregonus-maraena",
+      "coregonus-widegreni",
+      "coregonus-maraenoides"
+    ],
+    "yesDescription": "Chiemsee-Endemit mit 26–28 Kiemenreusendornen",
+    "noDescription": "andere Verbreitung oder Reusendornenzahl",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-coregon-holsatus",
+    "text": "Stammt die Art aus dem Drewitzer See, hat 22–27 Kiemenreusendornen und keine verlängerte Schnauze?",
+    "feature": "coregon-holsatus",
+    "appliesToFishIds": [
+      "coregonus-holsatus",
+      "coregonus-maraena",
+      "coregonus-widegreni",
+      "coregonus-maraenoides"
+    ],
+    "yesDescription": "Drewitzer See, 22–27 Kiemenreusendornen, Schnauze kaum verlängert",
+    "noDescription": "andere Kombination aus Vorkommen, Reusendornen und Schnauze",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-coregon-maraena-snout",
+    "text": "Ist die Schnauze lang und nasenartig und das Maul unterständig?",
+    "feature": "coregon-maraena-snout",
+    "appliesToFishIds": [
+      "coregonus-maraena",
+      "coregonus-widegreni",
+      "coregonus-maraenoides"
+    ],
+    "yesDescription": "lange nasenartige Schnauze und unterständiges Maul",
+    "noDescription": "Schnauze nicht nasenartig",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-coregon-final-rakers",
+    "text": "Sind 21–32 Kiemenreusendornen vorhanden?",
+    "feature": "coregon-final-rakers",
+    "appliesToFishIds": [
+      "coregonus-widegreni",
+      "coregonus-maraenoides"
+    ],
+    "yesDescription": "21–32 Kiemenreusendornen",
+    "noDescription": "30–45 Kiemenreusendornen",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-family-free-dorsal-spines",
+    "text": "Stehen einzelne freie Stacheln vor der Rückenflosse?",
+    "feature": "family-free-dorsal-spines",
+    "appliesToFishIds": [
+      "pungitius-pungitius",
+      "three-spined-stickleback",
+      "flounder",
+      "burbot",
+      "perccottus-glenii",
+      "perch",
+      "zander",
+      "sander-volgensis",
+      "zingel-streber",
+      "zingel-zingel",
+      "gymnocephalus-schraetser",
+      "ruffe",
+      "gymnocephalus-baloni",
+      "gymnocephalus-ambriaelacus",
+      "micropterus-salmoides",
+      "lepomis-gibbosus",
+      "cottus-microstomus",
+      "cottus-perifretum",
+      "alpinocottus-poecilopus",
+      "cottus-rhenanus",
+      "cottus-gobio",
+      "wels-catfish",
+      "pike",
+      "umbra-pygmaea",
+      "misgurnus-fossilis",
+      "misgurnus-anguillicaudatus",
+      "misgurnus-bipartitus",
+      "paramisgurnus-dabryanus",
+      "cobitis-bilineata",
+      "cobitis-elongatoides",
+      "spined-loach",
+      "sabanejewia-balcanica",
+      "sabanejewia-baltica",
+      "barbatula-barbatula",
+      "carp",
+      "barbus-barbus",
+      "crucian-carp",
+      "carassius-auratus",
+      "prussian-carp",
+      "carassius-langsdorfii",
+      "tench",
+      "romanogobio-uranoscopus",
+      "romanogobio-belingi",
+      "romanogobio-vladykovi",
+      "gudgeon",
+      "pseudorasbora-parva",
+      "bitterling",
+      "ctenopharyngodon-idella",
+      "hypophthalmichthys-nobilis",
+      "hypophthalmichthys-molitrix",
+      "pelecus-cultratus",
+      "chondrostoma-nasus",
+      "sunbleak",
+      "asp",
+      "vimba-vimba",
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento",
+      "bream",
+      "ballerus-ballerus",
+      "ballerus-sapa",
+      "rudd",
+      "pimephales-promelas",
+      "phoxinus-csikii",
+      "phoxinus-marsilii",
+      "phoxinus-morella",
+      "phoxinus-phoxinus",
+      "chub",
+      "telestes-souffia",
+      "rutilus-meidingeri",
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "freie Einzelstacheln vor der Rückenflosse",
+    "noDescription": "keine freien Einzelstacheln vor der Rückenflosse",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-stickleback-spine-count",
+    "text": "Stehen sieben bis elf freie Stacheln vor der Rückenflosse?",
+    "feature": "stickleback-spine-count",
+    "appliesToFishIds": [
+      "pungitius-pungitius",
+      "three-spined-stickleback"
+    ],
+    "yesDescription": "sieben bis elf freie Stacheln vor der Rückenflosse",
+    "noDescription": "zwei bis drei freie Stacheln vor der Rückenflosse",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-family-flatfish",
+    "text": "Ist der Körper asymmetrisch abgeflacht und liegen beide Augen auf einer Seite?",
+    "feature": "family-flatfish",
+    "appliesToFishIds": [
+      "flounder",
+      "burbot",
+      "perccottus-glenii",
+      "perch",
+      "zander",
+      "sander-volgensis",
+      "zingel-streber",
+      "zingel-zingel",
+      "gymnocephalus-schraetser",
+      "ruffe",
+      "gymnocephalus-baloni",
+      "gymnocephalus-ambriaelacus",
+      "micropterus-salmoides",
+      "lepomis-gibbosus",
+      "cottus-microstomus",
+      "cottus-perifretum",
+      "alpinocottus-poecilopus",
+      "cottus-rhenanus",
+      "cottus-gobio",
+      "wels-catfish",
+      "pike",
+      "umbra-pygmaea",
+      "misgurnus-fossilis",
+      "misgurnus-anguillicaudatus",
+      "misgurnus-bipartitus",
+      "paramisgurnus-dabryanus",
+      "cobitis-bilineata",
+      "cobitis-elongatoides",
+      "spined-loach",
+      "sabanejewia-balcanica",
+      "sabanejewia-baltica",
+      "barbatula-barbatula",
+      "carp",
+      "barbus-barbus",
+      "crucian-carp",
+      "carassius-auratus",
+      "prussian-carp",
+      "carassius-langsdorfii",
+      "tench",
+      "romanogobio-uranoscopus",
+      "romanogobio-belingi",
+      "romanogobio-vladykovi",
+      "gudgeon",
+      "pseudorasbora-parva",
+      "bitterling",
+      "ctenopharyngodon-idella",
+      "hypophthalmichthys-nobilis",
+      "hypophthalmichthys-molitrix",
+      "pelecus-cultratus",
+      "chondrostoma-nasus",
+      "sunbleak",
+      "asp",
+      "vimba-vimba",
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento",
+      "bream",
+      "ballerus-ballerus",
+      "ballerus-sapa",
+      "rudd",
+      "pimephales-promelas",
+      "phoxinus-csikii",
+      "phoxinus-marsilii",
+      "phoxinus-morella",
+      "phoxinus-phoxinus",
+      "chub",
+      "telestes-souffia",
+      "rutilus-meidingeri",
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "asymmetrisch abgeflachter Körper mit beiden Augen auf einer Seite",
+    "noDescription": "nicht asymmetrisch abgeflachter Körper",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-family-two-dorsals",
+    "text": "Ist die Rückenflosse zweiteilig oder sind zwei vollständig getrennte Rückenflossen vorhanden?",
+    "feature": "family-two-dorsals",
+    "appliesToFishIds": [
+      "burbot",
+      "perccottus-glenii",
+      "perch",
+      "zander",
+      "sander-volgensis",
+      "zingel-streber",
+      "zingel-zingel",
+      "gymnocephalus-schraetser",
+      "ruffe",
+      "gymnocephalus-baloni",
+      "gymnocephalus-ambriaelacus",
+      "micropterus-salmoides",
+      "lepomis-gibbosus",
+      "cottus-microstomus",
+      "cottus-perifretum",
+      "alpinocottus-poecilopus",
+      "cottus-rhenanus",
+      "cottus-gobio",
+      "wels-catfish",
+      "pike",
+      "umbra-pygmaea",
+      "misgurnus-fossilis",
+      "misgurnus-anguillicaudatus",
+      "misgurnus-bipartitus",
+      "paramisgurnus-dabryanus",
+      "cobitis-bilineata",
+      "cobitis-elongatoides",
+      "spined-loach",
+      "sabanejewia-balcanica",
+      "sabanejewia-baltica",
+      "barbatula-barbatula",
+      "carp",
+      "barbus-barbus",
+      "crucian-carp",
+      "carassius-auratus",
+      "prussian-carp",
+      "carassius-langsdorfii",
+      "tench",
+      "romanogobio-uranoscopus",
+      "romanogobio-belingi",
+      "romanogobio-vladykovi",
+      "gudgeon",
+      "pseudorasbora-parva",
+      "bitterling",
+      "ctenopharyngodon-idella",
+      "hypophthalmichthys-nobilis",
+      "hypophthalmichthys-molitrix",
+      "pelecus-cultratus",
+      "chondrostoma-nasus",
+      "sunbleak",
+      "asp",
+      "vimba-vimba",
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento",
+      "bream",
+      "ballerus-ballerus",
+      "ballerus-sapa",
+      "rudd",
+      "pimephales-promelas",
+      "phoxinus-csikii",
+      "phoxinus-marsilii",
+      "phoxinus-morella",
+      "phoxinus-phoxinus",
+      "chub",
+      "telestes-souffia",
+      "rutilus-meidingeri",
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "zweiteilige oder zwei getrennte Rückenflossen",
+    "noDescription": "eine einzelne Rückenflosse",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-family-chin-barbel",
+    "text": "Ist eine einzelne kinnständige Bartel vorhanden?",
+    "feature": "family-chin-barbel",
+    "appliesToFishIds": [
+      "burbot",
+      "perccottus-glenii",
+      "perch",
+      "zander",
+      "sander-volgensis",
+      "zingel-streber",
+      "zingel-zingel",
+      "gymnocephalus-schraetser",
+      "ruffe",
+      "gymnocephalus-baloni",
+      "gymnocephalus-ambriaelacus",
+      "micropterus-salmoides",
+      "lepomis-gibbosus",
+      "cottus-microstomus",
+      "cottus-perifretum",
+      "alpinocottus-poecilopus",
+      "cottus-rhenanus",
+      "cottus-gobio"
+    ],
+    "yesDescription": "einzelne kinnständige Bartel",
+    "noDescription": "keine kinnständige Bartel",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-family-scales-present",
+    "text": "Sind deutlich Schuppen vorhanden?",
+    "feature": "family-scales-present",
+    "appliesToFishIds": [
+      "perccottus-glenii",
+      "perch",
+      "zander",
+      "sander-volgensis",
+      "zingel-streber",
+      "zingel-zingel",
+      "gymnocephalus-schraetser",
+      "ruffe",
+      "gymnocephalus-baloni",
+      "gymnocephalus-ambriaelacus",
+      "micropterus-salmoides",
+      "lepomis-gibbosus",
+      "cottus-microstomus",
+      "cottus-perifretum",
+      "alpinocottus-poecilopus",
+      "cottus-rhenanus",
+      "cottus-gobio"
+    ],
+    "yesDescription": "Schuppen vorhanden",
+    "noDescription": "Schuppen fehlen",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-family-first-dorsal-spines",
+    "text": "Fehlen der ersten Rückenflosse Stachelstrahlen?",
+    "feature": "family-first-dorsal-spines",
+    "appliesToFishIds": [
+      "perccottus-glenii",
+      "perch",
+      "zander",
+      "sander-volgensis",
+      "zingel-streber",
+      "zingel-zingel",
+      "gymnocephalus-schraetser",
+      "ruffe",
+      "gymnocephalus-baloni",
+      "gymnocephalus-ambriaelacus",
+      "micropterus-salmoides",
+      "lepomis-gibbosus"
+    ],
+    "yesDescription": "erste Rückenflosse ohne Stachelstrahlen",
+    "noDescription": "erste Rückenflosse mit Stachelstrahlen",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-family-anal-spines",
+    "text": "Hat die Afterflosse ein bis zwei Stachelstrahlen?",
+    "feature": "family-anal-spines",
+    "appliesToFishIds": [
+      "perch",
+      "zander",
+      "sander-volgensis",
+      "zingel-streber",
+      "zingel-zingel",
+      "gymnocephalus-schraetser",
+      "ruffe",
+      "gymnocephalus-baloni",
+      "gymnocephalus-ambriaelacus",
+      "micropterus-salmoides",
+      "lepomis-gibbosus"
+    ],
+    "yesDescription": "ein bis zwei Stachelstrahlen in der Afterflosse",
+    "noDescription": "drei bis vier Stachelstrahlen in der Afterflosse",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-percid-dorsal-layout",
+    "text": "Sind zwei fast vollständig getrennte Rückenflossen vorhanden?",
+    "feature": "percid-dorsal-layout",
+    "appliesToFishIds": [
+      "perch",
+      "zander",
+      "sander-volgensis",
+      "zingel-streber",
+      "zingel-zingel",
+      "gymnocephalus-schraetser",
+      "ruffe",
+      "gymnocephalus-baloni",
+      "gymnocephalus-ambriaelacus"
+    ],
+    "yesDescription": "zwei fast vollständig getrennte Rückenflossen",
+    "noDescription": "eine zusammenhängende, zweiteilige Rückenflosse",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-percid-dorsal-black-spot",
+    "text": "Hat die erste Rückenflosse einen schwarzen Fleck?",
+    "feature": "percid-dorsal-black-spot",
+    "appliesToFishIds": [
+      "perch",
+      "zander",
+      "sander-volgensis",
+      "zingel-streber",
+      "zingel-zingel"
+    ],
+    "yesDescription": "schwarzer Fleck in der ersten Rückenflosse",
+    "noDescription": "kein schwarzer Fleck in der ersten Rückenflosse",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-percid-mouth-position",
+    "text": "Ist das Maul endständig?",
+    "feature": "percid-mouth-position",
+    "appliesToFishIds": [
+      "zander",
+      "sander-volgensis",
+      "zingel-streber",
+      "zingel-zingel"
+    ],
+    "yesDescription": "endständiges Maul",
+    "noDescription": "unterständiges Maul",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-sander-canines",
+    "text": "Sind große Eckzähne vorhanden?",
+    "feature": "sander-canines",
+    "appliesToFishIds": [
+      "zander",
+      "sander-volgensis"
+    ],
+    "yesDescription": "große Eckzähne im Maul",
+    "noDescription": "keine großen Eckzähne",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-zingel-dorsal-spines",
+    "text": "Hat die erste Rückenflosse weniger als elf Stachelstrahlen?",
+    "feature": "zingel-dorsal-spines",
+    "appliesToFishIds": [
+      "zingel-streber",
+      "zingel-zingel"
+    ],
+    "yesDescription": "weniger als elf Stachelstrahlen in der ersten Rückenflosse",
+    "noDescription": "mehr als zwölf Stachelstrahlen in der ersten Rückenflosse",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-ruffe-side-stripes",
+    "text": "Trägt die Seite etwa drei unterbrochene dunkle Streifen?",
+    "feature": "ruffe-side-stripes",
+    "appliesToFishIds": [
+      "gymnocephalus-schraetser",
+      "ruffe",
+      "gymnocephalus-baloni",
+      "gymnocephalus-ambriaelacus"
+    ],
+    "yesDescription": "etwa drei unterbrochene dunkle Seitenstreifen",
+    "noDescription": "keine solchen Seitenstreifen",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-ruffe-neck-spots",
+    "text": "Ist der Nacken flacher und sind viele kleine unregelmäßige Flecken vorhanden?",
+    "feature": "ruffe-neck-spots",
+    "appliesToFishIds": [
+      "ruffe",
+      "gymnocephalus-baloni",
+      "gymnocephalus-ambriaelacus"
+    ],
+    "yesDescription": "flacher Nacken und viele kleine unregelmäßige Flecken",
+    "noDescription": "steiler Nacken und wenige große Flecken",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-ruffe-distribution",
+    "text": "Stammt der Fisch aus dem Donaueinzugsgebiet?",
+    "feature": "ruffe-distribution",
+    "appliesToFishIds": [
+      "gymnocephalus-baloni",
+      "gymnocephalus-ambriaelacus"
+    ],
+    "yesDescription": "Vorkommen im Donaueinzugsgebiet",
+    "noDescription": "Vorkommen im Ammersee",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-sunfish-body-dorsal",
+    "text": "Ist die Rückenflosse fast zweigeteilt, der Kopf groß und der Körper mäßig gestreckt?",
+    "feature": "sunfish-body-dorsal",
+    "appliesToFishIds": [
+      "micropterus-salmoides",
+      "lepomis-gibbosus"
+    ],
+    "yesDescription": "fast zweigeteilte Rückenflosse, großer Kopf, gestreckter Körper",
+    "noDescription": "ungeteilte Rückenflosse, kurzer Kopf und hochrückiger Körper",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-sculpin-nasal-groove",
+    "text": "Ist zwischen den Nasenöffnungen eine Querfurche vorhanden?",
+    "feature": "sculpin-nasal-groove",
+    "appliesToFishIds": [
+      "cottus-microstomus",
+      "cottus-perifretum",
+      "alpinocottus-poecilopus",
+      "cottus-rhenanus",
+      "cottus-gobio"
+    ],
+    "yesDescription": "Querfurche zwischen den Nasenöffnungen",
+    "noDescription": "keine Querfurche zwischen den Nasenöffnungen",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-sculpin-prickling",
+    "text": "Fühlt sich die Haut durch feine rückgebildete Schuppen rau an?",
+    "feature": "sculpin-prickling",
+    "appliesToFishIds": [
+      "cottus-perifretum",
+      "alpinocottus-poecilopus",
+      "cottus-rhenanus",
+      "cottus-gobio"
+    ],
+    "yesDescription": "raue Haut durch feines „Prickling“",
+    "noDescription": "kein oder nur unter den Brustflossen vorhandenes „Prickling“",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-sculpin-lateral-line",
+    "text": "Ist die Seitenlinie unvollständig?",
+    "feature": "sculpin-lateral-line",
+    "appliesToFishIds": [
+      "alpinocottus-poecilopus",
+      "cottus-rhenanus",
+      "cottus-gobio"
+    ],
+    "yesDescription": "unvollständige Seitenlinie",
+    "noDescription": "vollständige Seitenlinie",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-sculpin-dorsal-shape",
+    "text": "Ist die erste Rückenflosse niedrig und ihr Rand gerade bis leicht abgerundet?",
+    "feature": "sculpin-dorsal-shape",
+    "appliesToFishIds": [
+      "cottus-rhenanus",
+      "cottus-gobio"
+    ],
+    "yesDescription": "niedrige erste Rückenflosse mit geradem bis leicht gerundetem Rand",
+    "noDescription": "erhöhte erste Rückenflosse mit rundem Rand",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-family-long-barbels",
+    "text": "Reichen Barteln bis hinter den Brustflossenansatz?",
+    "feature": "family-long-barbels",
+    "appliesToFishIds": [
+      "wels-catfish",
+      "pike",
+      "umbra-pygmaea",
+      "misgurnus-fossilis",
+      "misgurnus-anguillicaudatus",
+      "misgurnus-bipartitus",
+      "paramisgurnus-dabryanus",
+      "cobitis-bilineata",
+      "cobitis-elongatoides",
+      "spined-loach",
+      "sabanejewia-balcanica",
+      "sabanejewia-baltica",
+      "barbatula-barbatula",
+      "carp",
+      "barbus-barbus",
+      "crucian-carp",
+      "carassius-auratus",
+      "prussian-carp",
+      "carassius-langsdorfii",
+      "tench",
+      "romanogobio-uranoscopus",
+      "romanogobio-belingi",
+      "romanogobio-vladykovi",
+      "gudgeon",
+      "pseudorasbora-parva",
+      "bitterling",
+      "ctenopharyngodon-idella",
+      "hypophthalmichthys-nobilis",
+      "hypophthalmichthys-molitrix",
+      "pelecus-cultratus",
+      "chondrostoma-nasus",
+      "sunbleak",
+      "asp",
+      "vimba-vimba",
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento",
+      "bream",
+      "ballerus-ballerus",
+      "ballerus-sapa",
+      "rudd",
+      "pimephales-promelas",
+      "phoxinus-csikii",
+      "phoxinus-marsilii",
+      "phoxinus-morella",
+      "phoxinus-phoxinus",
+      "chub",
+      "telestes-souffia",
+      "rutilus-meidingeri",
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "sehr lange, bis hinter den Brustflossenansatz reichende Barteln",
+    "noDescription": "Barteln fehlen oder sind kürzer als der Kopf",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-family-pike-mouth",
+    "text": "Ist das Maul lang und entenschnabelförmig?",
+    "feature": "family-pike-mouth",
+    "appliesToFishIds": [
+      "pike",
+      "umbra-pygmaea",
+      "misgurnus-fossilis",
+      "misgurnus-anguillicaudatus",
+      "misgurnus-bipartitus",
+      "paramisgurnus-dabryanus",
+      "cobitis-bilineata",
+      "cobitis-elongatoides",
+      "spined-loach",
+      "sabanejewia-balcanica",
+      "sabanejewia-baltica",
+      "barbatula-barbatula",
+      "carp",
+      "barbus-barbus",
+      "crucian-carp",
+      "carassius-auratus",
+      "prussian-carp",
+      "carassius-langsdorfii",
+      "tench",
+      "romanogobio-uranoscopus",
+      "romanogobio-belingi",
+      "romanogobio-vladykovi",
+      "gudgeon",
+      "pseudorasbora-parva",
+      "bitterling",
+      "ctenopharyngodon-idella",
+      "hypophthalmichthys-nobilis",
+      "hypophthalmichthys-molitrix",
+      "pelecus-cultratus",
+      "chondrostoma-nasus",
+      "sunbleak",
+      "asp",
+      "vimba-vimba",
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento",
+      "bream",
+      "ballerus-ballerus",
+      "ballerus-sapa",
+      "rudd",
+      "pimephales-promelas",
+      "phoxinus-csikii",
+      "phoxinus-marsilii",
+      "phoxinus-morella",
+      "phoxinus-phoxinus",
+      "chub",
+      "telestes-souffia",
+      "rutilus-meidingeri",
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "langes entenschnabelförmiges Maul",
+    "noDescription": "anders geformtes Maul",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-family-umbra-fin-layout",
+    "text": "Stehen die Bauchflossen mittig, die Rückenflosse über der Afterflosse und ist die Schwanzflosse konvex?",
+    "feature": "family-umbra-fin-layout",
+    "appliesToFishIds": [
+      "umbra-pygmaea",
+      "misgurnus-fossilis",
+      "misgurnus-anguillicaudatus",
+      "misgurnus-bipartitus",
+      "paramisgurnus-dabryanus",
+      "cobitis-bilineata",
+      "cobitis-elongatoides",
+      "spined-loach",
+      "sabanejewia-balcanica",
+      "sabanejewia-baltica",
+      "barbatula-barbatula",
+      "carp",
+      "barbus-barbus",
+      "crucian-carp",
+      "carassius-auratus",
+      "prussian-carp",
+      "carassius-langsdorfii",
+      "tench",
+      "romanogobio-uranoscopus",
+      "romanogobio-belingi",
+      "romanogobio-vladykovi",
+      "gudgeon",
+      "pseudorasbora-parva",
+      "bitterling",
+      "ctenopharyngodon-idella",
+      "hypophthalmichthys-nobilis",
+      "hypophthalmichthys-molitrix",
+      "pelecus-cultratus",
+      "chondrostoma-nasus",
+      "sunbleak",
+      "asp",
+      "vimba-vimba",
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento",
+      "bream",
+      "ballerus-ballerus",
+      "ballerus-sapa",
+      "rudd",
+      "pimephales-promelas",
+      "phoxinus-csikii",
+      "phoxinus-marsilii",
+      "phoxinus-morella",
+      "phoxinus-phoxinus",
+      "chub",
+      "telestes-souffia",
+      "rutilus-meidingeri",
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "mittige Bauchflossen, Rückenflosse über Afterflosse, konvexe Schwanzflosse",
+    "noDescription": "diese Flossenanordnung fehlt",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-family-six-barbels",
+    "text": "Sind sechs oder mehr Barteln vorhanden?",
+    "feature": "family-six-barbels",
+    "appliesToFishIds": [
+      "misgurnus-fossilis",
+      "misgurnus-anguillicaudatus",
+      "misgurnus-bipartitus",
+      "paramisgurnus-dabryanus",
+      "cobitis-bilineata",
+      "cobitis-elongatoides",
+      "spined-loach",
+      "sabanejewia-balcanica",
+      "sabanejewia-baltica",
+      "barbatula-barbatula",
+      "carp",
+      "barbus-barbus",
+      "crucian-carp",
+      "carassius-auratus",
+      "prussian-carp",
+      "carassius-langsdorfii",
+      "tench",
+      "romanogobio-uranoscopus",
+      "romanogobio-belingi",
+      "romanogobio-vladykovi",
+      "gudgeon",
+      "pseudorasbora-parva",
+      "bitterling",
+      "ctenopharyngodon-idella",
+      "hypophthalmichthys-nobilis",
+      "hypophthalmichthys-molitrix",
+      "pelecus-cultratus",
+      "chondrostoma-nasus",
+      "sunbleak",
+      "asp",
+      "vimba-vimba",
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento",
+      "bream",
+      "ballerus-ballerus",
+      "ballerus-sapa",
+      "rudd",
+      "pimephales-promelas",
+      "phoxinus-csikii",
+      "phoxinus-marsilii",
+      "phoxinus-morella",
+      "phoxinus-phoxinus",
+      "chub",
+      "telestes-souffia",
+      "rutilus-meidingeri",
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "sechs oder mehr Barteln",
+    "noDescription": "null bis vier Barteln",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-loach-side-pattern",
+    "text": "Besteht das Seitenmuster aus Punkten, Längsbereichen oder Längsstreifen?",
+    "feature": "loach-side-pattern",
+    "appliesToFishIds": [
+      "misgurnus-fossilis",
+      "misgurnus-anguillicaudatus",
+      "misgurnus-bipartitus",
+      "paramisgurnus-dabryanus",
+      "cobitis-bilineata",
+      "cobitis-elongatoides",
+      "spined-loach",
+      "sabanejewia-balcanica",
+      "sabanejewia-baltica",
+      "barbatula-barbatula"
+    ],
+    "yesDescription": "Punkte, Längsbereiche oder Längsstreifen an der Seite",
+    "noDescription": "andersartiges, marmoriertes Seitenmuster",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-loach-lower-lip-lobes",
+    "text": "Hat die Unterlippe vier lange bartelähnliche Auswüchse?",
+    "feature": "loach-lower-lip-lobes",
+    "appliesToFishIds": [
+      "misgurnus-fossilis",
+      "misgurnus-anguillicaudatus",
+      "misgurnus-bipartitus",
+      "paramisgurnus-dabryanus",
+      "cobitis-bilineata",
+      "cobitis-elongatoides",
+      "spined-loach",
+      "sabanejewia-balcanica",
+      "sabanejewia-baltica"
+    ],
+    "yesDescription": "vier lange bartelähnliche Auswüchse an der Unterlippe",
+    "noDescription": "null bis zwei kurze bartelähnliche Auswüchse an der Unterlippe",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-mud-loach-stripes",
+    "text": "Verlaufen ein breiter Augen-Schwanz-Streifen und ein schmalerer Streifen ab dem Kiemendeckel?",
+    "feature": "mud-loach-stripes",
+    "appliesToFishIds": [
+      "misgurnus-fossilis",
+      "misgurnus-anguillicaudatus",
+      "misgurnus-bipartitus",
+      "paramisgurnus-dabryanus"
+    ],
+    "yesDescription": "breiter Augen-Schwanz-Streifen plus schmaler unterer Streifen",
+    "noDescription": "diese Streifenkombination fehlt",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-mud-loach-tail-spot",
+    "text": "Ist oben an der Schwanzflossenbasis normalerweise ein schwarzer Punkt vorhanden?",
+    "feature": "mud-loach-tail-spot",
+    "appliesToFishIds": [
+      "misgurnus-anguillicaudatus",
+      "misgurnus-bipartitus",
+      "paramisgurnus-dabryanus"
+    ],
+    "yesDescription": "schwarzer Punkt an oberer Schwanzflossenbasis; lamina circularis rund",
+    "noDescription": "schwarzer Punkt normalerweise fehlend; lamina circularis zapfenförmig",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-mud-loach-proportions",
+    "text": "Ist der Schwanzstiel 1,3–1,4-mal so lang wie der Abstand zwischen After- und Schwanzflossenansatz?",
+    "feature": "mud-loach-proportions",
+    "appliesToFishIds": [
+      "misgurnus-anguillicaudatus",
+      "misgurnus-bipartitus"
+    ],
+    "yesDescription": "Schwanzstiel- und Flossenabstände entsprechend dem Ostasiatischen Schlammpeitzger",
+    "noDescription": "Schwanzstiel- und Flossenabstände entsprechend dem Nordchinesischen Schlammpeitzger",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-spined-loach-pattern-groups",
+    "text": "Sind ein dorsaler und vier seitliche Längsbereiche ausgebildet?",
+    "feature": "spined-loach-pattern-groups",
+    "appliesToFishIds": [
+      "cobitis-bilineata",
+      "cobitis-elongatoides",
+      "spined-loach",
+      "sabanejewia-balcanica",
+      "sabanejewia-baltica"
+    ],
+    "yesDescription": "ein dorsaler und vier seitliche Längsbereiche",
+    "noDescription": "andersartiges Seitenmuster",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-cobitis-tail-points",
+    "text": "Sind zwei schwarze Punkte an der Basis der Schwanzflosse vorhanden?",
+    "feature": "cobitis-tail-points",
+    "appliesToFishIds": [
+      "cobitis-bilineata",
+      "cobitis-elongatoides",
+      "spined-loach"
+    ],
+    "yesDescription": "zwei schwarze Punkte an der Schwanzflossenbasis",
+    "noDescription": "keine zwei schwarzen Punkte an der Schwanzflossenbasis",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-cobitis-tail-spot-size",
+    "text": "Ist der schwarze Punkt an der Schwanzflosse meist mindestens so groß wie das Auge?",
+    "feature": "cobitis-tail-spot-size",
+    "appliesToFishIds": [
+      "cobitis-elongatoides",
+      "spined-loach"
+    ],
+    "yesDescription": "Schwanzflossenpunkt meist mindestens augengroß",
+    "noDescription": "Schwanzflossenpunkt mitunter kleiner als die Pupille",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-sabanejewia-pigment",
+    "text": "Fehlt schwarze Pigmentierung zwischen den seitlichen Flecken?",
+    "feature": "sabanejewia-pigment",
+    "appliesToFishIds": [
+      "sabanejewia-balcanica",
+      "sabanejewia-baltica"
+    ],
+    "yesDescription": "keine schwarze Pigmentierung zwischen den Seitenflecken",
+    "noDescription": "meist schwarze Pigmentierung zwischen den Seitenflecken",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-family-cyprinid-barbels-rays",
+    "text": "Sind zwei Bartelpaare vorhanden oder passen die Flossenstrahlen zur Karpfenfisch-Kombination?",
+    "feature": "family-cyprinid-barbels-rays",
+    "appliesToFishIds": [
+      "carp",
+      "barbus-barbus",
+      "crucian-carp",
+      "carassius-auratus",
+      "prussian-carp",
+      "carassius-langsdorfii",
+      "tench",
+      "romanogobio-uranoscopus",
+      "romanogobio-belingi",
+      "romanogobio-vladykovi",
+      "gudgeon",
+      "pseudorasbora-parva",
+      "bitterling",
+      "ctenopharyngodon-idella",
+      "hypophthalmichthys-nobilis",
+      "hypophthalmichthys-molitrix",
+      "pelecus-cultratus",
+      "chondrostoma-nasus",
+      "sunbleak",
+      "asp",
+      "vimba-vimba",
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento",
+      "bream",
+      "ballerus-ballerus",
+      "ballerus-sapa",
+      "rudd",
+      "pimephales-promelas",
+      "phoxinus-csikii",
+      "phoxinus-marsilii",
+      "phoxinus-morella",
+      "phoxinus-phoxinus",
+      "chub",
+      "telestes-souffia",
+      "rutilus-meidingeri",
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "zwei Bartelpaare oder charakteristische Karpfenfisch-Flossenstrahlen",
+    "noDescription": "höchstens ein Bartelpaar und andere Flossenstrahlen",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-carp-two-barbel-pairs",
+    "text": "Sind zwei Bartelpaare vorhanden?",
+    "feature": "carp-two-barbel-pairs",
+    "appliesToFishIds": [
+      "carp",
+      "barbus-barbus",
+      "crucian-carp",
+      "carassius-auratus",
+      "prussian-carp",
+      "carassius-langsdorfii"
+    ],
+    "yesDescription": "zwei Bartelpaare",
+    "noDescription": "keine Barteln",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-carp-dorsal-rays",
+    "text": "Hat die Rückenflosse 15–20 verzweigte Flossenstrahlen?",
+    "feature": "carp-dorsal-rays",
+    "appliesToFishIds": [
+      "carp",
+      "barbus-barbus"
+    ],
+    "yesDescription": "15–20 verzweigte Rückenflossenstrahlen",
+    "noDescription": "etwa 8½ verzweigte Rückenflossenstrahlen",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-carassius-crucian-shape",
+    "text": "Ist die Rückenflosse konvex und das Bauchfell weißlich?",
+    "feature": "carassius-crucian-shape",
+    "appliesToFishIds": [
+      "crucian-carp",
+      "carassius-auratus",
+      "prussian-carp",
+      "carassius-langsdorfii"
+    ],
+    "yesDescription": "konvexe Rückenflosse, schwach gesägter letzter einfacher Strahl und weißliches Bauchfell",
+    "noDescription": "gerade bis konkave Rückenflosse, kräftiger gesägter Strahl und schwärzliches Bauchfell",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-family-one-barbel-pair",
+    "text": "Ist genau ein Bartelpaar vorhanden?",
+    "feature": "family-one-barbel-pair",
+    "appliesToFishIds": [
+      "tench",
+      "romanogobio-uranoscopus",
+      "romanogobio-belingi",
+      "romanogobio-vladykovi",
+      "gudgeon",
+      "pseudorasbora-parva",
+      "bitterling",
+      "ctenopharyngodon-idella",
+      "hypophthalmichthys-nobilis",
+      "hypophthalmichthys-molitrix",
+      "pelecus-cultratus",
+      "chondrostoma-nasus",
+      "sunbleak",
+      "asp",
+      "vimba-vimba",
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento",
+      "bream",
+      "ballerus-ballerus",
+      "ballerus-sapa",
+      "rudd",
+      "pimephales-promelas",
+      "phoxinus-csikii",
+      "phoxinus-marsilii",
+      "phoxinus-morella",
+      "phoxinus-phoxinus",
+      "chub",
+      "telestes-souffia",
+      "rutilus-meidingeri",
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "genau ein Bartelpaar",
+    "noDescription": "keine Barteln",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-family-tench-combination",
+    "text": "Hat der Fisch 96–115 Seitenlinienschuppen, eine goldgrüne Färbung und einen hochrückigen Körper?",
+    "feature": "family-tench-combination",
+    "appliesToFishIds": [
+      "tench",
+      "romanogobio-uranoscopus",
+      "romanogobio-belingi",
+      "romanogobio-vladykovi",
+      "gudgeon",
+      "pseudorasbora-parva"
+    ],
+    "yesDescription": "96–115 Seitenlinienschuppen, goldgrüne Färbung und hochrückiger Körper",
+    "noDescription": "39–44 Seitenlinienschuppen, braungraue Färbung und langgestreckter Körper",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-gudgeon-barbel-mouth",
+    "text": "Ist ein Bartelpaar vorhanden und das Maul unterständig?",
+    "feature": "gudgeon-barbel-mouth",
+    "appliesToFishIds": [
+      "romanogobio-uranoscopus",
+      "romanogobio-belingi",
+      "romanogobio-vladykovi",
+      "gudgeon",
+      "pseudorasbora-parva"
+    ],
+    "yesDescription": "ein Bartelpaar und unterständiges Maul",
+    "noDescription": "keine Barteln und oberständiges Maul",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-gudgeon-tail-depth",
+    "text": "Beträgt die Tiefe des Schwanzstiels etwa das 2,6- bis 4,2-Fache seiner Länge?",
+    "feature": "gudgeon-tail-depth",
+    "appliesToFishIds": [
+      "romanogobio-uranoscopus",
+      "romanogobio-belingi",
+      "romanogobio-vladykovi",
+      "gudgeon"
+    ],
+    "yesDescription": "relativ tiefer Schwanzstiel",
+    "noDescription": "relativ schlanker Schwanzstiel",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-romanogobio-scale-ridges",
+    "text": "Sind Epithelkämme auf den dorsalen Schuppen vorhanden?",
+    "feature": "romanogobio-scale-ridges",
+    "appliesToFishIds": [
+      "romanogobio-uranoscopus",
+      "romanogobio-belingi",
+      "romanogobio-vladykovi"
+    ],
+    "yesDescription": "Epithelkämme auf dorsalen Schuppen",
+    "noDescription": "keine Epithelkämme auf dorsalen Schuppen",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-romanogobio-region",
+    "text": "Stammt der Fisch aus Rhein, Elbe oder Oder und liegt der After eher nahe der Bauchflossenbasis?",
+    "feature": "romanogobio-region",
+    "appliesToFishIds": [
+      "romanogobio-belingi",
+      "romanogobio-vladykovi"
+    ],
+    "yesDescription": "Rhein-, Elbe- oder Odergebiet; After eher nahe der Bauchflossenbasis",
+    "noDescription": "Donaueinzugsgebiet; After eher mittig",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-family-tail-band",
+    "text": "Ist ein bläulich-graues Längsband auf dem Schwanzstiel vorhanden?",
+    "feature": "family-tail-band",
+    "appliesToFishIds": [
+      "bitterling",
+      "ctenopharyngodon-idella",
+      "hypophthalmichthys-nobilis",
+      "hypophthalmichthys-molitrix",
+      "pelecus-cultratus",
+      "chondrostoma-nasus",
+      "sunbleak",
+      "asp",
+      "vimba-vimba",
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento",
+      "bream",
+      "ballerus-ballerus",
+      "ballerus-sapa",
+      "rudd",
+      "pimephales-promelas",
+      "phoxinus-csikii",
+      "phoxinus-marsilii",
+      "phoxinus-morella",
+      "phoxinus-phoxinus",
+      "chub",
+      "telestes-souffia",
+      "rutilus-meidingeri",
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "bläulich-graues Längsband auf dem Schwanzstiel",
+    "noDescription": "kein bläulich-graues Längsband auf dem Schwanzstiel",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-family-eye-position",
+    "text": "Liegen die Augen unterhalb oder in der Mitte des Kopfes und wirken sie relativ klein?",
+    "feature": "family-eye-position",
+    "appliesToFishIds": [
+      "ctenopharyngodon-idella",
+      "hypophthalmichthys-nobilis",
+      "hypophthalmichthys-molitrix",
+      "pelecus-cultratus",
+      "chondrostoma-nasus",
+      "sunbleak",
+      "asp",
+      "vimba-vimba",
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento",
+      "bream",
+      "ballerus-ballerus",
+      "ballerus-sapa",
+      "rudd",
+      "pimephales-promelas",
+      "phoxinus-csikii",
+      "phoxinus-marsilii",
+      "phoxinus-morella",
+      "phoxinus-phoxinus",
+      "chub",
+      "telestes-souffia",
+      "rutilus-meidingeri",
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "tief oder mittig liegende, relativ kleine Augen",
+    "noDescription": "mittig oder hoch liegende, relativ große Augen",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-xenocyprid-scale-count",
+    "text": "Sind 40–45 Seitenlinienschuppen vorhanden?",
+    "feature": "xenocyprid-scale-count",
+    "appliesToFishIds": [
+      "ctenopharyngodon-idella",
+      "hypophthalmichthys-nobilis",
+      "hypophthalmichthys-molitrix"
+    ],
+    "yesDescription": "40–45 große Seitenlinienschuppen",
+    "noDescription": "91–124 kleine Seitenlinienschuppen",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-xenocyprid-pectoral-keel",
+    "text": "Reichen die Brustflossen hinter den Bauchflossenansatz und ist die vordere Bauchkante abgerundet?",
+    "feature": "xenocyprid-pectoral-keel",
+    "appliesToFishIds": [
+      "hypophthalmichthys-nobilis",
+      "hypophthalmichthys-molitrix"
+    ],
+    "yesDescription": "lange Brustflossen und abgerundete vordere Bauchkante",
+    "noDescription": "kürzere Brustflossen und kielförmige vordere Bauchkante",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-leuciscid-wavy-line",
+    "text": "Ist die Seitenlinie vollständig und auffällig gewellt?",
+    "feature": "leuciscid-wavy-line",
+    "appliesToFishIds": [
+      "pelecus-cultratus",
+      "chondrostoma-nasus",
+      "sunbleak",
+      "asp",
+      "vimba-vimba",
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento",
+      "bream",
+      "ballerus-ballerus",
+      "ballerus-sapa",
+      "rudd",
+      "pimephales-promelas",
+      "phoxinus-csikii",
+      "phoxinus-marsilii",
+      "phoxinus-morella",
+      "phoxinus-phoxinus",
+      "chub",
+      "telestes-souffia",
+      "rutilus-meidingeri",
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "vollständige, auffällig gewellte Seitenlinie",
+    "noDescription": "gerade, leicht gebogene, unvollständige oder fehlende Seitenlinie",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-leuciscid-nase-mouth",
+    "text": "Ist das Maul gerade, die Unterlippe scharfkantig verhornt und die Schnauze nasenartig verlängert?",
+    "feature": "leuciscid-nase-mouth",
+    "appliesToFishIds": [
+      "chondrostoma-nasus",
+      "sunbleak",
+      "asp",
+      "vimba-vimba",
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento",
+      "bream",
+      "ballerus-ballerus",
+      "ballerus-sapa",
+      "rudd",
+      "pimephales-promelas",
+      "phoxinus-csikii",
+      "phoxinus-marsilii",
+      "phoxinus-morella",
+      "phoxinus-phoxinus",
+      "chub",
+      "telestes-souffia",
+      "rutilus-meidingeri",
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "gerades Maul, scharfkantig verhornte Unterlippe und nasenartige Schnauze",
+    "noDescription": "diese Maul- und Schnauzenkombination fehlt",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-leuciscid-belly-keel",
+    "text": "Ist die Bauchkante zwischen Bauch- und Afterflosse kielförmig und meist schuppenlos?",
+    "feature": "leuciscid-belly-keel",
+    "appliesToFishIds": [
+      "sunbleak",
+      "asp",
+      "vimba-vimba",
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento",
+      "bream",
+      "ballerus-ballerus",
+      "ballerus-sapa",
+      "rudd",
+      "pimephales-promelas",
+      "phoxinus-csikii",
+      "phoxinus-marsilii",
+      "phoxinus-morella",
+      "phoxinus-phoxinus",
+      "chub",
+      "telestes-souffia",
+      "rutilus-meidingeri",
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "kielförmige, meist schuppenlose hintere Bauchkante",
+    "noDescription": "abgerundete oder vollständig beschuppte hintere Bauchkante",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-leuciscid-anal-rays-low",
+    "text": "Hat die Afterflosse 11–23½ verzweigte Flossenstrahlen?",
+    "feature": "leuciscid-anal-rays-low",
+    "appliesToFishIds": [
+      "sunbleak",
+      "asp",
+      "vimba-vimba",
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento",
+      "bream",
+      "ballerus-ballerus",
+      "ballerus-sapa"
+    ],
+    "yesDescription": "11–23½ verzweigte Afterflossenstrahlen",
+    "noDescription": "23–48½ verzweigte Afterflossenstrahlen",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-leuciscid-lateral-line-incomplete",
+    "text": "Ist die Seitenlinie unvollständig?",
+    "feature": "leuciscid-lateral-line-incomplete",
+    "appliesToFishIds": [
+      "sunbleak",
+      "asp",
+      "vimba-vimba",
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento"
+    ],
+    "yesDescription": "unvollständige Seitenlinie",
+    "noDescription": "vollständige Seitenlinie",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-leuciscid-asp-jaw",
+    "text": "Ist ein Höcker auf dem Unterkiefer vorhanden und reicht die Maulspalte bis unter das Auge?",
+    "feature": "leuciscid-asp-jaw",
+    "appliesToFishIds": [
+      "asp",
+      "vimba-vimba",
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento"
+    ],
+    "yesDescription": "Unterkieferhöcker und weit bis unter das Auge reichende Maulspalte",
+    "noDescription": "kein Unterkieferhöcker und kürzere Maulspalte",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-leuciscid-vimba-snout",
+    "text": "Ist ein dunkler nasenartiger Fortsatz auf der Schnauze vorhanden?",
+    "feature": "leuciscid-vimba-snout",
+    "appliesToFishIds": [
+      "vimba-vimba",
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento"
+    ],
+    "yesDescription": "dunkler nasenartiger Schnauzenfortsatz",
+    "noDescription": "kein dunkler nasenartiger Schnauzenfortsatz",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-leuciscid-schneider-color",
+    "text": "Ist die Seitenlinie schwarz pigmentiert, ein dunkler Seitenstreifen vorhanden und sind Flossenansätze rötlich?",
+    "feature": "leuciscid-schneider-color",
+    "appliesToFishIds": [
+      "alburnoides-bipunctatus",
+      "white-bream",
+      "bleak",
+      "alburnus-mento"
+    ],
+    "yesDescription": "schwarz pigmentierte Seitenlinie, dunkler Seitenstreifen und rötliche Flossenansätze",
+    "noDescription": "diese Pigment- und Flossenkombination fehlt",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-leuciscid-blicca-shape",
+    "text": "Ist der Fisch hochrückig, mit orange-rötlichen Flossenansätzen und 19–23 Afterflossenstrahlen?",
+    "feature": "leuciscid-blicca-shape",
+    "appliesToFishIds": [
+      "white-bream",
+      "bleak",
+      "alburnus-mento"
+    ],
+    "yesDescription": "hochrückig, orange-rötliche Flossenansätze, 19–23 Afterflossenstrahlen",
+    "noDescription": "andere Kombination aus Körperform, Flossenfarbe und Strahlenzahl",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-leuciscid-alburnus-rays",
+    "text": "Hat die Afterflosse 17–20½ verzweigte Flossenstrahlen?",
+    "feature": "leuciscid-alburnus-rays",
+    "appliesToFishIds": [
+      "bleak",
+      "alburnus-mento"
+    ],
+    "yesDescription": "17–20½ verzweigte Afterflossenstrahlen",
+    "noDescription": "15–17½ verzweigte Afterflossenstrahlen",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-leuciscid-long-anal",
+    "text": "Hat die Afterflosse 23–30½ verzweigte Strahlen und ist das Maul vorstülpbar?",
+    "feature": "leuciscid-long-anal",
+    "appliesToFishIds": [
+      "bream",
+      "ballerus-ballerus",
+      "ballerus-sapa"
+    ],
+    "yesDescription": "23–30½ verzweigte Afterflossenstrahlen und vorstülpbares Maul",
+    "noDescription": "33–48½ verzweigte Afterflossenstrahlen und nicht vorstülpbares Maul",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-leuciscid-ballerus-mouth",
+    "text": "Ist das Maul endständig bis leicht oberständig?",
+    "feature": "leuciscid-ballerus-mouth",
+    "appliesToFishIds": [
+      "ballerus-ballerus",
+      "ballerus-sapa"
+    ],
+    "yesDescription": "endständiges bis leicht oberständiges Maul",
+    "noDescription": "leicht unterständiges Maul",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-leuciscid-upturned-mouth",
+    "text": "Ist das Maul oberständig?",
+    "feature": "leuciscid-upturned-mouth",
+    "appliesToFishIds": [
+      "rudd",
+      "pimephales-promelas",
+      "phoxinus-csikii",
+      "phoxinus-marsilii",
+      "phoxinus-morella",
+      "phoxinus-phoxinus",
+      "chub",
+      "telestes-souffia",
+      "rutilus-meidingeri",
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "oberständiges Maul",
+    "noDescription": "endständiges oder unterständiges Maul",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-leuciscid-anal-shape",
+    "text": "Ist der Rand der Afterflosse konvex bis gerade?",
+    "feature": "leuciscid-anal-shape",
+    "appliesToFishIds": [
+      "pimephales-promelas",
+      "phoxinus-csikii",
+      "phoxinus-marsilii",
+      "phoxinus-morella",
+      "phoxinus-phoxinus",
+      "chub",
+      "telestes-souffia",
+      "rutilus-meidingeri",
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "konvexer bis gerader Afterflossenrand",
+    "noDescription": "konkaver Afterflossenrand",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-leuciscid-dorsal-serration",
+    "text": "Ist der letzte einfache Rückenflossenstrahl deutlich länger und gesägt?",
+    "feature": "leuciscid-dorsal-serration",
+    "appliesToFishIds": [
+      "pimephales-promelas",
+      "phoxinus-csikii",
+      "phoxinus-marsilii",
+      "phoxinus-morella",
+      "phoxinus-phoxinus",
+      "chub"
+    ],
+    "yesDescription": "verlängerter, gesägter letzter einfacher Rückenflossenstrahl",
+    "noDescription": "letzter einfacher Rückenflossenstrahl etwa so lang wie der erste gegabelte",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-leuciscid-small-scales-dorsal",
+    "text": "Sind die Schuppen klein und beginnt die Rückenflosse weit hinter dem Bauchflossenursprung?",
+    "feature": "leuciscid-small-scales-dorsal",
+    "appliesToFishIds": [
+      "phoxinus-csikii",
+      "phoxinus-marsilii",
+      "phoxinus-morella",
+      "phoxinus-phoxinus",
+      "chub"
+    ],
+    "yesDescription": "kleine Schuppen und weit hinten beginnende Rückenflosse",
+    "noDescription": "große Schuppen und Rückenflosse über oder knapp hinter den Bauchflossen",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-leuciscid-orange-line",
+    "text": "Enthält die Seitenlinie orange Pigmente und ist meist ein deutlicher Mittelstreifen vorhanden?",
+    "feature": "leuciscid-orange-line",
+    "appliesToFishIds": [
+      "telestes-souffia",
+      "rutilus-meidingeri",
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "orange Pigmente an der Seitenlinie und meist deutlicher Mittelstreifen",
+    "noDescription": "keine orange Pigmentierung; Mittelstreifen fehlt oder ist blass",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-leuciscid-perlfisch-shape",
+    "text": "Ist der Körper langgestreckt, fast rund im Querschnitt und trägt 62–67 Seitenlinienschuppen?",
+    "feature": "leuciscid-perlfisch-shape",
+    "appliesToFishIds": [
+      "rutilus-meidingeri",
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "langgestreckter, fast runder Körper mit 62–67 Seitenlinienschuppen",
+    "noDescription": "meist hochrückiger, seitlich abgeflachter Körper mit 41–60 Seitenlinienschuppen",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-leuciscid-final-mouth",
+    "text": "Ist das Maul endständig?",
+    "feature": "leuciscid-final-mouth",
+    "appliesToFishIds": [
+      "roach",
+      "ide",
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "endständiges Maul",
+    "noDescription": "leicht unterständiges Maul",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-leuciscid-roach-ide-scales",
+    "text": "Sind 41–46 Seitenlinienschuppen vorhanden?",
+    "feature": "leuciscid-roach-ide-scales",
+    "appliesToFishIds": [
+      "roach",
+      "ide"
+    ],
+    "yesDescription": "41–46 Seitenlinienschuppen",
+    "noDescription": "55–62 Seitenlinienschuppen",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-leuciscid-dace-virgo-rays",
+    "text": "Hat die Afterflosse 8–10½ verzweigte Strahlen?",
+    "feature": "leuciscid-dace-virgo-rays",
+    "appliesToFishIds": [
+      "leuciscus-leuciscus",
+      "rutilus-virgo"
+    ],
+    "yesDescription": "8–10½ verzweigte Afterflossenstrahlen",
+    "noDescription": "11–12½ verzweigte Afterflossenstrahlen",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-petromyz-mouth-disc",
+    "text": "Trägt die Mundscheibe viele Zähne in einer deutlichen Kreisformation?",
+    "feature": "petromyz-mouth-disc",
+    "appliesToFishIds": [
+      "petromyzon-marinus",
+      "eudontomyzon-vladykovi",
+      "lampetra-fluviatilis",
+      "lampetra-planeri"
+    ],
+    "yesDescription": "viele Zähne in Kreisformation auf der Mundscheibe",
+    "noDescription": "Mundscheibe ohne viele kreisförmig angeordnete Zähne",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-petromyz-exolateral-teeth",
+    "text": "Sind die exolateralen Zähne in mehreren Reihen angeordnet?",
+    "feature": "petromyz-exolateral-teeth",
+    "appliesToFishIds": [
+      "eudontomyzon-vladykovi",
+      "lampetra-fluviatilis",
+      "lampetra-planeri"
+    ],
+    "yesDescription": "mehrere Reihen exolateraler Zähne",
+    "noDescription": "nur eine Reihe exolateraler Zähne",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-petromyz-habitat-length",
+    "text": "Stammt das adulte Tier eher aus einem Fluss und kann es bis etwa 45 cm lang sein?",
+    "feature": "petromyz-habitat-length",
+    "appliesToFishIds": [
+      "lampetra-fluviatilis",
+      "lampetra-planeri"
+    ],
+    "yesDescription": "adult eher in Flüssen und bis etwa 45 cm lang",
+    "noDescription": "adult eher in Bächen oder kleinen Flüssen und bis etwa 19 cm lang",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 5–32, Abschnitte 3.1–3.2"
       }
     ]
   }

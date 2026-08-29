@@ -1,38 +1,40 @@
 # Fachliche Datengrundlage
 
-## Vorkommen und Namen
+## Artenumfang und Namen
 
-Die Artenauswahl und wissenschaftlichen Namen wurden gegen die **Rote Liste der Süßwasserfische und Rundmäuler Hamburgs
-2026** der Hamburger Umweltbehörde geprüft, insbesondere Tabelle 2 auf den Druckseiten 11–12 und das Artenverzeichnis
-auf den Seiten 104–105.
+Die App enthält die vollständigen **119 Arten** des grafischen GfI-Bestimmungsschlüssels. Maßgeblich sind Tabelle 1 auf
+Druckseite 3 und die 29 nummerierten Familienabschnitte auf den Seiten 11–32. Grundlage des Schlüssels ist die **Rote
+Liste und Gesamtartenliste der sich im Süßwasser reproduzierenden Fische und Neunaugen Deutschlands** von Freyhof et al.
+(2023).
 
-- „Brassen“ wird entsprechend der aktuellen Hamburger Liste als **Blei (Brassen)** geführt.
-- „Rotauge“ wird als Synonym in **Plötze (Rotauge)** erhalten.
-- Die im Konzept genannte „Flussgrundel“ ist in der Hamburger Liste 2026 nicht als etablierte Art enthalten. Sie wurde
-  durch die etablierte **Strandgrundel (Pomatoschistus microps)** ersetzt.
-- Die Binnenform von *Salmo trutta* bleibt nutzerverständlich als **Bachforelle** bezeichnet; die Behörde führt das
-  Taxon als „Forelle“.
+Der ursprüngliche Hamburger MVP-Filter ist damit aufgehoben. Enthalten sind nun auch regional endemische Arten,
+etablierte gebietsfremde Arten sowie regelmäßig in untere Flusssysteme einwandernde Arten, sofern sie der GfI-Schlüssel
+aufführt.
 
-## Sichtbare Merkmale
+## Bestimmungsmerkmale
 
-Die Fragen und Merkmalsprofile orientieren sich am **Grafischen Bestimmungsschlüssel für die Süßwasserfische
-Deutschlands** von Stahl, Brunken, Geiger und Herder (2025), Abschnitte 3.1 und 3.2 auf den Seiten 6–31.
+Die 113 Fragen und Merkmalsprofile bilden den **Grafischen Bestimmungsschlüssel für die Süßwasserfische Deutschlands**
+von Stahl, Brunken, Geiger und Herder (2025), Abschnitte 3.1 und 3.2 auf den Seiten 5–32, als datengetriebenen binären
+Baum ab.
 
-Aufgenommen wurden nur Merkmale, die am äußeren Erscheinungsbild beurteilt werden können. Saisonale Färbungen,
-Geschlechtsmerkmale und typische statt tatsächlich beobachtbare Körpergrößen wurden nicht verwendet. Die Boolean-Profile
-bilden diagnostische Merkmalskombinationen adulter Tiere ab; individuelle Abweichungen bleiben möglich. Deshalb
-kennzeichnet die Oberfläche das Ergebnis ausdrücklich als Bestimmungshilfe.
+Der Schlüssel arbeitet überwiegend mit äußerlich sichtbaren Merkmalen adulter Tiere. Einzelne Schritte benötigen
+zusätzlich Schuppen- oder Flossenstrahlzählungen, Kiemenreusenmerkmale, Körpermaße, Lebensraum oder Verbreitungsgebiet.
+Die Oberfläche kennzeichnet das Ergebnis deshalb ausdrücklich als Bestimmungshilfe.
+
+Zwei Gruppen bleiben bewusst gleichwertige Mehrfachtreffer: **Goldfisch, Giebel und Ginbuna** lassen sich laut GfI nur
+molekular zuverlässig trennen; für die vier deutschen **Phoxinus**-Arten fehlen durchgängig eindeutige äußere Merkmale.
+Der Datenprüfbericht weist beide identischen Profilgruppen aus.
 
 Die maschinenlesbaren Quellen und Seitenverweise stehen in `src/data/sources.json`, `questions.json` und bei jeder Art
 in `fish.json`. `npm run data:report` weist Umfang und identische Merkmalsprofile automatisch aus.
 
-Die ausführlichen Ergebnisbeschreibungen in `src/data/fish-details.json` fassen die äußerlich erkennbaren Merkmale
-dieser Datengrundlage in nutzerfreundlicher Sprache zusammen. Sie werden getrennt von der binären Merkmalsmatrix
-gepflegt und vollständig gegen die 30 Arten validiert.
+Die Ergebnisbeschreibungen in `src/data/fish-details.json` fassen die jeweils entscheidenden GfI-Merkmale in
+nutzerfreundlicher Sprache zusammen. Sie werden vollständig gegen alle 119 Arten validiert.
 
 ## Bilder und Lizenzen
 
-Jede Art besitzt ein lokal gespeichertes Foto aus Wikimedia Commons. Die zugehörigen Urheber-, Lizenz- und Quelldaten
-stehen in `src/data/images.json` und werden unmittelbar unter dem jeweiligen Bild angezeigt. `npm run images:refresh`
-lädt die Bilder und ihre aktuellen Commons-Metadaten reproduzierbar neu. Die lokale Kopie sorgt dafür, dass auch die
-Ergebnisbilder nach dem ersten App-Aufruf offline verfügbar sind.
+Verfügbare Artfotos stammen aus Wikimedia Commons und werden lokal gespeichert. Die zugehörigen Urheber-, Lizenz- und
+Quelldaten stehen in `src/data/images.json` und werden unmittelbar unter dem jeweiligen Bild angezeigt. Wo kein frei
+lizenziertes Wikipedia-Titelbild verfügbar ist, zeigt die App ausdrücklich einen Platzhalter statt eines möglicherweise
+falsch zugeordneten Fotos. `npm run images:refresh` ergänzt verfügbare Bilder und Metadaten reproduzierbar. Lokale Fotos
+und Platzhalter sind nach dem ersten App-Aufruf offline verfügbar.

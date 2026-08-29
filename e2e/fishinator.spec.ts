@@ -4,9 +4,9 @@ test('mobile Bestimmungsrunde startet und reagiert', async ({page}) => {
   await page.goto('./');
   await expect(page.getByRole('heading', {name: 'Welcher Fisch war das?'})).toBeVisible();
   await page.getByRole('button', {name: /Bestimmung starten/i}).click();
-  await expect(page.getByText('Frage 1 von 20')).toBeVisible();
+  await expect(page.getByText('Frage 1 von 30')).toBeVisible();
   await page.getByRole('button', {name: /Ja/i}).click();
-  await expect(page.getByText(/Frage 2 von 20|Treffer|Nicht weiter trennbar/)).toBeVisible();
+  await expect(page.getByText(/Frage 2 von 30|Treffer|Nicht weiter trennbar/)).toBeVisible();
 });
 
 test('Manifest und Offline-Neuladen funktionieren', async ({context, page}) => {

@@ -1,16 +1,8 @@
 import {useMemo, useState} from 'react';
 import {useRegisterSW} from 'virtual:pwa-register/react';
 import {loadFishinatorData} from './data';
-import {
-  DEFAULT_MAX_QUESTIONS,
-  FishinatorEngine,
-} from './engine/FishinatorEngine';
-import type {
-  EngineSnapshot,
-  FishDetail,
-  FishImage,
-  FishinatorData,
-} from './models/types';
+import {DEFAULT_MAX_QUESTIONS, FishinatorEngine,} from './engine/FishinatorEngine';
+import type {EngineSnapshot, FishDetail, FishImage, FishinatorData,} from './models/types';
 
 type DataResult =
     | { data: FishinatorData; error: null }
@@ -72,36 +64,44 @@ function UpdatePrompt({canReload}: { canReload: boolean }) {
   );
 }
 
-function AppHeader() {
+function AppHeader({fishCount}: { fishCount: number }) {
   return (
       <header className="app-header">
-        <a className="wordmark" href="./" aria-label="Fishinator Hamburg – Startseite">
+        <a className="wordmark" href="./" aria-label="Fishinator Deutschland – Startseite">
           <span className="brand-dot" aria-hidden="true"/>
           <span>Fishinator</span>
-          <small>Hamburg</small>
+          <small>Deutschland</small>
         </a>
-        <span className="local-badge">30 Hamburger Arten</span>
+        <span className="local-badge">{fishCount} Arten im GfI-Schlüssel</span>
       </header>
   );
 }
 
-function StartScreen({onStart}: { onStart: () => void }) {
+function StartScreen({
+                       onStart,
+                       fishCount,
+                       questionCount,
+                     }: {
+  onStart: () => void;
+  fishCount: number;
+  questionCount: number;
+}) {
   return (
       <section className="game-card start-card" aria-labelledby="start-title">
         <div className="watermark" aria-hidden="true">?</div>
-        <p className="eyebrow">Fischbestimmung für Hamburg</p>
+        <p className="eyebrow">Deutschlands Süßwasserfische</p>
         <h1 id="start-title">Welcher Fisch war das?</h1>
         <p className="intro">
           Denk an den Fisch, den du gesehen oder gefangen hast. Ich nähere mich
-          ihm mit höchstens 20 klaren Ja-/Nein-Fragen.
+          ihm entlang des GfI-Bestimmungsschlüssels mit höchstens {DEFAULT_MAX_QUESTIONS} klaren Ja-/Nein-Fragen.
         </p>
         <button className="primary-button" type="button" onClick={onStart}>
           Bestimmung starten
           <span aria-hidden="true">→</span>
         </button>
         <ul className="facts" aria-label="Eigenschaften der Bestimmung">
-          <li><strong>30</strong> Arten</li>
-          <li><strong>36</strong> Merkmale</li>
+          <li><strong>{fishCount}</strong> Arten</li>
+          <li><strong>{questionCount}</strong> Schlüsselmerkmale</li>
           <li><strong>100 %</strong> offline</li>
         </ul>
       </section>
@@ -165,7 +165,7 @@ const resultCopy = {
     body: 'Vielleicht war eine Antwort anders gemeint oder die Art ist noch nicht enthalten.',
   },
   'question-limit': {
-    eyebrow: '20 Fragen erreicht',
+    eyebrow: 'Fragenlimit erreicht',
     title: 'Diese Arten kommen infrage.',
     body: 'Sie passen gleich gut zu deinen Antworten und werden deshalb nicht gerankt.',
   },
@@ -203,6 +203,10 @@ function ResultScreen({
               <figure className="fish-photo">
                 <img src={exactImage.src} alt={exactImage.alt} decoding="async"/>
                 <figcaption>
+                  {exactImage.isPlaceholder ? (
+                      'Für diese Art ist derzeit kein frei lizenziertes Artfoto verfügbar.'
+                  ) : (
+                      <>
                   Foto:{' '}
                   <a href={exactImage.sourceUrl} target="_blank" rel="noreferrer">
                     {exactImage.creator}
@@ -213,6 +217,8 @@ function ResultScreen({
                         {exactImage.license}
                       </a>
                   ) : exactImage.license}
+                      </>
+                  )}
                 </figcaption>
               </figure>
               <div className="fish-profile-copy">
@@ -247,7 +253,10 @@ function ResultScreen({
           Neu starten
           <span aria-hidden="true">↻</span>
         </button>
-        <p className="result-note">Bestimmungshilfe auf Basis sichtbarer Merkmale – ohne Gewähr.</p>
+        <p className="result-note">
+          Bestimmungshilfe für adulte Tiere nach dem GfI-Schlüssel – einzelne Schritte können Zählungen,
+          Vergrößerung oder Herkunftsangaben erfordern.
+        </p>
       </section>
   );
 }
@@ -268,10 +277,14 @@ function FishinatorExperience({data}: { data: FishinatorData }) {
 
   return (
       <main className="app-shell">
-        <AppHeader/>
+        <AppHeader fishCount={data.fish.length}/>
         <div className="content-wrap">
           {snapshot.phase === 'idle' ? (
-              <StartScreen onStart={() => setSnapshot(engine.start())}/>
+              <StartScreen
+                  fishCount={data.fish.length}
+                  questionCount={data.questions.length}
+                  onStart={() => setSnapshot(engine.start())}
+              />
           ) : null}
           {snapshot.phase === 'asking' ? (
               <QuestionScreen
@@ -289,8 +302,8 @@ function FishinatorExperience({data}: { data: FishinatorData }) {
           ) : null}
         </div>
         <footer className="app-footer">
-          <span>Elbe · Alster · Bille · Fleete</span>
-          <span>Quellengeprüfte Profile</span>
+          <span>Deutschlands Flüsse · Seen · Küstenzuflüsse</span>
+          <span>Nach dem GfI-Schlüssel 2025</span>
         </footer>
         <UpdatePrompt canReload={snapshot.phase !== 'asking'}/>
       </main>

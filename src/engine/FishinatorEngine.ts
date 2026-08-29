@@ -1,11 +1,6 @@
-import type {
-  EngineSnapshot,
-  FinishReason,
-  Fish,
-  Question,
-} from '../models/types';
+import type {EngineSnapshot, FinishReason, Fish, Question,} from '../models/types';
 
-export const DEFAULT_MAX_QUESTIONS = 20;
+export const DEFAULT_MAX_QUESTIONS = 30;
 
 export function filterCandidates(
     candidates: Fish[],
@@ -36,6 +31,10 @@ export function chooseBestQuestion(
 
   for (const question of questions) {
     if (alreadyAsked.has(question.id)) continue;
+    if (
+        question.appliesToFishIds &&
+        !candidates.every((fish) => question.appliesToFishIds!.includes(fish.id))
+    ) continue;
 
     const yesCount = candidates.reduce(
         (count, fish) => count + Number(fish.features[question.feature]),

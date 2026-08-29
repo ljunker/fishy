@@ -6,11 +6,11 @@ describe('Fachdaten', () => {
   const data = loadFishinatorData();
 
   it('enthält den vereinbarten MVP-Umfang', () => {
-    expect(data.fish).toHaveLength(30);
-    expect(data.questions.length).toBeGreaterThanOrEqual(30);
+    expect(data.fish).toHaveLength(119);
+    expect(data.questions).toHaveLength(113);
     expect(data.sources.length).toBeGreaterThanOrEqual(2);
-    expect(data.details).toHaveLength(30);
-    expect(data.images).toHaveLength(30);
+    expect(data.details).toHaveLength(119);
+    expect(data.images).toHaveLength(119);
   });
 
   it('besitzt für jede Art genau eine Beschreibung und ein lizenziertes Bild', () => {
@@ -19,13 +19,15 @@ describe('Fachdaten', () => {
     expect(data.images.map((entry) => entry.fishId).sort()).toEqual(fishIds);
 
     for (const detail of data.details) {
-      expect(detail.characteristics.length).toBeGreaterThanOrEqual(3);
+      expect(detail.characteristics.length).toBeGreaterThanOrEqual(2);
     }
     for (const image of data.images) {
-      expect(image.src).toMatch(/^\.\/fish\/.+\.jpg$/);
+      expect(image.src).toMatch(/^(?:\.\/fish\/.+\.(?:jpg|png|webp)|\.\/icon-512\.png)$/);
       expect(image.creator).not.toBe('');
       expect(image.license).not.toBe('');
-      expect(image.sourceUrl).toMatch(/^https:\/\/commons\.wikimedia\.org\//);
+      if (!image.isPlaceholder) {
+        expect(image.sourceUrl).toMatch(/^https:\/\/commons\.wikimedia\.org\//);
+      }
     }
   });
 
@@ -37,7 +39,7 @@ describe('Fachdaten', () => {
     }
   });
 
-  it('führt jede Art mit wahrheitsgemäßen Profilantworten in höchstens 20 Fragen zum Ergebnis', () => {
+  it('führt jede Art mit wahrheitsgemäßen Profilantworten in höchstens 30 Fragen zum Ergebnis', () => {
     for (const target of data.fish) {
       const engine = new FishinatorEngine(data.fish, data.questions);
       let snapshot = engine.start();
@@ -48,15 +50,20 @@ describe('Fachdaten', () => {
         snapshot = engine.answer(target.features[currentQuestion!.feature]);
       }
 
-      expect(snapshot.answeredCount).toBeLessThanOrEqual(20);
+      expect(snapshot.answeredCount).toBeLessThanOrEqual(30);
       expect(snapshot.candidates.map((candidate) => candidate.id)).toContain(target.id);
     }
   });
 
-  it('hat keine identischen Merkmalsprofile', () => {
-    const signatures = data.fish.map((entry) =>
-        data.questions.map((question) => Number(entry.features[question.feature])).join(''),
-    );
-    expect(new Set(signatures).size).toBe(signatures.length);
+  it('weist nur die fachlich nicht äußerlich trennbaren Profilgruppen aus', () => {
+    const groups = new Map<string, string[]>();
+    for (const entry of data.fish) {
+      const signature = data.questions.map((question) => Number(entry.features[question.feature])).join('');
+      groups.set(signature, [...(groups.get(signature) ?? []), entry.scientificName]);
+    }
+    expect([...groups.values()].filter((group) => group.length > 1)).toEqual([
+      ['Carassius auratus', 'Carassius gibelio', 'Carassius langsdorfii'],
+      ['Phoxinus csikii', 'Phoxinus marsilii', 'Phoxinus morella', 'Phoxinus phoxinus'],
+    ]);
   });
 });

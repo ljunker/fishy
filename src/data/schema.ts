@@ -27,24 +27,28 @@ const questionSchema = z.object({
   id: z.string().trim().min(1),
   text: z.string().trim().min(1),
   feature: z.string().trim().min(1),
+  appliesToFishIds: z.array(z.string().trim().min(1)).min(2),
+  yesDescription: z.string().trim().min(1),
+  noDescription: z.string().trim().min(1),
   sourceRefs: z.array(sourceReferenceSchema).min(1),
 });
 
 const fishDetailSchema = z.object({
   fishId: z.string().trim().min(1),
   description: z.string().trim().min(1),
-  characteristics: z.array(z.string().trim().min(1)).min(3).max(6),
+  characteristics: z.array(z.string().trim().min(1)).min(2).max(6),
 });
 
 const fishImageSchema = z.object({
   fishId: z.string().trim().min(1),
-  src: z.string().regex(/^\.\/fish\/[a-z0-9-]+\.jpg$/),
+  src: z.string().regex(/^(?:\.\/fish\/[a-z0-9-]+\.(?:jpg|png|webp)|\.\/icon-512\.png)$/),
   alt: z.string().trim().min(1),
   creator: z.string().trim().min(1),
   license: z.string().trim().min(1),
   licenseUrl: z.url().nullable(),
   sourceUrl: z.url(),
   sourceFile: z.string().trim().min(1),
+  isPlaceholder: z.boolean(),
 });
 
 function assertUnique(values: string[], label: string): void {
@@ -111,6 +115,17 @@ export function validateData(input: {
   }
 
   for (const question of questions) {
+    assertUnique(question.appliesToFishIds, `Geltungsbereich der Frage ${question.id}`);
+    const scopedFish = question.appliesToFishIds.map((fishId) => {
+      const entry = fish.find((candidate) => candidate.id === fishId);
+      if (!entry) throw new Error(`Unbekannte Fisch-ID ${fishId} im Geltungsbereich von ${question.id}.`);
+      return entry;
+    });
+    const yesCount = scopedFish.filter((entry) => entry.features[question.feature]).length;
+    if (yesCount === 0 || yesCount === scopedFish.length) {
+      throw new Error(`Frage ${question.id} trennt ihren Geltungsbereich nicht.`);
+    }
+
     const hasDiagnosticSource = question.sourceRefs.some((reference) => {
       const category = sourceCategories.get(reference.sourceId);
       if (!category) throw new Error(`Unbekannte Quelle ${reference.sourceId} bei Frage ${question.id}.`);

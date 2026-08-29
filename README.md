@@ -1,6 +1,7 @@
-# Fishinator Hamburg
+# Fishinator Deutschland
 
-Eine installierbare, offlinefähige Web-App zur Bestimmung von 30 in Hamburg etablierten Fischarten mit höchstens 20
+Eine installierbare, offlinefähige Web-App zur Bestimmung aller 119 Arten des grafischen GfI-Bestimmungsschlüssels für
+Deutschlands Süßwasserfische. Die App folgt dessen binären Bestimmungsschritten und benötigt höchstens 30
 Ja-/Nein-Fragen.
 
 ## Entwicklung
@@ -21,16 +22,46 @@ npm run build
 npm run test:e2e
 ```
 
-`npm run build` validiert die Fachdaten einschließlich Artbeschreibungen und Bildnachweisen, führt deren Tests aus und
+`npm run build` validiert Fische, Schlüsselmerkmale, Artbeschreibungen und Bildnachweise, führt deren Tests aus und
 erzeugt anschließend die statische PWA in `dist/`.
 
-Die lokal gespeicherten Wikimedia-Commons-Fotos können bei Bedarf samt Lizenzmetadaten neu bezogen werden:
+Der vollständige Datenbestand kann reproduzierbar aus dem im Projekt hinterlegten GfI-Schlüsselbaum erzeugt werden:
+
+```bash
+npm run data:generate
+```
+
+Die lokal gespeicherten Wikimedia-Commons-Fotos können samt Lizenzmetadaten neu bezogen werden. Gibt es kein frei
+lizenziertes Titelbild oder begrenzt Wikimedia den Abruf, bleibt ein klar gekennzeichneter Platzhalter erhalten; ein
+späterer Lauf ergänzt weitere verfügbare Fotos automatisch.
 
 ```bash
 npm run images:refresh
 ```
 
-## Statische Veröffentlichung
+## GitHub Pages
+
+Das Repository enthält mit `.github/workflows/deploy-pages.yml` einen vollständigen GitHub-Actions-Workflow. Bei jedem
+Push auf `main` installiert er die festgeschriebenen npm-Abhängigkeiten, führt Unit- und UI-Tests aus, erstellt den
+Production-Build und veröffentlicht ausschließlich `dist/` als GitHub Page. Der Workflow kann zusätzlich im
+Actions-Bereich manuell gestartet werden.
+
+Für die erste Veröffentlichung:
+
+1. Auf GitHub ein leeres Repository anlegen. Wird GitHub Free verwendet, muss es für Pages öffentlich sein.
+2. Dieses lokale Repository mit dem GitHub-Repository verbinden und `main` pushen.
+3. Auf GitHub unter **Settings → Pages → Build and deployment → Source** die Option **GitHub Actions** auswählen.
+4. Unter **Actions** den Lauf „Test, build and deploy GitHub Pages“ abwarten. Die veröffentlichte Adresse steht
+   anschließend im Deployment und unter **Settings → Pages**.
+
+Bei einem Projekt-Repository lautet die Standardadresse `https://BENUTZERNAME.github.io/REPOSITORY/`. Die relative Vite-
+und PWA-Konfiguration funktioniert sowohl in diesem Unterpfad als auch in einem Repository namens
+`BENUTZERNAME.github.io` direkt unter der Domainwurzel.
+
+Der Workflow benötigt keine Secrets und keinen separaten `gh-pages`-Branch. Die notwendigen `pages: write`- und
+`id-token: write`-Berechtigungen sind auf den Deployment-Workflow beschränkt.
+
+## Andere statische Hosts
 
 Der Inhalt von `dist/` kann unter HTTPS auf einem statischen Webserver bereitgestellt werden. Die App verwendet relative
 Asset-, Start- und Scope-Pfade und eignet sich daher sowohl für eine Domainwurzel als auch für einen Unterpfad.
@@ -38,7 +69,7 @@ Asset-, Start- und Scope-Pfade und eignet sich daher sowohl für eine Domainwurz
 Der Server sollte:
 
 - unbekannte Navigationspfade auf `index.html` zurückführen,
-- `.js`, `.css`, `.png`, `.jpg` und Web-Manifest-Dateien mit korrekten MIME-Typen ausliefern,
+- `.js`, `.css`, `.png`, `.jpg`, `.webp` und Web-Manifest-Dateien mit korrekten MIME-Typen ausliefern,
 - `sw.js` nicht dauerhaft unveränderlich cachen,
 - HTTPS verwenden; `localhost` ist für lokale PWA-Tests ebenfalls zulässig.
 
@@ -48,9 +79,10 @@ Updates werden angeboten, aber nicht während einer laufenden Bestimmungsrunde a
 ## Architektur
 
 - `src/engine/`: UI-unabhängige Bestimmungslogik
-- `src/data/`: Fisch-, Fragen-, Beschreibungs-, Bild- und Quellen-JSON mit Laufzeitvalidierung
+- `src/data/`: 119 Fischprofile, 113 Schlüsselmerkmale, Beschreibungen, Bilder und Quellen mit Laufzeitvalidierung
 - `src/models/`: öffentliche TypeScript-Verträge
 - `src/App.tsx`: die drei Oberflächenzustände Start, Frage und Ergebnis
+- `scripts/build-gfi-data.mjs`: reproduzierbarer GfI-Arten- und Entscheidungsbaum
 - `e2e/`: mobile End-to-End- und Offline-Prüfung
 
 Die App speichert keine Runde, sendet keine Nutzungsdaten und benötigt zur Laufzeit kein Backend.

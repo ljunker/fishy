@@ -1,6 +1,6 @@
 {
-  "name": "fishinator-hamburg",
-  "version": "0.1.0",
+  "name": "fishinator-deutschland",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -15,6 +15,7 @@
     "test:data": "vitest run src/data/data.test.ts",
     "test:e2e": "playwright test",
     "data:report": "node scripts/data-report.mjs",
+    "data:generate": "node scripts/build-gfi-data.mjs",
     "images:refresh": "node scripts/fetch-fish-images.mjs"
   },
   "dependencies": {

@@ -1,6 +1,7 @@
 import {fireEvent, render, screen} from '@testing-library/react';
 import {describe, expect, it, vi} from 'vitest';
 import {loadFishinatorData} from './data';
+import {App, DataErrorScreen} from './App';
 
 vi.mock('virtual:pwa-register/react', () => ({
   useRegisterSW: () => ({
@@ -10,14 +11,12 @@ vi.mock('virtual:pwa-register/react', () => ({
   }),
 }));
 
-import {App, DataErrorScreen} from './App';
-
 describe('Fishinator-Oberfläche', () => {
   it('startet eine Runde und zeigt den Fortschritt', () => {
     render(<App/>);
     fireEvent.click(screen.getByRole('button', {name: /Bestimmung starten/i}));
 
-    expect(screen.getByText(/Frage 1 von 20/i)).toBeInTheDocument();
+    expect(screen.getByText(/Frage 1 von 30/i)).toBeInTheDocument();
     expect(screen.getByRole('button', {name: /Ja/i})).toBeInTheDocument();
     expect(screen.getByRole('button', {name: /Nein/i})).toBeInTheDocument();
   });
@@ -28,7 +27,7 @@ describe('Fishinator-Oberfläche', () => {
     render(<App/>);
     fireEvent.click(screen.getByRole('button', {name: /Bestimmung starten/i}));
 
-    for (let step = 0; step < 20; step += 1) {
+    for (let step = 0; step < 30; step += 1) {
       const restart = screen.queryByRole('button', {name: /Neu starten/i});
       if (restart) break;
       const heading = screen.getByRole('heading', {level: 1});

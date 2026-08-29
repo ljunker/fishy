@@ -1,5 +1,665 @@
 [
   {
+    "fishId": "eudontomyzon-vladykovi",
+    "description": "Donaubachneunauge (Eudontomyzon vladykovi) gehört zur Familie Petromyzontidae (Neunaugen). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "kein Kiemendeckel; mehrere einzelne Kiemenöffnungen",
+      "Mundscheibe ohne viele kreisförmig angeordnete Zähne",
+      "mehrere Reihen exolateraler Zähne"
+    ]
+  },
+  {
+    "fishId": "lampetra-fluviatilis",
+    "description": "Flussneunauge (Lampetra fluviatilis) gehört zur Familie Petromyzontidae (Neunaugen). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "kein Kiemendeckel; mehrere einzelne Kiemenöffnungen",
+      "Mundscheibe ohne viele kreisförmig angeordnete Zähne",
+      "nur eine Reihe exolateraler Zähne",
+      "adult eher in Flüssen und bis etwa 45 cm lang"
+    ]
+  },
+  {
+    "fishId": "lampetra-planeri",
+    "description": "Bachneunauge (Lampetra planeri) gehört zur Familie Petromyzontidae (Neunaugen). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "kein Kiemendeckel; mehrere einzelne Kiemenöffnungen",
+      "Mundscheibe ohne viele kreisförmig angeordnete Zähne",
+      "nur eine Reihe exolateraler Zähne",
+      "adult eher in Bächen oder kleinen Flüssen und bis etwa 19 cm lang"
+    ]
+  },
+  {
+    "fishId": "petromyzon-marinus",
+    "description": "Meerneunauge (Petromyzon marinus) gehört zur Familie Petromyzontidae (Neunaugen). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "kein Kiemendeckel; mehrere einzelne Kiemenöffnungen",
+      "viele Zähne in Kreisformation auf der Mundscheibe"
+    ]
+  },
+  {
+    "fishId": "acipenser-baerii",
+    "description": "Sibirischer Stör (Acipenser baerii) gehört zur Familie Acipenseridae (Störe). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "geschlossener Kiemendeckel vorhanden",
+      "heterocerke Schwanzflosse",
+      "ungefranste Barteln",
+      "fächerförmige Kiemenreusendornen"
+    ]
+  },
+  {
+    "fishId": "acipenser-oxyrinchus",
+    "description": "Atlantischer Stör (Acipenser oxyrinchus) gehört zur Familie Acipenseridae (Störe). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "geschlossener Kiemendeckel vorhanden",
+      "heterocerke Schwanzflosse",
+      "ungefranste Barteln",
+      "stabförmige Kiemenreusendornen",
+      "Fontanelle am Schädeldach vorhanden"
+    ]
+  },
+  {
+    "fishId": "acipenser-ruthenus",
+    "description": "Sterlet (Acipenser ruthenus) gehört zur Familie Acipenseridae (Störe). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "geschlossener Kiemendeckel vorhanden",
+      "heterocerke Schwanzflosse",
+      "deutlich gefranste Barteln"
+    ]
+  },
+  {
+    "fishId": "acipenser-sturio",
+    "description": "Europäischer Stör (Acipenser sturio) gehört zur Familie Acipenseridae (Störe). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "geschlossener Kiemendeckel vorhanden",
+      "heterocerke Schwanzflosse",
+      "ungefranste Barteln",
+      "stabförmige Kiemenreusendornen",
+      "keine Fontanelle am Schädeldach"
+    ]
+  },
+  {
+    "fishId": "eel",
+    "description": "Der Europäische Aal besitzt einen schlangenförmigen Körper mit sehr kleinen, in die Haut eingebetteten Schuppen. Rücken-, Schwanz- und Afterflosse gehen in einen langen Flossensaum über.",
+    "characteristics": [
+      "auffällig schlangenförmiger, runder Körper",
+      "sehr kleine, äußerlich kaum sichtbare Schuppen",
+      "langer zusammenhängender Flossensaum um das Körperende",
+      "keine Bauchflossen"
+    ]
+  },
+  {
+    "fishId": "alosa-alosa",
+    "description": "Maifisch (Alosa alosa) gehört zur Familie Alosidae (Heringe). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "geschlossener Kiemendeckel vorhanden",
+      "homocerke oder protocerke Schwanzflosse",
+      "Flossen nicht zu einem Saum verwachsen",
+      "Seitenlinie fehlt; Bauchflossen können verwachsen oder getrennt sein",
+      "Bauchflossen voneinander getrennt",
+      "mehr als 90 dünne, die Kiemenfilamente überragende Reusendornen"
+    ]
+  },
+  {
+    "fishId": "twaite-shad",
+    "description": "Die Finte ist ein heringsartiger Wanderfisch mit silbrigen, hohen Flanken. Hinter dem Kiemendeckel sitzt meist eine Reihe dunkler Flecken.",
+    "characteristics": [
+      "seitlich stark abgeflachter, silbriger Körper",
+      "ein großer dunkler Schulterfleck, dahinter oft weitere kleinere Flecken",
+      "scharfer Schuppenkiel an der Bauchunterseite",
+      "tief gegabelte Schwanzflosse"
+    ]
+  },
+  {
+    "fishId": "ameiurus-melas",
+    "description": "Schwarzer Zwergwels (Ameiurus melas) gehört zur Familie Ictaluridae (Zwergwelse). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "Flossen nicht zu einem Saum verwachsen",
+      "Seitenlinie zumindest teilweise vorhanden; Bauchflossen immer getrennt",
+      "Fettflosse vorhanden",
+      "Barteln vorhanden",
+      "dunkel gefärbter Rücken und dunkle Seiten",
+      "nicht stark gesägter Brustflossenstachel und oft einfarbig dunkler Körper"
+    ]
+  },
+  {
+    "fishId": "ameiurus-nebulosus",
+    "description": "Brauner Zwergwels (Ameiurus nebulosus) gehört zur Familie Ictaluridae (Zwergwelse). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "Flossen nicht zu einem Saum verwachsen",
+      "Seitenlinie zumindest teilweise vorhanden; Bauchflossen immer getrennt",
+      "Fettflosse vorhanden",
+      "Barteln vorhanden",
+      "dunkel gefärbter Rücken und dunkle Seiten",
+      "stark gesägter Brustflossenstachel und oft marmorierter Körper"
+    ]
+  },
+  {
+    "fishId": "tachysurus-sinensis",
+    "description": "Gelber Drachenwels (Tachysurus sinensis) gehört zur Familie Bagridae (Stachelwelse). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "homocerke oder protocerke Schwanzflosse",
+      "Flossen nicht zu einem Saum verwachsen",
+      "Seitenlinie zumindest teilweise vorhanden; Bauchflossen immer getrennt",
+      "Fettflosse vorhanden",
+      "Barteln vorhanden",
+      "hellbrauner Körper mit länglichen braunen Flecken"
+    ]
+  },
+  {
+    "fishId": "thymallus-thymallus",
+    "description": "Äsche (Thymallus thymallus) gehört zur Familie Thymallidae (Äschen). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "homocerke oder protocerke Schwanzflosse",
+      "Flossen nicht zu einem Saum verwachsen",
+      "Seitenlinie zumindest teilweise vorhanden; Bauchflossen immer getrennt",
+      "Fettflosse vorhanden",
+      "keine Barteln",
+      "sehr große, kopflange Rückenflosse"
+    ]
+  },
+  {
+    "fishId": "smelt",
+    "description": "Der Stint ist ein schlanker, fast durchscheinend silbriger Wanderfisch. Eine kleine Fettflosse und das große bezahnte Maul trennen ihn von vielen Weißfischen.",
+    "characteristics": [
+      "kleine Fettflosse zwischen Rücken- und Schwanzflosse",
+      "großes Maul mit gut erkennbaren Zähnen",
+      "schlanker, silbriger und leicht durchscheinender Körper",
+      "tief gegabelte Schwanzflosse"
+    ]
+  },
+  {
+    "fishId": "hucho-hucho",
+    "description": "Huchen (Hucho hucho) gehört zur Familie Salmonidae (Lachsfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "keine Barteln",
+      "Rückenflosse nicht länger als der Kopf",
+      "vollständige Seitenlinie",
+      "auffälliges seitliches Punkt-, Fleck- oder Streifenmuster",
+      "elliptische, wenig überlappende Seitenlinienschuppen",
+      "schwarze fast runde Punkte und abgeflachte Kopf- und Körperform"
+    ]
+  },
+  {
+    "fishId": "oncorhynchus-mykiss",
+    "description": "Regenbogenforelle (Oncorhynchus mykiss) gehört zur Familie Salmonidae (Lachsfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "keine Barteln",
+      "Rückenflosse nicht länger als der Kopf",
+      "vollständige Seitenlinie",
+      "auffälliges seitliches Punkt-, Fleck- oder Streifenmuster",
+      "nahezu runde, überlappende Seitenlinienschuppen",
+      "viele schwarze Punkte auf der Schwanzflosse"
+    ]
+  },
+  {
+    "fishId": "salmo-salar",
+    "description": "Atlantischer Lachs (Salmo salar) gehört zur Familie Salmonidae (Lachsfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "Rückenflosse nicht länger als der Kopf",
+      "vollständige Seitenlinie",
+      "auffälliges seitliches Punkt-, Fleck- oder Streifenmuster",
+      "nahezu runde, überlappende Seitenlinienschuppen",
+      "keine oder nur wenige schwarze Punkte auf der Schwanzflosse",
+      "kürzere Maulspalte, schlanker Schwanzstiel und stärker eingebuchtete Schwanzflosse"
+    ]
+  },
+  {
+    "fishId": "brown-trout",
+    "description": "Die Atlantische Forelle umfasst wandernde Meer- und Seeforellen ebenso wie standorttreue Bachforellen. Färbung und Zeichnung sind entsprechend variabel; für den Schlüssel sind vor allem Maulspalte, Schwanzstiel und Schwanzflosse entscheidend.",
+    "characteristics": [
+      "Rückenflosse nicht länger als der Kopf",
+      "vollständige Seitenlinie",
+      "auffälliges seitliches Punkt-, Fleck- oder Streifenmuster",
+      "nahezu runde, überlappende Seitenlinienschuppen",
+      "keine oder nur wenige schwarze Punkte auf der Schwanzflosse",
+      "längere Maulspalte, dickerer Schwanzstiel und fast gerade Schwanzflosse"
+    ]
+  },
+  {
+    "fishId": "salvelinus-evasus",
+    "description": "Ammersee-Saibling (Salvelinus evasus) gehört zur Familie Salmonidae (Lachsfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "vollständige Seitenlinie",
+      "auffälliges seitliches Punkt-, Fleck- oder Streifenmuster",
+      "elliptische, wenig überlappende Seitenlinienschuppen",
+      "Punkte überwiegend blass oder rot und Kopf nicht abgeflacht",
+      "Unterkiefer im Oberkiefer eingeschlossen; Endemit aus Ammer- oder Bodensee",
+      "Ammersee-Endemit mit hyalin-weißen Flossenrändern"
+    ]
+  },
+  {
+    "fishId": "salvelinus-fontinalis",
+    "description": "Bachsaibling (Salvelinus fontinalis) gehört zur Familie Salmonidae (Lachsfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "vollständige Seitenlinie",
+      "auffälliges seitliches Punkt-, Fleck- oder Streifenmuster",
+      "elliptische, wenig überlappende Seitenlinienschuppen",
+      "Punkte überwiegend blass oder rot und Kopf nicht abgeflacht",
+      "Unterkiefer nicht vollständig eingeschlossen; kein Ammer-/Bodensee-Endemit",
+      "Kiefer reicht weit hinter das Auge"
+    ]
+  },
+  {
+    "fishId": "salvelinus-profundus",
+    "description": "Tiefsee-Saibling (Salvelinus profundus) gehört zur Familie Salmonidae (Lachsfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "vollständige Seitenlinie",
+      "auffälliges seitliches Punkt-, Fleck- oder Streifenmuster",
+      "elliptische, wenig überlappende Seitenlinienschuppen",
+      "Punkte überwiegend blass oder rot und Kopf nicht abgeflacht",
+      "Unterkiefer im Oberkiefer eingeschlossen; Endemit aus Ammer- oder Bodensee",
+      "Bodensee-Endemit mit bräunlichen bis rötlichen Flossen ohne weiße Ränder"
+    ]
+  },
+  {
+    "fishId": "salvelinus-umbla",
+    "description": "Seesaibling (Salvelinus umbla) gehört zur Familie Salmonidae (Lachsfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "vollständige Seitenlinie",
+      "auffälliges seitliches Punkt-, Fleck- oder Streifenmuster",
+      "elliptische, wenig überlappende Seitenlinienschuppen",
+      "Punkte überwiegend blass oder rot und Kopf nicht abgeflacht",
+      "Unterkiefer nicht vollständig eingeschlossen; kein Ammer-/Bodensee-Endemit",
+      "Kiefer reicht nur kurz hinter das Auge"
+    ]
+  },
+  {
+    "fishId": "coregonus-albula",
+    "description": "Kleine Maräne (Coregonus albula) gehört zur Familie Coregonidae (Renken). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "keine Barteln",
+      "Rückenflosse nicht länger als der Kopf",
+      "vollständige Seitenlinie",
+      "kein auffälliges seitliches Muster",
+      "oberständiges Maul",
+      "Herbst-/Frühwinterlaicher mit 76–88 Seitenlinienschuppen"
+    ]
+  },
+  {
+    "fishId": "coregonus-arenicolus",
+    "description": "Sandfelchen (Coregonus arenicolus) gehört zur Familie Coregonidae (Renken). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "Rückenflosse nicht länger als der Kopf",
+      "vollständige Seitenlinie",
+      "kein auffälliges seitliches Muster",
+      "endständiges oder unterständiges Maul",
+      "endemisch im Bodensee",
+      "18–27 Kiemenreusendornen"
+    ]
+  },
+  {
+    "fishId": "coregonus-bavaricus",
+    "description": "Ammersee-Kilch (Coregonus bavaricus) gehört zur Familie Coregonidae (Renken). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "Rückenflosse nicht länger als der Kopf",
+      "vollständige Seitenlinie",
+      "kein auffälliges seitliches Muster",
+      "endständiges oder unterständiges Maul",
+      "kein Bodensee-Endemit",
+      "Ammersee-Endemit mit 21–24 Kiemenreusendornen"
+    ]
+  },
+  {
+    "fishId": "coregonus-fontanae",
+    "description": "Stechlin-Maräne (Coregonus fontanae) gehört zur Familie Coregonidae (Renken). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "Rückenflosse nicht länger als der Kopf",
+      "vollständige Seitenlinie",
+      "kein auffälliges seitliches Muster",
+      "oberständiges Maul",
+      "andere Kombination aus Laichzeit, Schuppen und Körpermaßen",
+      "69–77 Seitenlinienschuppen und Kopfweite 8,2–9,7 % der Standardlänge"
+    ]
+  },
+  {
+    "fishId": "coregonus-hoferi",
+    "description": "Schwebrenke (Coregonus hoferi) gehört zur Familie Coregonidae (Renken). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "vollständige Seitenlinie",
+      "kein auffälliges seitliches Muster",
+      "endständiges oder unterständiges Maul",
+      "kein Bodensee-Endemit",
+      "andere Verbreitung oder Reusendornenzahl",
+      "Chiemsee-Endemit mit 26–28 Kiemenreusendornen"
+    ]
+  },
+  {
+    "fishId": "coregonus-holsatus",
+    "description": "Schaalsee-Maräne (Coregonus holsatus) gehört zur Familie Coregonidae (Renken). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "kein auffälliges seitliches Muster",
+      "endständiges oder unterständiges Maul",
+      "kein Bodensee-Endemit",
+      "andere Verbreitung oder Reusendornenzahl",
+      "andere Verbreitung oder Reusendornenzahl",
+      "Drewitzer See, 22–27 Kiemenreusendornen, Schnauze kaum verlängert"
+    ]
+  },
+  {
+    "fishId": "coregonus-lucinensis",
+    "description": "Luzin-Maräne (Coregonus lucinensis) gehört zur Familie Coregonidae (Renken). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "Rückenflosse nicht länger als der Kopf",
+      "vollständige Seitenlinie",
+      "kein auffälliges seitliches Muster",
+      "oberständiges Maul",
+      "andere Kombination aus Laichzeit, Schuppen und Körpermaßen",
+      "72–82 Seitenlinienschuppen und Kopfweite 7,1–8,3 % der Standardlänge"
+    ]
+  },
+  {
+    "fishId": "coregonus-macrophthalmus",
+    "description": "Gangfisch (Coregonus macrophthalmus) gehört zur Familie Coregonidae (Renken). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "kein auffälliges seitliches Muster",
+      "endständiges oder unterständiges Maul",
+      "endemisch im Bodensee",
+      "mehr als 29 Kiemenreusendornen",
+      "normalerweise weniger als 49 Kiemenreusendornen",
+      "31–49 Kiemenreusendornen, brauner Rücken, helle bis rötliche Flossen"
+    ]
+  },
+  {
+    "fishId": "coregonus-maraena",
+    "description": "Maräne (Coregonus maraena) gehört zur Familie Coregonidae (Renken). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "endständiges oder unterständiges Maul",
+      "kein Bodensee-Endemit",
+      "andere Verbreitung oder Reusendornenzahl",
+      "andere Verbreitung oder Reusendornenzahl",
+      "andere Kombination aus Vorkommen, Reusendornen und Schnauze",
+      "lange nasenartige Schnauze und unterständiges Maul"
+    ]
+  },
+  {
+    "fishId": "coregonus-maraenoides",
+    "description": "Peipussee-Maräne (Coregonus maraenoides) gehört zur Familie Coregonidae (Renken). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "kein Bodensee-Endemit",
+      "andere Verbreitung oder Reusendornenzahl",
+      "andere Verbreitung oder Reusendornenzahl",
+      "andere Kombination aus Vorkommen, Reusendornen und Schnauze",
+      "Schnauze nicht nasenartig",
+      "30–45 Kiemenreusendornen"
+    ]
+  },
+  {
+    "fishId": "coregonus-peled",
+    "description": "Peledmaräne (Coregonus peled) gehört zur Familie Coregonidae (Renken). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "vollständige Seitenlinie",
+      "kein auffälliges seitliches Muster",
+      "endständiges oder unterständiges Maul",
+      "endemisch im Bodensee",
+      "mehr als 29 Kiemenreusendornen",
+      "normalerweise mehr als 49 Kiemenreusendornen"
+    ]
+  },
+  {
+    "fishId": "coregonus-wartmanni",
+    "description": "Blaufelchen (Coregonus wartmanni) gehört zur Familie Coregonidae (Renken). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "kein auffälliges seitliches Muster",
+      "endständiges oder unterständiges Maul",
+      "endemisch im Bodensee",
+      "mehr als 29 Kiemenreusendornen",
+      "normalerweise weniger als 49 Kiemenreusendornen",
+      "29–46 Kiemenreusendornen, blauer Rücken, graue bis schwarze Flossen"
+    ]
+  },
+  {
+    "fishId": "coregonus-widegreni",
+    "description": "Dunkelmaräne (Coregonus widegreni) gehört zur Familie Coregonidae (Renken). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "kein Bodensee-Endemit",
+      "andere Verbreitung oder Reusendornenzahl",
+      "andere Verbreitung oder Reusendornenzahl",
+      "andere Kombination aus Vorkommen, Reusendornen und Schnauze",
+      "Schnauze nicht nasenartig",
+      "21–32 Kiemenreusendornen"
+    ]
+  },
+  {
+    "fishId": "three-spined-stickleback",
+    "description": "Der Dreistachlige Stichling ist klein, schlank und teilweise gepanzert. Vor der eigentlichen Rückenflosse stehen drei einzelne Stacheln.",
+    "characteristics": [
+      "drei freie, aufrichtbare Rückenstacheln",
+      "harte Knochenplatten an den Körperseiten",
+      "schmaler Schwanzstiel",
+      "kleines, leicht oberständiges Maul"
+    ]
+  },
+  {
+    "fishId": "pungitius-pungitius",
+    "description": "Neunstachliger Stichling (Pungitius pungitius) gehört zur Familie Gasterosteidae (Stichlinge). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "homocerke oder protocerke Schwanzflosse",
+      "Flossen nicht zu einem Saum verwachsen",
+      "Seitenlinie zumindest teilweise vorhanden; Bauchflossen immer getrennt",
+      "keine Fettflosse",
+      "freie Einzelstacheln vor der Rückenflosse",
+      "sieben bis elf freie Stacheln vor der Rückenflosse"
+    ]
+  },
+  {
+    "fishId": "flounder",
+    "description": "Die Flunder ist ein Plattfisch, der auf einer Körperseite lebt. Beim erwachsenen Tier liegen beide Augen gewöhnlich auf der rechten Seite.",
+    "characteristics": [
+      "beide Augen auf derselben Körperseite",
+      "flacher, ovaler bis rautenförmiger Körper",
+      "raue Knochenhöcker entlang der Seitenlinie und am Kopf",
+      "Oberseite olivbraun und oft unregelmäßig gefleckt"
+    ]
+  },
+  {
+    "fishId": "burbot",
+    "description": "Die Quappe ist der einzige heimische dorschartige Süßwasserfisch. Ihr einzelner Kinnbartel und die marmorierte Zeichnung sind unverwechselbar.",
+    "characteristics": [
+      "genau ein Bartfaden mittig am Kinn",
+      "zwei Rückenflossen; die zweite ist sehr lang",
+      "braun-gelblich marmorierter, langgestreckter Körper",
+      "abgerundete Schwanzflosse und sehr kleine Schuppen"
+    ]
+  },
+  {
+    "fishId": "knipowitschia-caucasica",
+    "description": "Kaukasus-Grundel (Knipowitschia caucasica) gehört zur Familie Oxudercidae (Grundeln). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "homocerke oder protocerke Schwanzflosse",
+      "Flossen nicht zu einem Saum verwachsen",
+      "Seitenlinie fehlt; Bauchflossen können verwachsen oder getrennt sein",
+      "Bauchflossen zu einem Saugorgan verwachsen",
+      "8–10½ verzweigte Strahlen und nicht hervorstehende Nasenöffnungen",
+      "andere Schuppenzahl oder anderer Lebensraum"
+    ]
+  },
+  {
+    "fishId": "common-goby",
+    "description": "Die Strandgrundel ist eine kleine, schlanke Grundel mit sandfarbener Tarnzeichnung. Wie andere Grundeln besitzt sie eine Bauchflossen-Saugscheibe.",
+    "characteristics": [
+      "verwachsene Bauchflossen bilden eine Saugscheibe",
+      "zwei getrennte Rückenflossen",
+      "schlanker, sandbraun bis grauer Körper mit feinen Flecken",
+      "deutlich zierlicherer Kopf als bei der Schwarzmundgrundel"
+    ]
+  },
+  {
+    "fishId": "babka-gymnotrachelus",
+    "description": "Nackthalsgrundel (Babka gymnotrachelus) gehört zur Familie Gobiidae (Grundeln). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "Seitenlinie fehlt; Bauchflossen können verwachsen oder getrennt sein",
+      "Bauchflossen zu einem Saugorgan verwachsen",
+      "mehr Rückenflossenstrahlen oder röhrenförmig hervorstehende Nasenöffnungen",
+      "Nasenöffnungen ragen nicht über die Oberlippe",
+      "erster und vorletzter Strahl der zweiten Rückenflosse ähnlich lang",
+      "unbeschuppte Nackenmittellinie mit diagonalen Seitenstreifen"
+    ]
+  },
+  {
+    "fishId": "neogobius-fluviatilis",
+    "description": "Flussgrundel (Neogobius fluviatilis) gehört zur Familie Gobiidae (Grundeln). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "Flossen nicht zu einem Saum verwachsen",
+      "Seitenlinie fehlt; Bauchflossen können verwachsen oder getrennt sein",
+      "Bauchflossen zu einem Saugorgan verwachsen",
+      "mehr Rückenflossenstrahlen oder röhrenförmig hervorstehende Nasenöffnungen",
+      "Nasenöffnungen ragen nicht über die Oberlippe",
+      "erster Strahl der zweiten Rückenflosse etwa doppelt so lang wie der vorletzte"
+    ]
+  },
+  {
+    "fishId": "round-goby",
+    "description": "Die Schwarzmundgrundel ist eine kräftige, breitköpfige Grundel. Die verwachsenen Bauchflossen bilden eine Saugscheibe.",
+    "characteristics": [
+      "Bauchflossen zu einer runden Saugscheibe verwachsen",
+      "breiter Kopf mit großen, hoch sitzenden Augen",
+      "schwarzer Fleck am hinteren Teil der ersten Rückenflosse",
+      "braun bis grau marmorierter Körper mit zwei Rückenflossen"
+    ]
+  },
+  {
+    "fishId": "ponticola-kessleri",
+    "description": "Kesslergrundel (Ponticola kessleri) gehört zur Familie Gobiidae (Grundeln). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "Bauchflossen zu einem Saugorgan verwachsen",
+      "mehr Rückenflossenstrahlen oder röhrenförmig hervorstehende Nasenöffnungen",
+      "Nasenöffnungen ragen nicht über die Oberlippe",
+      "erster und vorletzter Strahl der zweiten Rückenflosse ähnlich lang",
+      "beschuppte Nackenmittellinie ohne diagonales Seitenstreifenmuster",
+      "eckiges Frenum, kein schwarzer Rückenflossenfleck und spitzerer Kopf"
+    ]
+  },
+  {
+    "fishId": "proterorhinus-semilunaris",
+    "description": "Marmorgrundel (Proterorhinus semilunaris) gehört zur Familie Gobiidae (Grundeln). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "homocerke oder protocerke Schwanzflosse",
+      "Flossen nicht zu einem Saum verwachsen",
+      "Seitenlinie fehlt; Bauchflossen können verwachsen oder getrennt sein",
+      "Bauchflossen zu einem Saugorgan verwachsen",
+      "mehr Rückenflossenstrahlen oder röhrenförmig hervorstehende Nasenöffnungen",
+      "röhrenförmige Nasenöffnungen über der Oberlippe"
+    ]
+  },
+  {
+    "fishId": "alpinocottus-poecilopus",
+    "description": "Sibirische Groppe (Alpinocottus poecilopus) gehört zur Familie Cottidae (Groppen). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "zweiteilige oder zwei getrennte Rückenflossen",
+      "keine kinnständige Bartel",
+      "Schuppen fehlen",
+      "keine Querfurche zwischen den Nasenöffnungen",
+      "kein oder nur unter den Brustflossen vorhandenes „Prickling“",
+      "unvollständige Seitenlinie"
+    ]
+  },
+  {
+    "fishId": "cottus-gobio",
+    "description": "Groppe (Cottus gobio) gehört zur Familie Cottidae (Groppen). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "keine kinnständige Bartel",
+      "Schuppen fehlen",
+      "keine Querfurche zwischen den Nasenöffnungen",
+      "kein oder nur unter den Brustflossen vorhandenes „Prickling“",
+      "vollständige Seitenlinie",
+      "erhöhte erste Rückenflosse mit rundem Rand"
+    ]
+  },
+  {
+    "fishId": "cottus-microstomus",
+    "description": "Baltische Groppe (Cottus microstomus) gehört zur Familie Cottidae (Groppen). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "keine freien Einzelstacheln vor der Rückenflosse",
+      "nicht asymmetrisch abgeflachter Körper",
+      "zweiteilige oder zwei getrennte Rückenflossen",
+      "keine kinnständige Bartel",
+      "Schuppen fehlen",
+      "Querfurche zwischen den Nasenöffnungen"
+    ]
+  },
+  {
+    "fishId": "cottus-perifretum",
+    "description": "Scheldegroppe (Cottus perifretum) gehört zur Familie Cottidae (Groppen). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "nicht asymmetrisch abgeflachter Körper",
+      "zweiteilige oder zwei getrennte Rückenflossen",
+      "keine kinnständige Bartel",
+      "Schuppen fehlen",
+      "keine Querfurche zwischen den Nasenöffnungen",
+      "raue Haut durch feines „Prickling“"
+    ]
+  },
+  {
+    "fishId": "cottus-rhenanus",
+    "description": "Rheingroppe (Cottus rhenanus) gehört zur Familie Cottidae (Groppen). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "keine kinnständige Bartel",
+      "Schuppen fehlen",
+      "keine Querfurche zwischen den Nasenöffnungen",
+      "kein oder nur unter den Brustflossen vorhandenes „Prickling“",
+      "vollständige Seitenlinie",
+      "niedrige erste Rückenflosse mit geradem bis leicht gerundetem Rand"
+    ]
+  },
+  {
+    "fishId": "perccottus-glenii",
+    "description": "Amur-Schläfergrundel (Perccottus glenii) gehört zur Familie Odontobutidae (Zahn-Schläfergrundeln). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "keine freien Einzelstacheln vor der Rückenflosse",
+      "nicht asymmetrisch abgeflachter Körper",
+      "zweiteilige oder zwei getrennte Rückenflossen",
+      "keine kinnständige Bartel",
+      "Schuppen vorhanden",
+      "erste Rückenflosse ohne Stachelstrahlen"
+    ]
+  },
+  {
+    "fishId": "gymnocephalus-ambriaelacus",
+    "description": "Ammersee-Kaulbarsch (Gymnocephalus ambriaelacus) gehört zur Familie Percidae (Echte Barsche). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "erste Rückenflosse mit Stachelstrahlen",
+      "ein bis zwei Stachelstrahlen in der Afterflosse",
+      "eine zusammenhängende, zweiteilige Rückenflosse",
+      "keine solchen Seitenstreifen",
+      "steiler Nacken und wenige große Flecken",
+      "Vorkommen im Ammersee"
+    ]
+  },
+  {
+    "fishId": "gymnocephalus-baloni",
+    "description": "Donaukaulbarsch (Gymnocephalus baloni) gehört zur Familie Percidae (Echte Barsche). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "erste Rückenflosse mit Stachelstrahlen",
+      "ein bis zwei Stachelstrahlen in der Afterflosse",
+      "eine zusammenhängende, zweiteilige Rückenflosse",
+      "keine solchen Seitenstreifen",
+      "steiler Nacken und wenige große Flecken",
+      "Vorkommen im Donaueinzugsgebiet"
+    ]
+  },
+  {
+    "fishId": "ruffe",
+    "description": "Der Kaulbarsch ist ein kleiner, gedrungener Barschartiger mit stumpfer Schnauze. Rücken und Flossen sind unregelmäßig dunkel gefleckt.",
+    "characteristics": [
+      "zusammenhängende Rückenflosse mit hohem Stachelteil",
+      "unregelmäßige dunkle Flecken auf Körper und Flossen",
+      "stumpfer Kopf mit relativ kleinem Maul",
+      "keine klaren, breiten Querbänder wie beim Flussbarsch"
+    ]
+  },
+  {
+    "fishId": "gymnocephalus-schraetser",
+    "description": "Schrätzer (Gymnocephalus schraetser) gehört zur Familie Percidae (Echte Barsche). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "keine kinnständige Bartel",
+      "Schuppen vorhanden",
+      "erste Rückenflosse mit Stachelstrahlen",
+      "ein bis zwei Stachelstrahlen in der Afterflosse",
+      "eine zusammenhängende, zweiteilige Rückenflosse",
+      "etwa drei unterbrochene dunkle Seitenstreifen"
+    ]
+  },
+  {
     "fishId": "perch",
     "description": "Der Flussbarsch ist ein kompakter, seitlich abgeflachter Raubfisch mit olivgrünen bis gelblichen Flanken. Seine kontrastreichen Bänder und die stachelige erste Rückenflosse machen ihn meist gut erkennbar.",
     "characteristics": [
@@ -20,213 +680,63 @@
     ]
   },
   {
-    "fishId": "pike",
-    "description": "Der Hecht ist ein torpedoförmiger Lauerjäger. Die lange, flache Schnauze und die weit nach hinten gerückten Flossen sind seine deutlichsten Kennzeichen.",
+    "fishId": "sander-volgensis",
+    "description": "Wolgazander (Sander volgensis) gehört zur Familie Percidae (Echte Barsche). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
     "characteristics": [
-      "langes, flaches und entenartiges Maul",
-      "zahlreiche scharfe Zähne im großen Maul",
-      "Rücken- und Afterflosse weit hinten, fast gegenüberliegend",
-      "olivgrüne Flanken mit hellen Flecken oder Marmorierung"
+      "erste Rückenflosse mit Stachelstrahlen",
+      "ein bis zwei Stachelstrahlen in der Afterflosse",
+      "zwei fast vollständig getrennte Rückenflossen",
+      "kein schwarzer Fleck in der ersten Rückenflosse",
+      "endständiges Maul",
+      "keine großen Eckzähne"
     ]
   },
   {
-    "fishId": "eel",
-    "description": "Der Europäische Aal besitzt einen schlangenförmigen Körper mit sehr kleinen, in die Haut eingebetteten Schuppen. Rücken-, Schwanz- und Afterflosse gehen in einen langen Flossensaum über.",
+    "fishId": "zingel-streber",
+    "description": "Streber (Zingel streber) gehört zur Familie Percidae (Echte Barsche). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
     "characteristics": [
-      "auffällig schlangenförmiger, runder Körper",
-      "sehr kleine, äußerlich kaum sichtbare Schuppen",
-      "langer zusammenhängender Flossensaum um das Körperende",
-      "keine Bauchflossen"
+      "erste Rückenflosse mit Stachelstrahlen",
+      "ein bis zwei Stachelstrahlen in der Afterflosse",
+      "zwei fast vollständig getrennte Rückenflossen",
+      "kein schwarzer Fleck in der ersten Rückenflosse",
+      "unterständiges Maul",
+      "weniger als elf Stachelstrahlen in der ersten Rückenflosse"
     ]
   },
   {
-    "fishId": "roach",
-    "description": "Die Plötze ist ein silbriger Karpfenfisch mit mäßig hohem Körper. Rötliche Augen und Flossen helfen bei der Abgrenzung von ähnlichen Weißfischen.",
+    "fishId": "zingel-zingel",
+    "description": "Zingel (Zingel zingel) gehört zur Familie Percidae (Echte Barsche). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
     "characteristics": [
-      "silbrige Flanken und graugrüner Rücken",
-      "Iris meist deutlich rötlich",
-      "Bauch- und Afterflossen oft rot bis orange",
-      "endständiges Maul; die Maulspalte zeigt nicht deutlich nach oben"
+      "erste Rückenflosse mit Stachelstrahlen",
+      "ein bis zwei Stachelstrahlen in der Afterflosse",
+      "zwei fast vollständig getrennte Rückenflossen",
+      "kein schwarzer Fleck in der ersten Rückenflosse",
+      "unterständiges Maul",
+      "mehr als zwölf Stachelstrahlen in der ersten Rückenflosse"
     ]
   },
   {
-    "fishId": "rudd",
-    "description": "Die Rotfeder ist hochrückiger und oft goldener als die Plötze. Ihr nach oben gerichtetes Maul passt zur Nahrungsaufnahme an der Wasseroberfläche.",
+    "fishId": "lepomis-gibbosus",
+    "description": "Sonnenbarsch (Lepomis gibbosus) gehört zur Familie Centrarchidae (Sonnenbarsche). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
     "characteristics": [
-      "deutlich oberständiges, nach oben gerichtetes Maul",
-      "kräftig rote Bauch-, After- und Schwanzflossen",
-      "golden bis messingfarben schimmernde Flanken",
-      "Rückenflosse beginnt hinter dem Ansatz der Bauchflossen"
+      "zweiteilige oder zwei getrennte Rückenflossen",
+      "keine kinnständige Bartel",
+      "Schuppen vorhanden",
+      "erste Rückenflosse mit Stachelstrahlen",
+      "drei bis vier Stachelstrahlen in der Afterflosse",
+      "ungeteilte Rückenflosse, kurzer Kopf und hochrückiger Körper"
     ]
   },
   {
-    "fishId": "bream",
-    "description": "Der Blei ist ein sehr hochrückiger und stark seitlich abgeflachter Weißfisch. Das kleine, vorstülpbare Maul ist nach unten gerichtet.",
+    "fishId": "micropterus-salmoides",
+    "description": "Forellenbarsch (Micropterus salmoides) gehört zur Familie Centrarchidae (Sonnenbarsche). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
     "characteristics": [
-      "sehr hoher, scheibenförmig abgeflachter Körper",
-      "kleines unterständiges und vorstülpbares Maul",
-      "auffällig lange Afterflosse",
-      "unbeschuppte Bauchkante zwischen Bauch- und Afterflossen"
-    ]
-  },
-  {
-    "fishId": "white-bream",
-    "description": "Die Güster ähnelt einem kleinen Blei, besitzt aber relativ große Schuppen und Augen. Die Flossenansätze können rötlich gefärbt sein.",
-    "characteristics": [
-      "hochrückiger, silbriger und seitlich abgeflachter Körper",
-      "relativ große Schuppen und großes Auge",
-      "Brust- und Bauchflossen am Ansatz häufig rötlich",
-      "lange Afterflosse und schuppenfreie Bauchkante"
-    ]
-  },
-  {
-    "fishId": "ide",
-    "description": "Der Aland ist ein kräftiger, silbrig bis messingfarben glänzender Karpfenfisch. Erwachsene Tiere zeigen oft orange-rote Bauch- und Afterflossen.",
-    "characteristics": [
-      "kräftiger, mäßig gestreckter Körper",
-      "kleines endständiges Maul",
-      "silbrige bis goldene Flanken",
-      "Bauch- und Afterflossen häufig orange bis rot"
-    ]
-  },
-  {
-    "fishId": "asp",
-    "description": "Der Rapfen ist ein langgestreckter, silbriger Raubfisch aus der Familie der Karpfenfische. Sein großes Maul und der vorspringende Unterkiefer sind besonders markant.",
-    "characteristics": [
-      "langgestreckter, kräftiger und silbriger Körper",
-      "großes endständiges Maul ohne sichtbare Zähne",
-      "Unterkiefer ragt vor und greift in eine Kerbe des Oberkiefers",
-      "tief gegabelte Schwanzflosse"
-    ]
-  },
-  {
-    "fishId": "chub",
-    "description": "Der Döbel ist ein kräftiger Weißfisch mit breitem, stumpfem Kopf. Große, dunkel gerandete Schuppen erzeugen häufig ein netzartiges Muster.",
-    "characteristics": [
-      "breiter, stumpfer Kopf mit großem endständigem Maul",
-      "große Schuppen mit dunkler Randzeichnung",
-      "kräftiger, fast walzenförmiger Körper",
-      "Bauch- und Afterflossen oft orange bis rötlich"
-    ]
-  },
-  {
-    "fishId": "gudgeon",
-    "description": "Der Gründling ist ein kleiner, bodennaher Karpfenfisch. Das unterständige Maul und ein Bartelpaar helfen ihm bei der Nahrungssuche am Grund.",
-    "characteristics": [
-      "ein Bartelpaar an den Mundwinkeln",
-      "unterständiges Maul und abgeflachte Bauchseite",
-      "Reihe dunkler Flecken entlang der Flanken",
-      "relativ große Schuppen und kräftige Brustflossen"
-    ]
-  },
-  {
-    "fishId": "ruffe",
-    "description": "Der Kaulbarsch ist ein kleiner, gedrungener Barschartiger mit stumpfer Schnauze. Rücken und Flossen sind unregelmäßig dunkel gefleckt.",
-    "characteristics": [
-      "zusammenhängende Rückenflosse mit hohem Stachelteil",
-      "unregelmäßige dunkle Flecken auf Körper und Flossen",
-      "stumpfer Kopf mit relativ kleinem Maul",
-      "keine klaren, breiten Querbänder wie beim Flussbarsch"
-    ]
-  },
-  {
-    "fishId": "carp",
-    "description": "Der Karpfen ist ein kräftiger, meist hochrückiger Fisch mit vorstülpbarem Maul. Vier Barteln unterscheiden ihn zuverlässig von Karausche und Giebel.",
-    "characteristics": [
-      "zwei Bartelpaare am Oberkiefer",
-      "lange Rückenflosse mit kräftigem erstem Strahl",
-      "große Schuppen bei der vollständig beschuppten Wild- und Schuppenform",
-      "dickes, vorstülpbares und leicht unterständiges Maul"
-    ]
-  },
-  {
-    "fishId": "tench",
-    "description": "Die Schleie wirkt olivgrün bis bronzefarben und besitzt eine dicke, schleimige Haut. Ihre winzigen Schuppen und roten Augen sind auffällig.",
-    "characteristics": [
-      "sehr kleine, tief in der Haut sitzende Schuppen",
-      "orange-rote Iris",
-      "je ein kurzer Bartfaden an den Mundwinkeln",
-      "abgerundete Flossen und kräftiger Schwanzstiel"
-    ]
-  },
-  {
-    "fishId": "flounder",
-    "description": "Die Flunder ist ein Plattfisch, der auf einer Körperseite lebt. Beim erwachsenen Tier liegen beide Augen gewöhnlich auf der rechten Seite.",
-    "characteristics": [
-      "beide Augen auf derselben Körperseite",
-      "flacher, ovaler bis rautenförmiger Körper",
-      "raue Knochenhöcker entlang der Seitenlinie und am Kopf",
-      "Oberseite olivbraun und oft unregelmäßig gefleckt"
-    ]
-  },
-  {
-    "fishId": "smelt",
-    "description": "Der Stint ist ein schlanker, fast durchscheinend silbriger Wanderfisch. Eine kleine Fettflosse und das große bezahnte Maul trennen ihn von vielen Weißfischen.",
-    "characteristics": [
-      "kleine Fettflosse zwischen Rücken- und Schwanzflosse",
-      "großes Maul mit gut erkennbaren Zähnen",
-      "schlanker, silbriger und leicht durchscheinender Körper",
-      "tief gegabelte Schwanzflosse"
-    ]
-  },
-  {
-    "fishId": "twaite-shad",
-    "description": "Die Finte ist ein heringsartiger Wanderfisch mit silbrigen, hohen Flanken. Hinter dem Kiemendeckel sitzt meist eine Reihe dunkler Flecken.",
-    "characteristics": [
-      "seitlich stark abgeflachter, silbriger Körper",
-      "ein großer dunkler Schulterfleck, dahinter oft weitere kleinere Flecken",
-      "scharfer Schuppenkiel an der Bauchunterseite",
-      "tief gegabelte Schwanzflosse"
-    ]
-  },
-  {
-    "fishId": "three-spined-stickleback",
-    "description": "Der Dreistachlige Stichling ist klein, schlank und teilweise gepanzert. Vor der eigentlichen Rückenflosse stehen drei einzelne Stacheln.",
-    "characteristics": [
-      "drei freie, aufrichtbare Rückenstacheln",
-      "harte Knochenplatten an den Körperseiten",
-      "schmaler Schwanzstiel",
-      "kleines, leicht oberständiges Maul"
-    ]
-  },
-  {
-    "fishId": "round-goby",
-    "description": "Die Schwarzmundgrundel ist eine kräftige, breitköpfige Grundel. Die verwachsenen Bauchflossen bilden eine Saugscheibe.",
-    "characteristics": [
-      "Bauchflossen zu einer runden Saugscheibe verwachsen",
-      "breiter Kopf mit großen, hoch sitzenden Augen",
-      "schwarzer Fleck am hinteren Teil der ersten Rückenflosse",
-      "braun bis grau marmorierter Körper mit zwei Rückenflossen"
-    ]
-  },
-  {
-    "fishId": "common-goby",
-    "description": "Die Strandgrundel ist eine kleine, schlanke Grundel mit sandfarbener Tarnzeichnung. Wie andere Grundeln besitzt sie eine Bauchflossen-Saugscheibe.",
-    "characteristics": [
-      "verwachsene Bauchflossen bilden eine Saugscheibe",
-      "zwei getrennte Rückenflossen",
-      "schlanker, sandbraun bis grauer Körper mit feinen Flecken",
-      "deutlich zierlicherer Kopf als bei der Schwarzmundgrundel"
-    ]
-  },
-  {
-    "fishId": "bitterling",
-    "description": "Der Bitterling ist ein kleiner, hochrückiger Karpfenfisch. Besonders typisch ist der blaugrüne Längsstreifen auf der hinteren Körperhälfte.",
-    "characteristics": [
-      "kleiner, seitlich stark abgeflachter Körper",
-      "blaugrüner dunkler Längsstreifen am Schwanzstiel",
-      "relativ große Schuppen",
-      "kleines endständiges Maul ohne Barteln"
-    ]
-  },
-  {
-    "fishId": "spined-loach",
-    "description": "Der Steinbeißer ist ein schlanker Bodenfisch mit mehreren Reihen dunkler Flecken. Unter jedem Auge sitzt ein kleiner, ausklappbarer Dorn.",
-    "characteristics": [
-      "langgestreckter Körper mit Reihen dunkler Flecken",
-      "drei Bartelpaare um das unterständige Maul",
-      "kleiner zweispitziger Dorn unter jedem Auge",
-      "sehr kleine Schuppen und abgerundete Schwanzflosse"
+      "zweiteilige oder zwei getrennte Rückenflossen",
+      "keine kinnständige Bartel",
+      "Schuppen vorhanden",
+      "erste Rückenflosse mit Stachelstrahlen",
+      "drei bis vier Stachelstrahlen in der Afterflosse",
+      "fast zweigeteilte Rückenflosse, großer Kopf, gestreckter Körper"
     ]
   },
   {
@@ -240,13 +750,167 @@
     ]
   },
   {
-    "fishId": "burbot",
-    "description": "Die Quappe ist der einzige heimische dorschartige Süßwasserfisch. Ihr einzelner Kinnbartel und die marmorierte Zeichnung sind unverwechselbar.",
+    "fishId": "pike",
+    "description": "Der Hecht ist ein torpedoförmiger Lauerjäger. Die lange, flache Schnauze und die weit nach hinten gerückten Flossen sind seine deutlichsten Kennzeichen.",
     "characteristics": [
-      "genau ein Bartfaden mittig am Kinn",
-      "zwei Rückenflossen; die zweite ist sehr lang",
-      "braun-gelblich marmorierter, langgestreckter Körper",
-      "abgerundete Schwanzflosse und sehr kleine Schuppen"
+      "langes, flaches und entenartiges Maul",
+      "zahlreiche scharfe Zähne im großen Maul",
+      "Rücken- und Afterflosse weit hinten, fast gegenüberliegend",
+      "olivgrüne Flanken mit hellen Flecken oder Marmorierung"
+    ]
+  },
+  {
+    "fishId": "umbra-pygmaea",
+    "description": "Amerikanischer Hundsfisch (Umbra pygmaea) gehört zur Familie Umbridae (Hundsfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "keine freien Einzelstacheln vor der Rückenflosse",
+      "nicht asymmetrisch abgeflachter Körper",
+      "eine einzelne Rückenflosse",
+      "Barteln fehlen oder sind kürzer als der Kopf",
+      "anders geformtes Maul",
+      "mittige Bauchflossen, Rückenflosse über Afterflosse, konvexe Schwanzflosse"
+    ]
+  },
+  {
+    "fishId": "cobitis-bilineata",
+    "description": "Italienischer Steinbeißer (Cobitis bilineata) gehört zur Familie Cobitidae (Steinbeißer). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "diese Flossenanordnung fehlt",
+      "sechs oder mehr Barteln",
+      "Punkte, Längsbereiche oder Längsstreifen an der Seite",
+      "null bis zwei kurze bartelähnliche Auswüchse an der Unterlippe",
+      "ein dorsaler und vier seitliche Längsbereiche",
+      "zwei schwarze Punkte an der Schwanzflossenbasis"
+    ]
+  },
+  {
+    "fishId": "cobitis-elongatoides",
+    "description": "Donau-Steinbeißer (Cobitis elongatoides) gehört zur Familie Cobitidae (Steinbeißer). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "sechs oder mehr Barteln",
+      "Punkte, Längsbereiche oder Längsstreifen an der Seite",
+      "null bis zwei kurze bartelähnliche Auswüchse an der Unterlippe",
+      "ein dorsaler und vier seitliche Längsbereiche",
+      "keine zwei schwarzen Punkte an der Schwanzflossenbasis",
+      "Schwanzflossenpunkt meist mindestens augengroß"
+    ]
+  },
+  {
+    "fishId": "spined-loach",
+    "description": "Der Steinbeißer ist ein schlanker Bodenfisch mit mehreren Reihen dunkler Flecken. Unter jedem Auge sitzt ein kleiner, ausklappbarer Dorn.",
+    "characteristics": [
+      "langgestreckter Körper mit Reihen dunkler Flecken",
+      "drei Bartelpaare um das unterständige Maul",
+      "kleiner zweispitziger Dorn unter jedem Auge",
+      "sehr kleine Schuppen und abgerundete Schwanzflosse"
+    ]
+  },
+  {
+    "fishId": "misgurnus-anguillicaudatus",
+    "description": "Ostasiatischer Schlammpeitzger (Misgurnus anguillicaudatus) gehört zur Familie Cobitidae (Steinbeißer). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "sechs oder mehr Barteln",
+      "Punkte, Längsbereiche oder Längsstreifen an der Seite",
+      "vier lange bartelähnliche Auswüchse an der Unterlippe",
+      "diese Streifenkombination fehlt",
+      "schwarzer Punkt an oberer Schwanzflossenbasis; lamina circularis rund",
+      "Schwanzstiel- und Flossenabstände entsprechend dem Ostasiatischen Schlammpeitzger"
+    ]
+  },
+  {
+    "fishId": "misgurnus-bipartitus",
+    "description": "Nordchinesischer Schlammpeitzger (Misgurnus bipartitus) gehört zur Familie Cobitidae (Steinbeißer). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "sechs oder mehr Barteln",
+      "Punkte, Längsbereiche oder Längsstreifen an der Seite",
+      "vier lange bartelähnliche Auswüchse an der Unterlippe",
+      "diese Streifenkombination fehlt",
+      "schwarzer Punkt an oberer Schwanzflossenbasis; lamina circularis rund",
+      "Schwanzstiel- und Flossenabstände entsprechend dem Nordchinesischen Schlammpeitzger"
+    ]
+  },
+  {
+    "fishId": "misgurnus-fossilis",
+    "description": "Europäischer Schlammpeitzger (Misgurnus fossilis) gehört zur Familie Cobitidae (Steinbeißer). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "anders geformtes Maul",
+      "diese Flossenanordnung fehlt",
+      "sechs oder mehr Barteln",
+      "Punkte, Längsbereiche oder Längsstreifen an der Seite",
+      "vier lange bartelähnliche Auswüchse an der Unterlippe",
+      "breiter Augen-Schwanz-Streifen plus schmaler unterer Streifen"
+    ]
+  },
+  {
+    "fishId": "paramisgurnus-dabryanus",
+    "description": "Chinesischer Schlammpeitzger (Paramisgurnus dabryanus) gehört zur Familie Cobitidae (Steinbeißer). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "diese Flossenanordnung fehlt",
+      "sechs oder mehr Barteln",
+      "Punkte, Längsbereiche oder Längsstreifen an der Seite",
+      "vier lange bartelähnliche Auswüchse an der Unterlippe",
+      "diese Streifenkombination fehlt",
+      "schwarzer Punkt normalerweise fehlend; lamina circularis zapfenförmig"
+    ]
+  },
+  {
+    "fishId": "sabanejewia-balcanica",
+    "description": "Donau-Goldsteinbeißer (Sabanejewia balcanica) gehört zur Familie Cobitidae (Steinbeißer). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "diese Flossenanordnung fehlt",
+      "sechs oder mehr Barteln",
+      "Punkte, Längsbereiche oder Längsstreifen an der Seite",
+      "null bis zwei kurze bartelähnliche Auswüchse an der Unterlippe",
+      "andersartiges Seitenmuster",
+      "keine schwarze Pigmentierung zwischen den Seitenflecken"
+    ]
+  },
+  {
+    "fishId": "sabanejewia-baltica",
+    "description": "Baltischer Goldsteinbeißer (Sabanejewia baltica) gehört zur Familie Cobitidae (Steinbeißer). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "diese Flossenanordnung fehlt",
+      "sechs oder mehr Barteln",
+      "Punkte, Längsbereiche oder Längsstreifen an der Seite",
+      "null bis zwei kurze bartelähnliche Auswüchse an der Unterlippe",
+      "andersartiges Seitenmuster",
+      "meist schwarze Pigmentierung zwischen den Seitenflecken"
+    ]
+  },
+  {
+    "fishId": "barbatula-barbatula",
+    "description": "Bachschmerle (Barbatula barbatula) gehört zur Familie Nemacheilidae (Bachschmerlen). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "eine einzelne Rückenflosse",
+      "Barteln fehlen oder sind kürzer als der Kopf",
+      "anders geformtes Maul",
+      "diese Flossenanordnung fehlt",
+      "sechs oder mehr Barteln",
+      "andersartiges, marmoriertes Seitenmuster"
+    ]
+  },
+  {
+    "fishId": "barbus-barbus",
+    "description": "Barbe (Barbus barbus) gehört zur Familie Cyprinidae (Karpfenfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "anders geformtes Maul",
+      "diese Flossenanordnung fehlt",
+      "null bis vier Barteln",
+      "zwei Bartelpaare oder charakteristische Karpfenfisch-Flossenstrahlen",
+      "zwei Bartelpaare",
+      "etwa 8½ verzweigte Rückenflossenstrahlen"
+    ]
+  },
+  {
+    "fishId": "carassius-auratus",
+    "description": "Goldfisch (Carassius auratus) gehört zur Familie Cyprinidae (Karpfenfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "anders geformtes Maul",
+      "diese Flossenanordnung fehlt",
+      "null bis vier Barteln",
+      "zwei Bartelpaare oder charakteristische Karpfenfisch-Flossenstrahlen",
+      "keine Barteln",
+      "gerade bis konkave Rückenflosse, kräftiger gesägter Strahl und schwärzliches Bauchfell"
     ]
   },
   {
@@ -270,6 +934,164 @@
     ]
   },
   {
+    "fishId": "carassius-langsdorfii",
+    "description": "Ginbuna (Carassius langsdorfii) gehört zur Familie Cyprinidae (Karpfenfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "anders geformtes Maul",
+      "diese Flossenanordnung fehlt",
+      "null bis vier Barteln",
+      "zwei Bartelpaare oder charakteristische Karpfenfisch-Flossenstrahlen",
+      "keine Barteln",
+      "gerade bis konkave Rückenflosse, kräftiger gesägter Strahl und schwärzliches Bauchfell"
+    ]
+  },
+  {
+    "fishId": "carp",
+    "description": "Der Karpfen ist ein kräftiger, meist hochrückiger Fisch mit vorstülpbarem Maul. Vier Barteln unterscheiden ihn zuverlässig von Karausche und Giebel.",
+    "characteristics": [
+      "zwei Bartelpaare am Oberkiefer",
+      "lange Rückenflosse mit kräftigem erstem Strahl",
+      "große Schuppen bei der vollständig beschuppten Wild- und Schuppenform",
+      "dickes, vorstülpbares und leicht unterständiges Maul"
+    ]
+  },
+  {
+    "fishId": "tench",
+    "description": "Die Schleie wirkt olivgrün bis bronzefarben und besitzt eine dicke, schleimige Haut. Ihre winzigen Schuppen und roten Augen sind auffällig.",
+    "characteristics": [
+      "sehr kleine, tief in der Haut sitzende Schuppen",
+      "orange-rote Iris",
+      "je ein kurzer Bartfaden an den Mundwinkeln",
+      "abgerundete Flossen und kräftiger Schwanzstiel"
+    ]
+  },
+  {
+    "fishId": "gudgeon",
+    "description": "Der Gründling ist ein kleiner, bodennaher Karpfenfisch. Das unterständige Maul und ein Bartelpaar helfen ihm bei der Nahrungssuche am Grund.",
+    "characteristics": [
+      "ein Bartelpaar an den Mundwinkeln",
+      "unterständiges Maul und abgeflachte Bauchseite",
+      "Reihe dunkler Flecken entlang der Flanken",
+      "relativ große Schuppen und kräftige Brustflossen"
+    ]
+  },
+  {
+    "fishId": "pseudorasbora-parva",
+    "description": "Blaubandbärbling (Pseudorasbora parva) gehört zur Familie Gobionidae (Gründlingsverwandte). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "diese Flossenanordnung fehlt",
+      "null bis vier Barteln",
+      "höchstens ein Bartelpaar und andere Flossenstrahlen",
+      "genau ein Bartelpaar",
+      "39–44 Seitenlinienschuppen, braungraue Färbung und langgestreckter Körper",
+      "keine Barteln und oberständiges Maul"
+    ]
+  },
+  {
+    "fishId": "romanogobio-belingi",
+    "description": "Stromgründling (Romanogobio belingi) gehört zur Familie Gobionidae (Gründlingsverwandte). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "genau ein Bartelpaar",
+      "39–44 Seitenlinienschuppen, braungraue Färbung und langgestreckter Körper",
+      "ein Bartelpaar und unterständiges Maul",
+      "relativ tiefer Schwanzstiel",
+      "keine Epithelkämme auf dorsalen Schuppen",
+      "Rhein-, Elbe- oder Odergebiet; After eher nahe der Bauchflossenbasis"
+    ]
+  },
+  {
+    "fishId": "romanogobio-uranoscopus",
+    "description": "Steingreßling (Romanogobio uranoscopus) gehört zur Familie Gobionidae (Gründlingsverwandte). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "höchstens ein Bartelpaar und andere Flossenstrahlen",
+      "genau ein Bartelpaar",
+      "39–44 Seitenlinienschuppen, braungraue Färbung und langgestreckter Körper",
+      "ein Bartelpaar und unterständiges Maul",
+      "relativ tiefer Schwanzstiel",
+      "Epithelkämme auf dorsalen Schuppen"
+    ]
+  },
+  {
+    "fishId": "romanogobio-vladykovi",
+    "description": "Donau-Stromgründling (Romanogobio vladykovi) gehört zur Familie Gobionidae (Gründlingsverwandte). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "genau ein Bartelpaar",
+      "39–44 Seitenlinienschuppen, braungraue Färbung und langgestreckter Körper",
+      "ein Bartelpaar und unterständiges Maul",
+      "relativ tiefer Schwanzstiel",
+      "keine Epithelkämme auf dorsalen Schuppen",
+      "Donaueinzugsgebiet; After eher mittig"
+    ]
+  },
+  {
+    "fishId": "bitterling",
+    "description": "Der Bitterling ist ein kleiner, hochrückiger Karpfenfisch. Besonders typisch ist der blaugrüne Längsstreifen auf der hinteren Körperhälfte.",
+    "characteristics": [
+      "kleiner, seitlich stark abgeflachter Körper",
+      "blaugrüner dunkler Längsstreifen am Schwanzstiel",
+      "relativ große Schuppen",
+      "kleines endständiges Maul ohne Barteln"
+    ]
+  },
+  {
+    "fishId": "ctenopharyngodon-idella",
+    "description": "Graskarpfen (Ctenopharyngodon idella) gehört zur Familie Xenocyprididae (ostasiatische Karpfenfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "null bis vier Barteln",
+      "höchstens ein Bartelpaar und andere Flossenstrahlen",
+      "keine Barteln",
+      "kein bläulich-graues Längsband auf dem Schwanzstiel",
+      "tief oder mittig liegende, relativ kleine Augen",
+      "40–45 große Seitenlinienschuppen"
+    ]
+  },
+  {
+    "fishId": "hypophthalmichthys-molitrix",
+    "description": "Silberkarpfen (Hypophthalmichthys molitrix) gehört zur Familie Xenocyprididae (ostasiatische Karpfenfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "höchstens ein Bartelpaar und andere Flossenstrahlen",
+      "keine Barteln",
+      "kein bläulich-graues Längsband auf dem Schwanzstiel",
+      "tief oder mittig liegende, relativ kleine Augen",
+      "91–124 kleine Seitenlinienschuppen",
+      "kürzere Brustflossen und kielförmige vordere Bauchkante"
+    ]
+  },
+  {
+    "fishId": "hypophthalmichthys-nobilis",
+    "description": "Marmorkarpfen (Hypophthalmichthys nobilis) gehört zur Familie Xenocyprididae (ostasiatische Karpfenfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "höchstens ein Bartelpaar und andere Flossenstrahlen",
+      "keine Barteln",
+      "kein bläulich-graues Längsband auf dem Schwanzstiel",
+      "tief oder mittig liegende, relativ kleine Augen",
+      "91–124 kleine Seitenlinienschuppen",
+      "lange Brustflossen und abgerundete vordere Bauchkante"
+    ]
+  },
+  {
+    "fishId": "bream",
+    "description": "Der Blei ist ein sehr hochrückiger und stark seitlich abgeflachter Weißfisch. Das kleine, vorstülpbare Maul ist nach unten gerichtet.",
+    "characteristics": [
+      "sehr hoher, scheibenförmig abgeflachter Körper",
+      "kleines unterständiges und vorstülpbares Maul",
+      "auffällig lange Afterflosse",
+      "unbeschuppte Bauchkante zwischen Bauch- und Afterflossen"
+    ]
+  },
+  {
+    "fishId": "alburnoides-bipunctatus",
+    "description": "Schneider (Alburnoides bipunctatus) gehört zur Familie Leuciscidae (Weißfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "kielförmige, meist schuppenlose hintere Bauchkante",
+      "11–23½ verzweigte Afterflossenstrahlen",
+      "vollständige Seitenlinie",
+      "kein Unterkieferhöcker und kürzere Maulspalte",
+      "kein dunkler nasenartiger Schnauzenfortsatz",
+      "schwarz pigmentierte Seitenlinie, dunkler Seitenstreifen und rötliche Flossenansätze"
+    ]
+  },
+  {
     "fishId": "bleak",
     "description": "Die Ukelei ist ein schlanker, stark silbernder Oberflächenfisch. Ihr Maul ist nach oben gerichtet und die Bauchkante hinter den Bauchflossen scharf.",
     "characteristics": [
@@ -277,6 +1099,64 @@
       "deutlich oberständiges Maul",
       "lange Afterflosse und scharfe, unbeschuppte Bauchkante",
       "tief gegabelte Schwanzflosse; Schuppen lösen sich leicht"
+    ]
+  },
+  {
+    "fishId": "alburnus-mento",
+    "description": "Seelaube (Alburnus mento) gehört zur Familie Leuciscidae (Weißfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "vollständige Seitenlinie",
+      "kein Unterkieferhöcker und kürzere Maulspalte",
+      "kein dunkler nasenartiger Schnauzenfortsatz",
+      "diese Pigment- und Flossenkombination fehlt",
+      "andere Kombination aus Körperform, Flossenfarbe und Strahlenzahl",
+      "15–17½ verzweigte Afterflossenstrahlen"
+    ]
+  },
+  {
+    "fishId": "ballerus-ballerus",
+    "description": "Zope (Ballerus ballerus) gehört zur Familie Leuciscidae (Weißfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "gerade, leicht gebogene, unvollständige oder fehlende Seitenlinie",
+      "diese Maul- und Schnauzenkombination fehlt",
+      "kielförmige, meist schuppenlose hintere Bauchkante",
+      "23–48½ verzweigte Afterflossenstrahlen",
+      "33–48½ verzweigte Afterflossenstrahlen und nicht vorstülpbares Maul",
+      "endständiges bis leicht oberständiges Maul"
+    ]
+  },
+  {
+    "fishId": "ballerus-sapa",
+    "description": "Zobel (Ballerus sapa) gehört zur Familie Leuciscidae (Weißfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "gerade, leicht gebogene, unvollständige oder fehlende Seitenlinie",
+      "diese Maul- und Schnauzenkombination fehlt",
+      "kielförmige, meist schuppenlose hintere Bauchkante",
+      "23–48½ verzweigte Afterflossenstrahlen",
+      "33–48½ verzweigte Afterflossenstrahlen und nicht vorstülpbares Maul",
+      "leicht unterständiges Maul"
+    ]
+  },
+  {
+    "fishId": "white-bream",
+    "description": "Die Güster ähnelt einem kleinen Blei, besitzt aber relativ große Schuppen und Augen. Die Flossenansätze können rötlich gefärbt sein.",
+    "characteristics": [
+      "hochrückiger, silbriger und seitlich abgeflachter Körper",
+      "relativ große Schuppen und großes Auge",
+      "Brust- und Bauchflossen am Ansatz häufig rötlich",
+      "lange Afterflosse und schuppenfreie Bauchkante"
+    ]
+  },
+  {
+    "fishId": "chondrostoma-nasus",
+    "description": "Nase (Chondrostoma nasus) gehört zur Familie Leuciscidae (Weißfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "höchstens ein Bartelpaar und andere Flossenstrahlen",
+      "keine Barteln",
+      "kein bläulich-graues Längsband auf dem Schwanzstiel",
+      "mittig oder hoch liegende, relativ große Augen",
+      "gerade, leicht gebogene, unvollständige oder fehlende Seitenlinie",
+      "gerades Maul, scharfkantig verhornte Unterlippe und nasenartige Schnauze"
     ]
   },
   {
@@ -290,13 +1170,185 @@
     ]
   },
   {
-    "fishId": "brown-trout",
-    "description": "Die Bachforelle ist eine standorttreue Binnenform der Forelle. Ihre Zeichnung aus dunklen und roten Punkten variiert, die kleine Fettflosse ist jedoch immer vorhanden.",
+    "fishId": "asp",
+    "description": "Der Rapfen ist ein langgestreckter, silbriger Raubfisch aus der Familie der Karpfenfische. Sein großes Maul und der vorspringende Unterkiefer sind besonders markant.",
     "characteristics": [
-      "kleine Fettflosse zwischen Rücken- und Schwanzflosse",
-      "dunkle und meist auch rote Punkte, häufig mit hellem Hof",
-      "großes Maul; die Maulspalte reicht bis hinter das Auge",
-      "kräftiger, stromlinienförmiger Körper mit meist geradem Schwanzrand"
+      "langgestreckter, kräftiger und silbriger Körper",
+      "großes endständiges Maul ohne sichtbare Zähne",
+      "Unterkiefer ragt vor und greift in eine Kerbe des Oberkiefers",
+      "tief gegabelte Schwanzflosse"
+    ]
+  },
+  {
+    "fishId": "ide",
+    "description": "Der Aland ist ein kräftiger, silbrig bis messingfarben glänzender Karpfenfisch. Erwachsene Tiere zeigen oft orange-rote Bauch- und Afterflossen.",
+    "characteristics": [
+      "kräftiger, mäßig gestreckter Körper",
+      "kleines endständiges Maul",
+      "silbrige bis goldene Flanken",
+      "Bauch- und Afterflossen häufig orange bis rot"
+    ]
+  },
+  {
+    "fishId": "leuciscus-leuciscus",
+    "description": "Hasel (Leuciscus leuciscus) gehört zur Familie Leuciscidae (Weißfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "endständiges oder unterständiges Maul",
+      "konkaver Afterflossenrand",
+      "keine orange Pigmentierung; Mittelstreifen fehlt oder ist blass",
+      "meist hochrückiger, seitlich abgeflachter Körper mit 41–60 Seitenlinienschuppen",
+      "leicht unterständiges Maul",
+      "8–10½ verzweigte Afterflossenstrahlen"
+    ]
+  },
+  {
+    "fishId": "pelecus-cultratus",
+    "description": "Ziege (Pelecus cultratus) gehört zur Familie Leuciscidae (Weißfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "null bis vier Barteln",
+      "höchstens ein Bartelpaar und andere Flossenstrahlen",
+      "keine Barteln",
+      "kein bläulich-graues Längsband auf dem Schwanzstiel",
+      "mittig oder hoch liegende, relativ große Augen",
+      "vollständige, auffällig gewellte Seitenlinie"
+    ]
+  },
+  {
+    "fishId": "phoxinus-csikii",
+    "description": "Donau-Elritze (Phoxinus csikii) gehört zur Familie Leuciscidae (Weißfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "diese Maul- und Schnauzenkombination fehlt",
+      "abgerundete oder vollständig beschuppte hintere Bauchkante",
+      "endständiges oder unterständiges Maul",
+      "konvexer bis gerader Afterflossenrand",
+      "letzter einfacher Rückenflossenstrahl etwa so lang wie der erste gegabelte",
+      "kleine Schuppen und weit hinten beginnende Rückenflosse"
+    ]
+  },
+  {
+    "fishId": "phoxinus-marsilii",
+    "description": "Baltische Elritze (Phoxinus marsilii) gehört zur Familie Leuciscidae (Weißfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "diese Maul- und Schnauzenkombination fehlt",
+      "abgerundete oder vollständig beschuppte hintere Bauchkante",
+      "endständiges oder unterständiges Maul",
+      "konvexer bis gerader Afterflossenrand",
+      "letzter einfacher Rückenflossenstrahl etwa so lang wie der erste gegabelte",
+      "kleine Schuppen und weit hinten beginnende Rückenflosse"
+    ]
+  },
+  {
+    "fishId": "phoxinus-morella",
+    "description": "Morella-Elritze (Phoxinus morella) gehört zur Familie Leuciscidae (Weißfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "diese Maul- und Schnauzenkombination fehlt",
+      "abgerundete oder vollständig beschuppte hintere Bauchkante",
+      "endständiges oder unterständiges Maul",
+      "konvexer bis gerader Afterflossenrand",
+      "letzter einfacher Rückenflossenstrahl etwa so lang wie der erste gegabelte",
+      "kleine Schuppen und weit hinten beginnende Rückenflosse"
+    ]
+  },
+  {
+    "fishId": "phoxinus-phoxinus",
+    "description": "Europäische Elritze (Phoxinus phoxinus) gehört zur Familie Leuciscidae (Weißfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "diese Maul- und Schnauzenkombination fehlt",
+      "abgerundete oder vollständig beschuppte hintere Bauchkante",
+      "endständiges oder unterständiges Maul",
+      "konvexer bis gerader Afterflossenrand",
+      "letzter einfacher Rückenflossenstrahl etwa so lang wie der erste gegabelte",
+      "kleine Schuppen und weit hinten beginnende Rückenflosse"
+    ]
+  },
+  {
+    "fishId": "pimephales-promelas",
+    "description": "Amerikanische Dickkopfelritze (Pimephales promelas) gehört zur Familie Leuciscidae (Weißfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "gerade, leicht gebogene, unvollständige oder fehlende Seitenlinie",
+      "diese Maul- und Schnauzenkombination fehlt",
+      "abgerundete oder vollständig beschuppte hintere Bauchkante",
+      "endständiges oder unterständiges Maul",
+      "konvexer bis gerader Afterflossenrand",
+      "verlängerter, gesägter letzter einfacher Rückenflossenstrahl"
+    ]
+  },
+  {
+    "fishId": "rutilus-meidingeri",
+    "description": "Perlfisch (Rutilus meidingeri) gehört zur Familie Leuciscidae (Weißfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "diese Maul- und Schnauzenkombination fehlt",
+      "abgerundete oder vollständig beschuppte hintere Bauchkante",
+      "endständiges oder unterständiges Maul",
+      "konkaver Afterflossenrand",
+      "keine orange Pigmentierung; Mittelstreifen fehlt oder ist blass",
+      "langgestreckter, fast runder Körper mit 62–67 Seitenlinienschuppen"
+    ]
+  },
+  {
+    "fishId": "roach",
+    "description": "Die Plötze ist ein silbriger Karpfenfisch mit mäßig hohem Körper. Rötliche Augen und Flossen helfen bei der Abgrenzung von ähnlichen Weißfischen.",
+    "characteristics": [
+      "silbrige Flanken und graugrüner Rücken",
+      "Iris meist deutlich rötlich",
+      "Bauch- und Afterflossen oft rot bis orange",
+      "endständiges Maul; die Maulspalte zeigt nicht deutlich nach oben"
+    ]
+  },
+  {
+    "fishId": "rutilus-virgo",
+    "description": "Frauennerfling (Rutilus virgo) gehört zur Familie Leuciscidae (Weißfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "endständiges oder unterständiges Maul",
+      "konkaver Afterflossenrand",
+      "keine orange Pigmentierung; Mittelstreifen fehlt oder ist blass",
+      "meist hochrückiger, seitlich abgeflachter Körper mit 41–60 Seitenlinienschuppen",
+      "leicht unterständiges Maul",
+      "11–12½ verzweigte Afterflossenstrahlen"
+    ]
+  },
+  {
+    "fishId": "rudd",
+    "description": "Die Rotfeder ist hochrückiger und oft goldener als die Plötze. Ihr nach oben gerichtetes Maul passt zur Nahrungsaufnahme an der Wasseroberfläche.",
+    "characteristics": [
+      "deutlich oberständiges, nach oben gerichtetes Maul",
+      "kräftig rote Bauch-, After- und Schwanzflossen",
+      "golden bis messingfarben schimmernde Flanken",
+      "Rückenflosse beginnt hinter dem Ansatz der Bauchflossen"
+    ]
+  },
+  {
+    "fishId": "chub",
+    "description": "Der Döbel ist ein kräftiger Weißfisch mit breitem, stumpfem Kopf. Große, dunkel gerandete Schuppen erzeugen häufig ein netzartiges Muster.",
+    "characteristics": [
+      "breiter, stumpfer Kopf mit großem endständigem Maul",
+      "große Schuppen mit dunkler Randzeichnung",
+      "kräftiger, fast walzenförmiger Körper",
+      "Bauch- und Afterflossen oft orange bis rötlich"
+    ]
+  },
+  {
+    "fishId": "telestes-souffia",
+    "description": "Strömer (Telestes souffia) gehört zur Familie Leuciscidae (Weißfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "gerade, leicht gebogene, unvollständige oder fehlende Seitenlinie",
+      "diese Maul- und Schnauzenkombination fehlt",
+      "abgerundete oder vollständig beschuppte hintere Bauchkante",
+      "endständiges oder unterständiges Maul",
+      "konkaver Afterflossenrand",
+      "orange Pigmente an der Seitenlinie und meist deutlicher Mittelstreifen"
+    ]
+  },
+  {
+    "fishId": "vimba-vimba",
+    "description": "Zährte (Vimba vimba) gehört zur Familie Leuciscidae (Weißfische). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.",
+    "characteristics": [
+      "diese Maul- und Schnauzenkombination fehlt",
+      "kielförmige, meist schuppenlose hintere Bauchkante",
+      "11–23½ verzweigte Afterflossenstrahlen",
+      "vollständige Seitenlinie",
+      "kein Unterkieferhöcker und kürzere Maulspalte",
+      "dunkler nasenartiger Schnauzenfortsatz"
     ]
   }
 ]

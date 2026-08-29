@@ -36,7 +36,14 @@ console.log(`- Arten: ${fish.length}`);
 console.log(`- Fragen/Merkmale: ${questions.length}`);
 console.log(`- Quellen: ${sources.length}`);
 console.log(`- Artbeschreibungen: ${details.length}`);
-console.log(`- Lokale Fischbilder: ${images.length}`);
+console.log(
+    `- Lokale Artfotos: ${images.filter(
+        (entry) => !entry.isPlaceholder).length}`,
+);
+console.log(
+    `- Gekennzeichnete Bildplatzhalter: ${images.filter(
+        (entry) => entry.isPlaceholder).length}`,
+);
 console.log(`- Identische Merkmalsprofile: ${collisions.length}`);
 for (const group of collisions) {
   console.log(`  - ${group.join(', ')}`);

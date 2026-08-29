@@ -174,8 +174,11 @@ h1 {
   margin: 0;
   font-family: ui-sans-serif, system-ui, sans-serif;
   font-size: clamp(2.35rem, 8vw, 5.6rem);
+  font-kerning: normal;
+  font-feature-settings: 'kern' 1;
   line-height: .98;
-  letter-spacing: -.065em;
+  letter-spacing: -.032em;
+  text-wrap: balance;
 }
 
 .intro,
@@ -277,6 +280,7 @@ a:focus-visible {
   max-width: 700px;
   font-size: clamp(2rem, 7vw, 4.5rem);
   line-height: 1.06;
+  letter-spacing: -.018em;
 }
 
 .answer-grid {
