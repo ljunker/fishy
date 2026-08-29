@@ -1,4 +1,5 @@
 export type FeatureId = string;
+export type Answer = boolean | null;
 
 export type SourceCategory = 'occurrence' | 'diagnostic';
 
@@ -38,6 +39,7 @@ export interface FishDetail {
   fishId: string;
   description: string;
   characteristics: string[];
+  ambiguityNote?: string;
 }
 
 export interface FishImage {

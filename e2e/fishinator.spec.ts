@@ -5,7 +5,9 @@ test('mobile Bestimmungsrunde startet und reagiert', async ({page}) => {
   await expect(page.getByRole('heading', {name: 'Welcher Fisch war das?'})).toBeVisible();
   await page.getByRole('button', {name: /Bestimmung starten/i}).click();
   await expect(page.getByText('Frage 1 von 30')).toBeVisible();
-  await page.getByRole('button', {name: /Ja/i}).click();
+  await expect(page.getByRole('button', {name: /Keine Ahnung/i})).toBeVisible();
+  await page.getByRole('button', {name: /Keine Ahnung/i}).click();
+  await expect(page.getByText('119 Arten übrig')).toBeVisible();
   await expect(page.getByText(/Frage 2 von 30|Treffer|Nicht weiter trennbar/)).toBeVisible();
 });
 

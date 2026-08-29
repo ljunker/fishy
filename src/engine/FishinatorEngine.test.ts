@@ -9,8 +9,8 @@ import {
 
 const reference = [{sourceId: 'test', locator: 'test'}];
 
-function question(id: string): Question {
-  return {id, text: id, feature: id, sourceRefs: reference};
+function question(id: string, appliesToFishIds?: string[]): Question {
+  return {id, text: id, feature: id, appliesToFishIds, sourceRefs: reference};
 }
 
 function fish(id: string, features: Record<string, boolean>): Fish {
@@ -24,6 +24,25 @@ describe('FishinatorEngine', () => {
 
     expect(filterCandidates(candidates, q, true).map((entry) => entry.id)).toEqual(['Barsch']);
     expect(filterCandidates(candidates, q, false).map((entry) => entry.id)).toEqual(['Zander']);
+  });
+
+  it('schließt bei „Keine Ahnung“ keine Art aus', () => {
+    const q = question('striped');
+    const candidates = [fish('Barsch', {striped: true}), fish('Zander', {striped: false})];
+
+    expect(filterCandidates(candidates, q, null)).toEqual(candidates);
+  });
+
+  it('behält bei einer Teilfrage Arten außerhalb ihres Geltungsbereichs', () => {
+    const q = question('detail', ['a', 'b']);
+    const candidates = [
+      fish('a', {detail: true}),
+      fish('b', {detail: false}),
+      fish('outside', {detail: false}),
+    ];
+
+    expect(filterCandidates(candidates, q, true).map((entry) => entry.id)).toEqual(['a', 'outside']);
+    expect(filterCandidates(candidates, q, false).map((entry) => entry.id)).toEqual(['b', 'outside']);
   });
 
   it('kann defensiv eine leere Kandidatenmenge erkennen', () => {
@@ -68,6 +87,49 @@ describe('FishinatorEngine', () => {
 
     expect(first.currentQuestion?.id).not.toBe(second.currentQuestion?.id);
     expect(second.askedQuestionIds).toEqual([first.currentQuestion?.id]);
+  });
+
+  it('wechselt nach einer unbekannten Antwort in offene Teilzweige', () => {
+    const candidates = [
+      fish('a', {root: true, left: true, right: false}),
+      fish('b', {root: true, left: false, right: false}),
+      fish('c', {root: false, left: false, right: true}),
+      fish('d', {root: false, left: false, right: false}),
+    ];
+    const questions = [
+      question('root', ['a', 'b', 'c', 'd']),
+      question('left', ['a', 'b']),
+      question('right', ['c', 'd']),
+    ];
+    const engine = new FishinatorEngine(candidates, questions);
+
+    const first = engine.start();
+    const afterUnknown = engine.answer(null);
+
+    expect(first.currentQuestion?.id).toBe('root');
+    expect(afterUnknown.currentQuestion?.id).toBe('left');
+    expect(afterUnknown.candidates.map((entry) => entry.id)).toEqual(['a', 'b', 'c', 'd']);
+    expect(afterUnknown.askedQuestionIds).toEqual(['root']);
+  });
+
+  it('gibt nach dem Fragenlimit bei Unsicherheit mehrere Arten aus', () => {
+    const candidates = [
+      fish('a', {root: true, left: true}),
+      fish('b', {root: true, left: false}),
+      fish('c', {root: false, left: false}),
+    ];
+    const engine = new FishinatorEngine(
+        candidates,
+        [question('root', ['a', 'b', 'c']), question('left', ['a', 'b'])],
+        2,
+    );
+
+    engine.start();
+    engine.answer(null);
+    const result = engine.answer(null);
+
+    expect(result.finishReason).toBe('question-limit');
+    expect(result.candidates).toEqual(candidates);
   });
 
   it('endet bei einem eindeutigen Treffer', () => {

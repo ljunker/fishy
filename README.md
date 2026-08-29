@@ -1,8 +1,9 @@
 # Fishinator Deutschland
 
 Eine installierbare, offlinefähige Web-App zur Bestimmung aller 119 Arten des grafischen GfI-Bestimmungsschlüssels für
-Deutschlands Süßwasserfische. Die App folgt dessen binären Bestimmungsschritten und benötigt höchstens 30
-Ja-/Nein-Fragen.
+Deutschlands Süßwasserfische. Die App folgt dessen binären Bestimmungsschritten und benötigt höchstens 30 Fragen.
+Unsicher prüfbare Merkmale können mit „Keine Ahnung“ übersprungen werden, ohne eine Art auszuschließen; im Zweifelsfall
+zeigt das Ergebnis mehrere gleichwertige Kandidaten.
 
 ## Entwicklung
 

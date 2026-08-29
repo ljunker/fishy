@@ -1,13 +1,21 @@
-import type {EngineSnapshot, FinishReason, Fish, Question,} from '../models/types';
+import type {Answer, EngineSnapshot, FinishReason, Fish, Question,} from '../models/types';
 
 export const DEFAULT_MAX_QUESTIONS = 30;
 
 export function filterCandidates(
     candidates: Fish[],
     question: Question,
-    answer: boolean,
+    answer: Answer,
 ): Fish[] {
-  return candidates.filter((fish) => fish.features[question.feature] === answer);
+  if (answer === null) return [...candidates];
+
+  const scope = question.appliesToFishIds
+      ? new Set(question.appliesToFishIds)
+      : null;
+  return candidates.filter((fish) => {
+    if (scope && !scope.has(fish.id)) return true;
+    return fish.features[question.feature] === answer;
+  });
 }
 
 export function finishReasonFor(
@@ -26,31 +34,43 @@ export function chooseBestQuestion(
     questions: Question[],
     alreadyAsked: ReadonlySet<string>,
 ): Question | null {
-  let bestQuestion: Question | null = null;
-  let bestScore = 0;
+  const choose = (requireFullScope: boolean) => {
+    let bestQuestion: Question | null = null;
+    let bestScore = 0;
 
-  for (const question of questions) {
-    if (alreadyAsked.has(question.id)) continue;
-    if (
-        question.appliesToFishIds &&
-        !candidates.every((fish) => question.appliesToFishIds!.includes(fish.id))
-    ) continue;
+    for (const question of questions) {
+      if (alreadyAsked.has(question.id)) continue;
 
-    const yesCount = candidates.reduce(
-        (count, fish) => count + Number(fish.features[question.feature]),
-        0,
-    );
-    const noCount = candidates.length - yesCount;
-    const score = Math.min(yesCount, noCount);
+      const scope = question.appliesToFishIds
+          ? new Set(question.appliesToFishIds)
+          : null;
+      const applicableCandidates = scope
+          ? candidates.filter((fish) => scope.has(fish.id))
+          : candidates;
 
-    // Strictly greater preserves source order as the deterministic tie-breaker.
-    if (score > bestScore) {
-      bestScore = score;
-      bestQuestion = question;
+      if (requireFullScope && applicableCandidates.length !== candidates.length) continue;
+
+      const yesCount = applicableCandidates.reduce(
+          (count, fish) => count + Number(fish.features[question.feature]),
+          0,
+      );
+      const noCount = applicableCandidates.length - yesCount;
+      const score = Math.min(yesCount, noCount);
+
+      // Strictly greater preserves source order as the deterministic tie-breaker.
+      if (score > bestScore) {
+        bestScore = score;
+        bestQuestion = question;
+      }
     }
-  }
 
-  return bestQuestion;
+    return bestQuestion;
+  };
+
+  // Follow the original key while possible. After an unknown answer has left
+  // multiple branches open, use a scoped question without excluding candidates
+  // from branches for which that question does not apply.
+  return choose(true) ?? choose(false);
 }
 
 export class FishinatorEngine {
@@ -87,7 +107,7 @@ export class FishinatorEngine {
     return this.getSnapshot();
   }
 
-  answer(answer: boolean): EngineSnapshot {
+  answer(answer: Answer): EngineSnapshot {
     if (this.#snapshot.phase !== 'asking' || !this.#snapshot.currentQuestion) {
       throw new Error('Es gibt aktuell keine Frage, die beantwortet werden kann.');
     }

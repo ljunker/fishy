@@ -275,7 +275,7 @@ a:focus-visible {
 
 .answer-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 14px;
   margin-top: clamp(38px, 7vw, 64px);
 }
@@ -309,6 +309,10 @@ a:focus-visible {
   background: rgb(198 104 90 / 18%);
 }
 
+.answer-unknown:hover {
+  background: rgb(111 154 178 / 18%);
+}
+
 .answer-symbol {
   width: 48px;
   height: 48px;
@@ -330,6 +334,11 @@ a:focus-visible {
   background: rgb(211 111 91 / 14%);
 }
 
+.answer-unknown .answer-symbol {
+  color: #a9d2e2;
+  background: rgb(111 166 190 / 16%);
+}
+
 .answer-button strong, .answer-button small {
   display: block;
 }
@@ -343,12 +352,47 @@ a:focus-visible {
   color: #8fb2b4;
 }
 
+.answer-hint {
+  margin: 14px 0 0;
+  color: #7fa5a8;
+  font-size: .72rem;
+  line-height: 1.45;
+}
+
 .result-card h1 {
   font-size: clamp(2.25rem, 7vw, 4.8rem);
 }
 
 .result-intro {
   margin-bottom: 28px;
+}
+
+.diagnostic-note {
+  margin: 0 0 28px;
+  padding: 20px 22px;
+  border: 1px solid rgb(241 173 93 / 28%);
+  border-radius: 18px;
+  color: #cfe0df;
+  background: rgb(241 173 93 / 8%);
+}
+
+.diagnostic-note strong {
+  color: #f1ad5d;
+  font: 800 .78rem ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.diagnostic-note p {
+  margin: 10px 0 0;
+  font-size: .9rem;
+  line-height: 1.65;
+}
+
+.candidate-profile-list {
+  display: grid;
+  gap: 24px;
+  margin: 0 0 36px;
 }
 
 .fish-profile {
@@ -360,6 +404,19 @@ a:focus-visible {
   border: 1px solid rgb(218 237 235 / 12%);
   border-radius: 24px;
   background: rgb(255 255 255 / 4%);
+}
+
+.candidate-profile-list .fish-profile {
+  margin: 0;
+}
+
+.candidate-profile-label {
+  grid-column: 1 / -1;
+  margin: 0 0 -8px;
+  color: #f1ad5d;
+  font: 800 .7rem ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
 }
 
 .fish-photo {
@@ -443,54 +500,6 @@ a:focus-visible {
   height: 7px;
   border-radius: 50%;
   background: #f1ad5d;
-}
-
-.candidate-list {
-  display: grid;
-  gap: 10px;
-  margin: 0 0 34px;
-  padding: 0;
-  list-style: none;
-}
-
-.candidate-list li {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  padding: 18px 20px;
-  border: 1px solid rgb(218 237 235 / 11%);
-  border-radius: 18px;
-  background: rgb(255 255 255 / 4%);
-}
-
-.candidate-index {
-  color: #f1ad5d;
-  font: 700 .72rem ui-sans-serif, system-ui, sans-serif;
-  letter-spacing: .1em;
-}
-
-.candidate-image {
-  width: 88px;
-  height: 62px;
-  flex: 0 0 auto;
-  object-fit: contain;
-  border-radius: 10px;
-  background: #d6e1dd;
-}
-
-.candidate-list strong, .candidate-list em {
-  display: block;
-}
-
-.candidate-list strong {
-  color: #f6f2e8;
-  font: 700 1.08rem ui-sans-serif, system-ui, sans-serif;
-}
-
-.candidate-list em {
-  margin-top: 3px;
-  color: #8fb2b4;
-  font-size: .84rem;
 }
 
 .result-note {
@@ -604,16 +613,6 @@ a:focus-visible {
 
   .fish-profile-copy {
     padding: 0 4px 6px;
-  }
-
-  .candidate-list li {
-    gap: 12px;
-    padding: 12px;
-  }
-
-  .candidate-image {
-    width: 68px;
-    height: 52px;
   }
 
   .app-footer {

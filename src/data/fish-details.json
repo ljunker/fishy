@@ -97,7 +97,8 @@
       "Seitenlinie fehlt; Bauchflossen können verwachsen oder getrennt sein",
       "Bauchflossen voneinander getrennt",
       "mehr als 90 dünne, die Kiemenfilamente überragende Reusendornen"
-    ]
+    ],
+    "ambiguityNote": "Nach dem GfI-Schlüssel ist die Anzahl der Kiemenreusendornen das einzige sichere Merkmal zur Unterscheidung von Maifisch (Alosa alosa) und Finte (Alosa fallax). Gezählt werden die Kiemenreusendornen am ersten Kiemenbogen. Die Anzahl schwarzer Flecken auf der Körperseite ist dagegen variabel und eignet sich nicht zur sicheren Trennung (Taillebois et al. 2020)."
   },
   {
     "fishId": "twaite-shad",
@@ -107,7 +108,8 @@
       "ein großer dunkler Schulterfleck, dahinter oft weitere kleinere Flecken",
       "scharfer Schuppenkiel an der Bauchunterseite",
       "tief gegabelte Schwanzflosse"
-    ]
+    ],
+    "ambiguityNote": "Nach dem GfI-Schlüssel ist die Anzahl der Kiemenreusendornen das einzige sichere Merkmal zur Unterscheidung von Maifisch (Alosa alosa) und Finte (Alosa fallax). Gezählt werden die Kiemenreusendornen am ersten Kiemenbogen. Die Anzahl schwarzer Flecken auf der Körperseite ist dagegen variabel und eignet sich nicht zur sicheren Trennung (Taillebois et al. 2020)."
   },
   {
     "fishId": "ameiurus-melas",

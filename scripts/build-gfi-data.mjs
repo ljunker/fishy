@@ -771,22 +771,32 @@ for (const question of
       (name) => idByScientificName.get(name));
 }
 
+const ambiguityNotes = new Map([
+  ['Alosa alosa', 'Nach dem GfI-Schlüssel ist die Anzahl der Kiemenreusendornen das einzige sichere Merkmal zur Unterscheidung von Maifisch (Alosa alosa) und Finte (Alosa fallax). Gezählt werden die Kiemenreusendornen am ersten Kiemenbogen. Die Anzahl schwarzer Flecken auf der Körperseite ist dagegen variabel und eignet sich nicht zur sicheren Trennung (Taillebois et al. 2020).'],
+  ['Alosa fallax', 'Nach dem GfI-Schlüssel ist die Anzahl der Kiemenreusendornen das einzige sichere Merkmal zur Unterscheidung von Maifisch (Alosa alosa) und Finte (Alosa fallax). Gezählt werden die Kiemenreusendornen am ersten Kiemenbogen. Die Anzahl schwarzer Flecken auf der Körperseite ist dagegen variabel und eignet sich nicht zur sicheren Trennung (Taillebois et al. 2020).'],
+]);
+
 const details = allSpecies.map((entry) => {
   const id = idFor(entry.scientificName);
   const existing = oldDetails.get(id);
   const path = pathBySpecies.get(entry.scientificName);
+  let detail;
   if (entry.scientificName === 'Salmo trutta') {
-    return {
+    detail = {
       fishId: id,
       description: 'Die Atlantische Forelle umfasst wandernde Meer- und Seeforellen ebenso wie standorttreue Bachforellen. Färbung und Zeichnung sind entsprechend variabel; für den Schlüssel sind vor allem Maulspalte, Schwanzstiel und Schwanzflosse entscheidend.',
       characteristics: path.slice(-6).map((step) => step.description),
     };
+  } else {
+    detail = existing ?? {
+      fishId: id,
+      description: `${entry.name} (${entry.scientificName}) gehört zur Familie ${entry.family} (${familyNames[entry.family]}). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.`,
+      characteristics: path.slice(-6).map((step) => step.description),
+    };
   }
-  return existing ?? {
-    fishId: id,
-    description: `${entry.name} (${entry.scientificName}) gehört zur Familie ${entry.family} (${familyNames[entry.family]}). Der GfI-Schlüssel grenzt die Art mit der folgenden Kombination diagnostischer Merkmale ein.`,
-    characteristics: path.slice(-6).map((step) => step.description),
-  };
+
+  const ambiguityNote = ambiguityNotes.get(entry.scientificName);
+  return ambiguityNote ? {...detail, ambiguityNote} : detail;
 });
 
 writeFileSync(new URL('../src/data/fish.json', import.meta.url),

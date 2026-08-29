@@ -2,7 +2,7 @@ import {useMemo, useState} from 'react';
 import {useRegisterSW} from 'virtual:pwa-register/react';
 import {loadFishinatorData} from './data';
 import {DEFAULT_MAX_QUESTIONS, FishinatorEngine,} from './engine/FishinatorEngine';
-import type {EngineSnapshot, FishDetail, FishImage, FishinatorData,} from './models/types';
+import type {Answer, EngineSnapshot, Fish, FishDetail, FishImage, FishinatorData,} from './models/types';
 
 type DataResult =
     | { data: FishinatorData; error: null }
@@ -92,7 +92,8 @@ function StartScreen({
         <h1 id="start-title">Welcher Fisch war das?</h1>
         <p className="intro">
           Denk an den Fisch, den du gesehen oder gefangen hast. Ich nähere mich
-          ihm entlang des GfI-Bestimmungsschlüssels mit höchstens {DEFAULT_MAX_QUESTIONS} klaren Ja-/Nein-Fragen.
+          ihm entlang des GfI-Bestimmungsschlüssels mit höchstens {DEFAULT_MAX_QUESTIONS} Fragen. Wenn du ein Merkmal
+          nicht sicher prüfen kannst, wähle „Keine Ahnung“.
         </p>
         <button className="primary-button" type="button" onClick={onStart}>
           Bestimmung starten
@@ -110,9 +111,9 @@ function StartScreen({
 function QuestionScreen({
                           snapshot,
                           onAnswer,
-                        }: {
+}: {
   snapshot: EngineSnapshot;
-  onAnswer: (answer: boolean) => void;
+  onAnswer: (answer: Answer) => void;
 }) {
   const question = snapshot.currentQuestion;
   if (!question) return null;
@@ -147,7 +148,12 @@ function QuestionScreen({
             <span className="answer-symbol" aria-hidden="true">×</span>
             <span><strong>Nein</strong><small>trifft nicht zu</small></span>
           </button>
+          <button className="answer-button answer-unknown" type="button" onClick={() => onAnswer(null)}>
+            <span className="answer-symbol" aria-hidden="true">?</span>
+            <span><strong>Keine Ahnung</strong><small>kann ich nicht sicher prüfen</small></span>
+          </button>
         </div>
+        <p className="answer-hint">Nur sicher erkennbare Merkmale beantworten – bitte kein Tier für die Bestimmung verletzen.</p>
       </section>
   );
 }
@@ -166,14 +172,79 @@ const resultCopy = {
   'question-limit': {
     eyebrow: 'Fragenlimit erreicht',
     title: 'Diese Arten kommen infrage.',
-    body: 'Sie passen gleich gut zu deinen Antworten und werden deshalb nicht gerankt.',
+    body: 'Deine sicheren Antworten passen zu mehreren Arten. Übersprungene Merkmale wurden nicht gegen sie gewertet.',
   },
   indistinguishable: {
     eyebrow: 'Nicht weiter trennbar',
     title: 'Diese Arten kommen infrage.',
-    body: 'Mit den verfügbaren sichtbaren Merkmalen lassen sie sich nicht sicherer unterscheiden.',
+    body: 'Mit den sicher beantworteten Merkmalen lassen sie sich nicht weiter unterscheiden.',
   },
 } as const;
+
+function FishProfile({
+                       fish,
+                       detail,
+                       image,
+                       candidatePosition,
+                       candidateCount,
+                       lazyImage,
+                     }: {
+  fish: Fish;
+  detail: FishDetail;
+  image: FishImage;
+  candidatePosition?: number;
+  candidateCount?: number;
+  lazyImage?: boolean;
+}) {
+  const titleId = `fish-name-${fish.id}`;
+
+  return (
+      <article className="fish-profile" aria-labelledby={titleId}>
+        {candidatePosition && candidateCount ? (
+            <p className="candidate-profile-label">
+              Möglicher Treffer {candidatePosition} von {candidateCount}
+            </p>
+        ) : null}
+        <figure className="fish-photo">
+          <img
+              src={image.src}
+              alt={image.alt}
+              loading={lazyImage ? 'lazy' : undefined}
+              decoding="async"
+          />
+          <figcaption>
+            {image.isPlaceholder ? (
+                'Für diese Art ist derzeit kein frei lizenziertes Artfoto verfügbar.'
+            ) : (
+                <>
+                  Foto:{' '}
+                  <a href={image.sourceUrl} target="_blank" rel="noreferrer">
+                    {image.creator}
+                  </a>
+                  {' · '}
+                  {image.licenseUrl ? (
+                      <a href={image.licenseUrl} target="_blank" rel="noreferrer">
+                        {image.license}
+                      </a>
+                  ) : image.license}
+                </>
+            )}
+          </figcaption>
+        </figure>
+        <div className="fish-profile-copy">
+          <h2 id={titleId}>{fish.name}</h2>
+          <p className="scientific-name">{fish.scientificName}</p>
+          <p className="species-description">{detail.description}</p>
+          <h3>Daran erkennst du die Art</h3>
+          <ul className="characteristics-list">
+            {detail.characteristics.map((characteristic) => (
+                <li key={characteristic}>{characteristic}</li>
+            ))}
+          </ul>
+        </div>
+      </article>
+  );
+}
 
 function ResultScreen({
                         snapshot,
@@ -188,65 +259,45 @@ function ResultScreen({
 }) {
   if (!snapshot.finishReason) return null;
   const copy = resultCopy[snapshot.finishReason];
-  const exactFish = snapshot.finishReason === 'exact-match' ? snapshot.candidates[0] : null;
-  const exactDetail = exactFish ? detailsByFishId.get(exactFish.id) : null;
-  const exactImage = exactFish ? imagesByFishId.get(exactFish.id) : null;
+  const profiles = snapshot.candidates.flatMap((fish) => {
+    const detail = detailsByFishId.get(fish.id);
+    const image = imagesByFishId.get(fish.id);
+    return detail && image ? [{fish, detail, image}] : [];
+  });
+  const firstAmbiguityNote = profiles[0]?.detail.ambiguityNote;
+  const sharedAmbiguityNote =
+      profiles.length > 1 &&
+      profiles.length === snapshot.candidates.length &&
+      firstAmbiguityNote &&
+      profiles.every(({detail}) => detail.ambiguityNote === firstAmbiguityNote)
+        ? firstAmbiguityNote
+        : null;
 
   return (
       <section className="game-card result-card" aria-labelledby="result-title">
         <p className="eyebrow">{copy.eyebrow}</p>
         <h1 id="result-title">{copy.title}</h1>
         <p className="result-intro">{copy.body}</p>
-        {exactFish && exactDetail && exactImage ? (
-            <article className="fish-profile" aria-labelledby="fish-name">
-              <figure className="fish-photo">
-                <img src={exactImage.src} alt={exactImage.alt} decoding="async"/>
-                <figcaption>
-                  {exactImage.isPlaceholder ? (
-                      'Für diese Art ist derzeit kein frei lizenziertes Artfoto verfügbar.'
-                  ) : (
-                      <>
-                  Foto:{' '}
-                  <a href={exactImage.sourceUrl} target="_blank" rel="noreferrer">
-                    {exactImage.creator}
-                  </a>
-                  {' · '}
-                  {exactImage.licenseUrl ? (
-                      <a href={exactImage.licenseUrl} target="_blank" rel="noreferrer">
-                        {exactImage.license}
-                      </a>
-                  ) : exactImage.license}
-                      </>
-                  )}
-                </figcaption>
-              </figure>
-              <div className="fish-profile-copy">
-                <h2 id="fish-name">{exactFish.name}</h2>
-                <p className="scientific-name">{exactFish.scientificName}</p>
-                <p className="species-description">{exactDetail.description}</p>
-                <h3>Daran erkennst du die Art</h3>
-                <ul className="characteristics-list">
-                  {exactDetail.characteristics.map((characteristic) => (
-                      <li key={characteristic}>{characteristic}</li>
-                  ))}
-                </ul>
-              </div>
-            </article>
-        ) : snapshot.candidates.length > 0 ? (
-            <ol className="candidate-list" aria-label="Mögliche Fischarten">
-              {snapshot.candidates.map((fish, index) => {
-                const image = imagesByFishId.get(fish.id);
-                return (
-                    <li key={fish.id}>
-                      <span className="candidate-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
-                      {image ? (
-                          <img className="candidate-image" src={image.src} alt="" loading="lazy" decoding="async"/>
-                      ) : null}
-                      <span><strong>{fish.name}</strong><em>{fish.scientificName}</em></span>
-                    </li>
-                );
-              })}
-            </ol>
+        {sharedAmbiguityNote ? (
+            <aside className="diagnostic-note" aria-labelledby="diagnostic-note-title">
+              <strong id="diagnostic-note-title">Warum bleiben beide Arten übrig?</strong>
+              <p>{sharedAmbiguityNote}</p>
+            </aside>
+        ) : null}
+        {profiles.length > 0 ? (
+            <div className="candidate-profile-list" aria-label="Mögliche Fischarten">
+              {profiles.map(({fish, detail, image}, index) => (
+                  <FishProfile
+                      key={fish.id}
+                      fish={fish}
+                      detail={detail}
+                      image={image}
+                      candidatePosition={profiles.length > 1 ? index + 1 : undefined}
+                      candidateCount={profiles.length > 1 ? profiles.length : undefined}
+                      lazyImage={profiles.length > 1 && index > 0}
+                  />
+              ))}
+            </div>
         ) : null}
         <button className="primary-button" type="button" onClick={onReset}>
           Neu starten

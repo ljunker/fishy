@@ -37,6 +37,7 @@ const fishDetailSchema = z.object({
   fishId: z.string().trim().min(1),
   description: z.string().trim().min(1),
   characteristics: z.array(z.string().trim().min(1)).min(2).max(6),
+  ambiguityNote: z.string().trim().min(1).optional(),
 });
 
 const fishImageSchema = z.object({

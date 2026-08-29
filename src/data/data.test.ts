@@ -31,6 +31,15 @@ describe('Fachdaten', () => {
     }
   });
 
+  it('erklärt die nicht beantwortete Kiemenreusen-Unterscheidung von Maifisch und Finte', () => {
+    const notes = ['alosa-alosa', 'twaite-shad'].map(
+        (fishId) => data.details.find((entry) => entry.fishId === fishId)?.ambiguityNote,
+    );
+
+    expect(notes[0]).toMatch(/Kiemenreusendornen/);
+    expect(notes[1]).toBe(notes[0]);
+  });
+
   it('besitzt je Art ein vollständiges binäres Merkmalsprofil', () => {
     const featureIds = data.questions.map((question) => question.feature).sort();
     for (const fish of data.fish) {
@@ -53,6 +62,17 @@ describe('Fachdaten', () => {
       expect(snapshot.answeredCount).toBeLessThanOrEqual(30);
       expect(snapshot.candidates.map((candidate) => candidate.id)).toContain(target.id);
     }
+  });
+
+  it('schließt bei durchgehend unbekannten Merkmalen keine Art aus', () => {
+    const engine = new FishinatorEngine(data.fish, data.questions);
+    let snapshot = engine.start();
+
+    while (snapshot.phase === 'asking') snapshot = engine.answer(null);
+
+    expect(snapshot.answeredCount).toBe(30);
+    expect(snapshot.finishReason).toBe('question-limit');
+    expect(snapshot.candidates).toHaveLength(119);
   });
 
   it('weist nur die fachlich nicht äußerlich trennbaren Profilgruppen aus', () => {
