@@ -1,0 +1,302 @@
+[
+  {
+    "fishId": "perch",
+    "description": "Der Flussbarsch ist ein kompakter, seitlich abgeflachter Raubfisch mit olivgrünen bis gelblichen Flanken. Seine kontrastreichen Bänder und die stachelige erste Rückenflosse machen ihn meist gut erkennbar.",
+    "characteristics": [
+      "fünf bis neun dunkle Querbänder auf den Flanken",
+      "zwei klar getrennte Rückenflossen; die vordere mit Stachelstrahlen",
+      "schwarzer Fleck am hinteren Ende der ersten Rückenflosse",
+      "Bauch-, After- und Schwanzflossen häufig orange bis rot"
+    ]
+  },
+  {
+    "fishId": "zander",
+    "description": "Der Zander wirkt langgestreckt und graugrün bis silbern. Als barschartiger Raubfisch trägt er zwei Rückenflossen und ein großes, bezahntes Maul.",
+    "characteristics": [
+      "langgestreckter, seitlich leicht abgeflachter Körper",
+      "zwei getrennte Rückenflossen; die erste mit kräftigen Stachelstrahlen",
+      "großes Maul mit auffälligen Fangzähnen",
+      "meist verwaschene dunkle Querbänder auf den Flanken"
+    ]
+  },
+  {
+    "fishId": "pike",
+    "description": "Der Hecht ist ein torpedoförmiger Lauerjäger. Die lange, flache Schnauze und die weit nach hinten gerückten Flossen sind seine deutlichsten Kennzeichen.",
+    "characteristics": [
+      "langes, flaches und entenartiges Maul",
+      "zahlreiche scharfe Zähne im großen Maul",
+      "Rücken- und Afterflosse weit hinten, fast gegenüberliegend",
+      "olivgrüne Flanken mit hellen Flecken oder Marmorierung"
+    ]
+  },
+  {
+    "fishId": "eel",
+    "description": "Der Europäische Aal besitzt einen schlangenförmigen Körper mit sehr kleinen, in die Haut eingebetteten Schuppen. Rücken-, Schwanz- und Afterflosse gehen in einen langen Flossensaum über.",
+    "characteristics": [
+      "auffällig schlangenförmiger, runder Körper",
+      "sehr kleine, äußerlich kaum sichtbare Schuppen",
+      "langer zusammenhängender Flossensaum um das Körperende",
+      "keine Bauchflossen"
+    ]
+  },
+  {
+    "fishId": "roach",
+    "description": "Die Plötze ist ein silbriger Karpfenfisch mit mäßig hohem Körper. Rötliche Augen und Flossen helfen bei der Abgrenzung von ähnlichen Weißfischen.",
+    "characteristics": [
+      "silbrige Flanken und graugrüner Rücken",
+      "Iris meist deutlich rötlich",
+      "Bauch- und Afterflossen oft rot bis orange",
+      "endständiges Maul; die Maulspalte zeigt nicht deutlich nach oben"
+    ]
+  },
+  {
+    "fishId": "rudd",
+    "description": "Die Rotfeder ist hochrückiger und oft goldener als die Plötze. Ihr nach oben gerichtetes Maul passt zur Nahrungsaufnahme an der Wasseroberfläche.",
+    "characteristics": [
+      "deutlich oberständiges, nach oben gerichtetes Maul",
+      "kräftig rote Bauch-, After- und Schwanzflossen",
+      "golden bis messingfarben schimmernde Flanken",
+      "Rückenflosse beginnt hinter dem Ansatz der Bauchflossen"
+    ]
+  },
+  {
+    "fishId": "bream",
+    "description": "Der Blei ist ein sehr hochrückiger und stark seitlich abgeflachter Weißfisch. Das kleine, vorstülpbare Maul ist nach unten gerichtet.",
+    "characteristics": [
+      "sehr hoher, scheibenförmig abgeflachter Körper",
+      "kleines unterständiges und vorstülpbares Maul",
+      "auffällig lange Afterflosse",
+      "unbeschuppte Bauchkante zwischen Bauch- und Afterflossen"
+    ]
+  },
+  {
+    "fishId": "white-bream",
+    "description": "Die Güster ähnelt einem kleinen Blei, besitzt aber relativ große Schuppen und Augen. Die Flossenansätze können rötlich gefärbt sein.",
+    "characteristics": [
+      "hochrückiger, silbriger und seitlich abgeflachter Körper",
+      "relativ große Schuppen und großes Auge",
+      "Brust- und Bauchflossen am Ansatz häufig rötlich",
+      "lange Afterflosse und schuppenfreie Bauchkante"
+    ]
+  },
+  {
+    "fishId": "ide",
+    "description": "Der Aland ist ein kräftiger, silbrig bis messingfarben glänzender Karpfenfisch. Erwachsene Tiere zeigen oft orange-rote Bauch- und Afterflossen.",
+    "characteristics": [
+      "kräftiger, mäßig gestreckter Körper",
+      "kleines endständiges Maul",
+      "silbrige bis goldene Flanken",
+      "Bauch- und Afterflossen häufig orange bis rot"
+    ]
+  },
+  {
+    "fishId": "asp",
+    "description": "Der Rapfen ist ein langgestreckter, silbriger Raubfisch aus der Familie der Karpfenfische. Sein großes Maul und der vorspringende Unterkiefer sind besonders markant.",
+    "characteristics": [
+      "langgestreckter, kräftiger und silbriger Körper",
+      "großes endständiges Maul ohne sichtbare Zähne",
+      "Unterkiefer ragt vor und greift in eine Kerbe des Oberkiefers",
+      "tief gegabelte Schwanzflosse"
+    ]
+  },
+  {
+    "fishId": "chub",
+    "description": "Der Döbel ist ein kräftiger Weißfisch mit breitem, stumpfem Kopf. Große, dunkel gerandete Schuppen erzeugen häufig ein netzartiges Muster.",
+    "characteristics": [
+      "breiter, stumpfer Kopf mit großem endständigem Maul",
+      "große Schuppen mit dunkler Randzeichnung",
+      "kräftiger, fast walzenförmiger Körper",
+      "Bauch- und Afterflossen oft orange bis rötlich"
+    ]
+  },
+  {
+    "fishId": "gudgeon",
+    "description": "Der Gründling ist ein kleiner, bodennaher Karpfenfisch. Das unterständige Maul und ein Bartelpaar helfen ihm bei der Nahrungssuche am Grund.",
+    "characteristics": [
+      "ein Bartelpaar an den Mundwinkeln",
+      "unterständiges Maul und abgeflachte Bauchseite",
+      "Reihe dunkler Flecken entlang der Flanken",
+      "relativ große Schuppen und kräftige Brustflossen"
+    ]
+  },
+  {
+    "fishId": "ruffe",
+    "description": "Der Kaulbarsch ist ein kleiner, gedrungener Barschartiger mit stumpfer Schnauze. Rücken und Flossen sind unregelmäßig dunkel gefleckt.",
+    "characteristics": [
+      "zusammenhängende Rückenflosse mit hohem Stachelteil",
+      "unregelmäßige dunkle Flecken auf Körper und Flossen",
+      "stumpfer Kopf mit relativ kleinem Maul",
+      "keine klaren, breiten Querbänder wie beim Flussbarsch"
+    ]
+  },
+  {
+    "fishId": "carp",
+    "description": "Der Karpfen ist ein kräftiger, meist hochrückiger Fisch mit vorstülpbarem Maul. Vier Barteln unterscheiden ihn zuverlässig von Karausche und Giebel.",
+    "characteristics": [
+      "zwei Bartelpaare am Oberkiefer",
+      "lange Rückenflosse mit kräftigem erstem Strahl",
+      "große Schuppen bei der vollständig beschuppten Wild- und Schuppenform",
+      "dickes, vorstülpbares und leicht unterständiges Maul"
+    ]
+  },
+  {
+    "fishId": "tench",
+    "description": "Die Schleie wirkt olivgrün bis bronzefarben und besitzt eine dicke, schleimige Haut. Ihre winzigen Schuppen und roten Augen sind auffällig.",
+    "characteristics": [
+      "sehr kleine, tief in der Haut sitzende Schuppen",
+      "orange-rote Iris",
+      "je ein kurzer Bartfaden an den Mundwinkeln",
+      "abgerundete Flossen und kräftiger Schwanzstiel"
+    ]
+  },
+  {
+    "fishId": "flounder",
+    "description": "Die Flunder ist ein Plattfisch, der auf einer Körperseite lebt. Beim erwachsenen Tier liegen beide Augen gewöhnlich auf der rechten Seite.",
+    "characteristics": [
+      "beide Augen auf derselben Körperseite",
+      "flacher, ovaler bis rautenförmiger Körper",
+      "raue Knochenhöcker entlang der Seitenlinie und am Kopf",
+      "Oberseite olivbraun und oft unregelmäßig gefleckt"
+    ]
+  },
+  {
+    "fishId": "smelt",
+    "description": "Der Stint ist ein schlanker, fast durchscheinend silbriger Wanderfisch. Eine kleine Fettflosse und das große bezahnte Maul trennen ihn von vielen Weißfischen.",
+    "characteristics": [
+      "kleine Fettflosse zwischen Rücken- und Schwanzflosse",
+      "großes Maul mit gut erkennbaren Zähnen",
+      "schlanker, silbriger und leicht durchscheinender Körper",
+      "tief gegabelte Schwanzflosse"
+    ]
+  },
+  {
+    "fishId": "twaite-shad",
+    "description": "Die Finte ist ein heringsartiger Wanderfisch mit silbrigen, hohen Flanken. Hinter dem Kiemendeckel sitzt meist eine Reihe dunkler Flecken.",
+    "characteristics": [
+      "seitlich stark abgeflachter, silbriger Körper",
+      "ein großer dunkler Schulterfleck, dahinter oft weitere kleinere Flecken",
+      "scharfer Schuppenkiel an der Bauchunterseite",
+      "tief gegabelte Schwanzflosse"
+    ]
+  },
+  {
+    "fishId": "three-spined-stickleback",
+    "description": "Der Dreistachlige Stichling ist klein, schlank und teilweise gepanzert. Vor der eigentlichen Rückenflosse stehen drei einzelne Stacheln.",
+    "characteristics": [
+      "drei freie, aufrichtbare Rückenstacheln",
+      "harte Knochenplatten an den Körperseiten",
+      "schmaler Schwanzstiel",
+      "kleines, leicht oberständiges Maul"
+    ]
+  },
+  {
+    "fishId": "round-goby",
+    "description": "Die Schwarzmundgrundel ist eine kräftige, breitköpfige Grundel. Die verwachsenen Bauchflossen bilden eine Saugscheibe.",
+    "characteristics": [
+      "Bauchflossen zu einer runden Saugscheibe verwachsen",
+      "breiter Kopf mit großen, hoch sitzenden Augen",
+      "schwarzer Fleck am hinteren Teil der ersten Rückenflosse",
+      "braun bis grau marmorierter Körper mit zwei Rückenflossen"
+    ]
+  },
+  {
+    "fishId": "common-goby",
+    "description": "Die Strandgrundel ist eine kleine, schlanke Grundel mit sandfarbener Tarnzeichnung. Wie andere Grundeln besitzt sie eine Bauchflossen-Saugscheibe.",
+    "characteristics": [
+      "verwachsene Bauchflossen bilden eine Saugscheibe",
+      "zwei getrennte Rückenflossen",
+      "schlanker, sandbraun bis grauer Körper mit feinen Flecken",
+      "deutlich zierlicherer Kopf als bei der Schwarzmundgrundel"
+    ]
+  },
+  {
+    "fishId": "bitterling",
+    "description": "Der Bitterling ist ein kleiner, hochrückiger Karpfenfisch. Besonders typisch ist der blaugrüne Längsstreifen auf der hinteren Körperhälfte.",
+    "characteristics": [
+      "kleiner, seitlich stark abgeflachter Körper",
+      "blaugrüner dunkler Längsstreifen am Schwanzstiel",
+      "relativ große Schuppen",
+      "kleines endständiges Maul ohne Barteln"
+    ]
+  },
+  {
+    "fishId": "spined-loach",
+    "description": "Der Steinbeißer ist ein schlanker Bodenfisch mit mehreren Reihen dunkler Flecken. Unter jedem Auge sitzt ein kleiner, ausklappbarer Dorn.",
+    "characteristics": [
+      "langgestreckter Körper mit Reihen dunkler Flecken",
+      "drei Bartelpaare um das unterständige Maul",
+      "kleiner zweispitziger Dorn unter jedem Auge",
+      "sehr kleine Schuppen und abgerundete Schwanzflosse"
+    ]
+  },
+  {
+    "fishId": "wels-catfish",
+    "description": "Der Europäische Wels besitzt einen breiten, abgeflachten Kopf und eine schuppenlose Haut. Die sehr lange Afterflosse zieht sich bis nahe an die Schwanzflosse.",
+    "characteristics": [
+      "breiter Kopf mit sehr großem Maul",
+      "zwei lange Oberkieferbarteln und vier kürzere Unterkieferbarteln",
+      "vollständig schuppenlose Haut",
+      "sehr lange Afterflosse und auffällig kleine Rückenflosse"
+    ]
+  },
+  {
+    "fishId": "burbot",
+    "description": "Die Quappe ist der einzige heimische dorschartige Süßwasserfisch. Ihr einzelner Kinnbartel und die marmorierte Zeichnung sind unverwechselbar.",
+    "characteristics": [
+      "genau ein Bartfaden mittig am Kinn",
+      "zwei Rückenflossen; die zweite ist sehr lang",
+      "braun-gelblich marmorierter, langgestreckter Körper",
+      "abgerundete Schwanzflosse und sehr kleine Schuppen"
+    ]
+  },
+  {
+    "fishId": "crucian-carp",
+    "description": "Die Karausche ist ein hochrückiger, bronzefarbener Karpfenfisch ohne Barteln. Ihre Schwanzflosse ist nur flach eingebuchtet oder fast gerundet.",
+    "characteristics": [
+      "hoher, gold- bis bronzefarbener Körper",
+      "keine Barteln an den Mundwinkeln",
+      "lange, nach außen gewölbte Rückenflosse",
+      "Schwanzflosse nur schwach eingebuchtet; Schwanzstiel oft mit dunklem Fleck"
+    ]
+  },
+  {
+    "fishId": "prussian-carp",
+    "description": "Der Giebel ähnelt der Karausche, wirkt aber meist silbergrau. Die Schwanzflosse ist deutlicher gegabelt und die lange Rückenflosse oft leicht nach innen gebogen.",
+    "characteristics": [
+      "hochrückiger, überwiegend silbergrauer Körper",
+      "keine Barteln",
+      "lange Rückenflosse mit kräftigem, gesägtem Hartstrahl",
+      "Schwanzflosse deutlicher eingebuchtet als bei der Karausche"
+    ]
+  },
+  {
+    "fishId": "bleak",
+    "description": "Die Ukelei ist ein schlanker, stark silbernder Oberflächenfisch. Ihr Maul ist nach oben gerichtet und die Bauchkante hinter den Bauchflossen scharf.",
+    "characteristics": [
+      "schlanker Körper mit stark silbrig glänzenden Flanken",
+      "deutlich oberständiges Maul",
+      "lange Afterflosse und scharfe, unbeschuppte Bauchkante",
+      "tief gegabelte Schwanzflosse; Schuppen lösen sich leicht"
+    ]
+  },
+  {
+    "fishId": "sunbleak",
+    "description": "Das Moderlieschen ist ein sehr kleiner, schlanker Oberflächenfisch. Ein dunkler blau schimmernder Seitenstreifen verläuft bis zur Schwanzwurzel.",
+    "characteristics": [
+      "kleiner, schlanker und silbriger Körper",
+      "oberständiges Maul",
+      "dunkelblauer Längsstreifen auf der Körperseite",
+      "unvollständige, nur vorn erkennbare Seitenlinie"
+    ]
+  },
+  {
+    "fishId": "brown-trout",
+    "description": "Die Bachforelle ist eine standorttreue Binnenform der Forelle. Ihre Zeichnung aus dunklen und roten Punkten variiert, die kleine Fettflosse ist jedoch immer vorhanden.",
+    "characteristics": [
+      "kleine Fettflosse zwischen Rücken- und Schwanzflosse",
+      "dunkle und meist auch rote Punkte, häufig mit hellem Hof",
+      "großes Maul; die Maulspalte reicht bis hinter das Auge",
+      "kräftiger, stromlinienförmiger Körper mit meist geradem Schwanzrand"
+    ]
+  }
+]

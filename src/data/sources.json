@@ -1,0 +1,18 @@
+[
+  {
+    "id": "hamburg-red-list-2026",
+    "title": "Rote Liste der Süßwasserfische und Rundmäuler Hamburgs",
+    "publisher": "Freie und Hansestadt Hamburg, BUKEA",
+    "url": "https://dokumente.hamburg.de/resource/blob/1210644/d3b23c6eb673692477cbc627fab904d3/d-rote-liste-fische-2026-data.pdf",
+    "accessedAt": "2026-08-29",
+    "category": "occurrence"
+  },
+  {
+    "id": "gfi-key-2025",
+    "title": "Grafischer Bestimmungsschlüssel für die Süßwasserfische Deutschlands",
+    "publisher": "Gesellschaft für Ichthyologie e.V. / Bulletin of Fish Biology",
+    "url": "https://www.ichthyologie.de/wp-content/uploads/2025/11/Stahl_etal_2025_Grafischer_Bestimmungsschluessel_Bull_Fish_Biol_Suppl.pdf",
+    "accessedAt": "2026-08-29",
+    "category": "diagnostic"
+  }
+]

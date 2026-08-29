@@ -1,0 +1,398 @@
+[
+  {
+    "id": "q-eel-like",
+    "text": "Ist der Körper schlangenförmig?",
+    "feature": "body_eel_like",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-flatfish",
+    "text": "Liegen beide Augen auf derselben Körperseite?",
+    "feature": "eyes_one_side",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-suction-disc",
+    "text": "Sind die Bauchflossen zu einer Saugscheibe verwachsen?",
+    "feature": "pelvic_suction_disc",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-three-spines",
+    "text": "Stehen vor der Rückenflosse drei einzelne Stacheln?",
+    "feature": "three_free_dorsal_spines",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-elongated",
+    "text": "Ist der Körper auffällig lang und schlank?",
+    "feature": "body_very_elongated",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-high-backed",
+    "text": "Ist der Fisch auffällig hochrückig?",
+    "feature": "body_high_backed",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-silvery",
+    "text": "Wirken Körper und Flanken überwiegend silbern?",
+    "feature": "body_silvery",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-olive",
+    "text": "Wirken Rücken und Flanken überwiegend oliv, braun oder goldbraun?",
+    "feature": "body_olive_brown",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-bars",
+    "text": "Hat der Fisch dunkle senkrechte Streifen oder Bänder?",
+    "feature": "vertical_dark_bars",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-spots",
+    "text": "Sind auf dem Körper deutlich dunkle Punkte oder Flecken zu sehen?",
+    "feature": "dark_body_spots",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-red-fins",
+    "text": "Sind mehrere Flossen deutlich rot oder orange gefärbt?",
+    "feature": "reddish_fins",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-red-eye",
+    "text": "Ist die Iris deutlich rötlich?",
+    "feature": "reddish_eye",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-barbels",
+    "text": "Hat der Fisch Bartfäden am Maul?",
+    "feature": "barbels_present",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-large-mouth",
+    "text": "Ist das Maul im Verhältnis zum Kopf auffällig groß?",
+    "feature": "mouth_large",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-teeth",
+    "text": "Sind deutlich einzelne Fangzähne zu erkennen?",
+    "feature": "visible_canine_teeth",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-duckbill",
+    "text": "Ist die Schnauze lang, flach und entenartig?",
+    "feature": "duckbill_snout",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-two-dorsals",
+    "text": "Hat der Fisch zwei deutlich getrennte Rückenflossen?",
+    "feature": "two_separate_dorsal_fins",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-dorsal-back",
+    "text": "Sitzt die Rückenflosse sehr weit hinten am Körper?",
+    "feature": "dorsal_fin_far_back",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-spiny-dorsal",
+    "text": "Hat die Rückenflosse kräftige, gut sichtbare Stachelstrahlen?",
+    "feature": "spiny_dorsal_fin",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-forked-tail",
+    "text": "Ist die Schwanzflosse stark gegabelt?",
+    "feature": "tail_strongly_forked",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-broad-head",
+    "text": "Ist der Kopf auffällig breit und abgeflacht?",
+    "feature": "head_broad_flat",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-long-dorsal",
+    "text": "Bildet die Rückenflosse einen auffällig langen Flossensaum?",
+    "feature": "dorsal_fin_long",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-tiny-scales",
+    "text": "Wirkt der Körper schuppenlos oder sind die Schuppen kaum erkennbar?",
+    "feature": "scales_absent_or_tiny",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-large-scales",
+    "text": "Sind die einzelnen Schuppen auffällig groß und deutlich sichtbar?",
+    "feature": "scales_large",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-upturned-mouth",
+    "text": "Ist die Maulöffnung deutlich nach oben gerichtet?",
+    "feature": "mouth_upturned",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-downturned-mouth",
+    "text": "Ist die Maulöffnung deutlich nach unten gerichtet?",
+    "feature": "mouth_downturned",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-compressed",
+    "text": "Ist der Körper von der Seite gesehen stark zusammengedrückt?",
+    "feature": "body_laterally_compressed",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-dorsal-spot",
+    "text": "Hat die vordere Rückenflosse einen auffälligen schwarzen Fleck?",
+    "feature": "dorsal_black_spot",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-chin-barbel",
+    "text": "Sitzt genau ein einzelner Bartfaden mittig am Kinn?",
+    "feature": "single_chin_barbel",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-adipose-fin",
+    "text": "Gibt es zwischen Rücken- und Schwanzflosse eine kleine Fettflosse?",
+    "feature": "adipose_fin",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-lateral-stripe",
+    "text": "Verläuft ein klarer dunkler Längsstreifen über die Körperseite?",
+    "feature": "dark_lateral_stripe",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-belly-keel",
+    "text": "Ist an der Bauchunterseite eine scharfe, schuppenfreie Kante erkennbar?",
+    "feature": "belly_keel",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-mottled",
+    "text": "Zeigt der Körper ein unregelmäßig marmoriertes Muster?",
+    "feature": "mottled_pattern",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-long-anal",
+    "text": "Ist die Afterflosse auffällig lang?",
+    "feature": "anal_fin_long",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-rounded-tail",
+    "text": "Ist der hintere Rand der Schwanzflosse deutlich gerundet?",
+    "feature": "tail_rounded",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  },
+  {
+    "id": "q-side-plates",
+    "text": "Trägt der Fisch harte Knochenplatten entlang der Körperseiten?",
+    "feature": "bony_side_plates",
+    "sourceRefs": [
+      {
+        "sourceId": "gfi-key-2025",
+        "locator": "S. 6–31, Abschnitte 3.1–3.2"
+      }
+    ]
+  }
+]

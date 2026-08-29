@@ -1,0 +1,302 @@
+[
+  {
+    "fishId": "perch",
+    "src": "./fish/perch.jpg",
+    "alt": "Flussbarsch (Perca fluviatilis)",
+    "creator": "Gilles San Martin",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perca_fluviatilis_-_Perche_commune_-_European_perch_(cropped).jpg",
+    "sourceFile": "Perca_fluviatilis_-_Perche_commune_-_European_perch_(cropped).jpg"
+  },
+  {
+    "fishId": "zander",
+    "src": "./fish/zander.jpg",
+    "alt": "Zander (Sander lucioperca)",
+    "creator": "eLNuko",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sander_lucioperca_1.jpg",
+    "sourceFile": "Sander_lucioperca_1.jpg"
+  },
+  {
+    "fishId": "pike",
+    "src": "./fish/pike.jpg",
+    "alt": "Hecht (Esox lucius)",
+    "creator": "Jik jik",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Esox_lucius_ZOO_1.jpg",
+    "sourceFile": "Esox_lucius_ZOO_1.jpg"
+  },
+  {
+    "fishId": "eel",
+    "src": "./fish/eel.jpg",
+    "alt": "Europäischer Aal (Anguilla anguilla)",
+    "creator": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anguilla_anguilla.jpg",
+    "sourceFile": "Anguilla_anguilla.jpg"
+  },
+  {
+    "fishId": "roach",
+    "src": "./fish/roach.jpg",
+    "alt": "Plötze (Rotauge) (Rutilus rutilus)",
+    "creator": "Scardinius_erythropthalmus1_resize.jpg: Original uploader was Algirdas at lt.wikipedia\nderivative work: George Chernilevsky talk",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rutilus_rutilus_by_Algirdas_cropped.jpg",
+    "sourceFile": "Rutilus_rutilus_by_Algirdas_cropped.jpg"
+  },
+  {
+    "fishId": "rudd",
+    "src": "./fish/rudd.jpg",
+    "alt": "Rotfeder (Scardinius erythrophthalmus)",
+    "creator": "George Chernilevsky",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scardinius_erythropthalmus_2009_G1.jpg",
+    "sourceFile": "Scardinius_erythropthalmus_2009_G1.jpg"
+  },
+  {
+    "fishId": "bream",
+    "src": "./fish/bream.jpg",
+    "alt": "Blei (Brassen) (Abramis brama)",
+    "creator": "Микова Наталия",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carp_bream1.jpg",
+    "sourceFile": "Carp_bream1.jpg"
+  },
+  {
+    "fishId": "white-bream",
+    "src": "./fish/white-bream.jpg",
+    "alt": "Güster (Blicca bjoerkna)",
+    "creator": "Lorenz Seebauer",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blicca_bjoerkna_underwater.jpg",
+    "sourceFile": "Blicca_bjoerkna_underwater.jpg"
+  },
+  {
+    "fishId": "ide",
+    "src": "./fish/ide.jpg",
+    "alt": "Aland (Leuciscus idus)",
+    "creator": "Viridiflavus",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:LeuciscusIdusWindeIde56cm_21-4-2009_16-46-58.JPG",
+    "sourceFile": "LeuciscusIdusWindeIde56cm_21-4-2009_16-46-58.JPG"
+  },
+  {
+    "fishId": "asp",
+    "src": "./fish/asp.jpg",
+    "alt": "Rapfen (Leuciscus aspius)",
+    "creator": "Jenny Glans",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aspius_aspius.jpg",
+    "sourceFile": "Aspius_aspius.jpg"
+  },
+  {
+    "fishId": "chub",
+    "src": "./fish/chub.jpg",
+    "alt": "Döbel (Squalius cephalus)",
+    "creator": "Karelj",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Squalius_cephalus_Prague_Vltava_2.jpg",
+    "sourceFile": "Squalius_cephalus_Prague_Vltava_2.jpg"
+  },
+  {
+    "fishId": "gudgeon",
+    "src": "./fish/gudgeon.jpg",
+    "alt": "Gründling (Gobio gobio)",
+    "creator": "Viridiflavus at Dutch Wikipedia\n\n(Original text: Piet Spaans)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Riviergrondel.jpg",
+    "sourceFile": "Riviergrondel.jpg"
+  },
+  {
+    "fishId": "ruffe",
+    "src": "./fish/ruffe.jpg",
+    "alt": "Kaulbarsch (Gymnocephalus cernua)",
+    "creator": "Tiit Hunt",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gymnocephalus_cernuus_P%C3%A4rnu_River_Estonia_2010-01-06.jpg",
+    "sourceFile": "Gymnocephalus_cernuus_Pärnu_River_Estonia_2010-01-06.jpg"
+  },
+  {
+    "fishId": "carp",
+    "src": "./fish/carp.jpg",
+    "alt": "Karpfen (Cyprinus carpio)",
+    "creator": "George Chernilevsky",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cyprinus_carpio_2008_G1_(cropped).jpg",
+    "sourceFile": "Cyprinus_carpio_2008_G1_(cropped).jpg"
+  },
+  {
+    "fishId": "tench",
+    "src": "./fish/tench.jpg",
+    "alt": "Schleie (Tinca tinca)",
+    "creator": "Mattia Nocciola",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tinca_tinca_Natural_History_Museum_University_of_Pisa.jpg",
+    "sourceFile": "Tinca_tinca_Natural_History_Museum_University_of_Pisa.jpg"
+  },
+  {
+    "fishId": "flounder",
+    "src": "./fish/flounder.jpg",
+    "alt": "Flunder (Platichthys flesus)",
+    "creator": "Hans Hillewaert",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platichthys_flesus_1.jpg",
+    "sourceFile": "Platichthys_flesus_1.jpg"
+  },
+  {
+    "fishId": "smelt",
+    "src": "./fish/smelt.jpg",
+    "alt": "Stint (Osmerus eperlanus)",
+    "creator": "WHell at German Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stint_Portrait-kl.jpg",
+    "sourceFile": "Stint_Portrait-kl.jpg"
+  },
+  {
+    "fishId": "twaite-shad",
+    "src": "./fish/twaite-shad.jpg",
+    "alt": "Finte (Alosa fallax)",
+    "creator": "Hans Hillewaert",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alosa_fallax.jpg",
+    "sourceFile": "Alosa_fallax.jpg"
+  },
+  {
+    "fishId": "three-spined-stickleback",
+    "src": "./fish/three-spined-stickleback.jpg",
+    "alt": "Dreistachliger Stichling (Gasterosteus aculeatus)",
+    "creator": "Lorenz Seebauer",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dreistachliger_Stichling_unterwasser.jpg",
+    "sourceFile": "Dreistachliger_Stichling_unterwasser.jpg"
+  },
+  {
+    "fishId": "round-goby",
+    "src": "./fish/round-goby.jpg",
+    "alt": "Schwarzmundgrundel (Neogobius melanostomus)",
+    "creator": "Peter van der Sluijs",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_large_neogobius_melanostomus.jpg",
+    "sourceFile": "A_large_neogobius_melanostomus.jpg"
+  },
+  {
+    "fishId": "common-goby",
+    "src": "./fish/common-goby.jpg",
+    "alt": "Strandgrundel (Pomatoschistus microps)",
+    "creator": "Ove Glenjen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:046-011_Pomatoschistus_microps_(cropped).JPG",
+    "sourceFile": "046-011_Pomatoschistus_microps_(cropped).JPG"
+  },
+  {
+    "fishId": "bitterling",
+    "src": "./fish/bitterling.jpg",
+    "alt": "Bitterling (Rhodeus amarus)",
+    "creator": "George Chernilevsky",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhodeus_amarus_2008_G1.jpg",
+    "sourceFile": "Rhodeus_amarus_2008_G1.jpg"
+  },
+  {
+    "fishId": "spined-loach",
+    "src": "./fish/spined-loach.jpg",
+    "alt": "Steinbeißer (Cobitis taenia)",
+    "creator": "J.C. Harf (User Wiki-Harfus on de.wikipedia)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steinbeisser_001.jpg",
+    "sourceFile": "Steinbeisser_001.jpg"
+  },
+  {
+    "fishId": "wels-catfish",
+    "src": "./fish/wels-catfish.jpg",
+    "alt": "Europäischer Wels (Silurus glanis)",
+    "creator": "Dieter Florian (To contact the author, ask the uploader or take a look at tauchshop-florian.de.)",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silurus_glanis_02.jpg",
+    "sourceFile": "Silurus_glanis_02.jpg"
+  },
+  {
+    "fishId": "burbot",
+    "src": "./fish/burbot.jpg",
+    "alt": "Quappe (Lota lota)",
+    "creator": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tr%C3%BCsche_Walchensee.jpg",
+    "sourceFile": "Trüsche_Walchensee.jpg"
+  },
+  {
+    "fishId": "crucian-carp",
+    "src": "./fish/crucian-carp.jpg",
+    "alt": "Karausche (Carassius carassius)",
+    "creator": "Viridiflavus",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CarassiusCarassius8.JPG",
+    "sourceFile": "CarassiusCarassius8.JPG"
+  },
+  {
+    "fishId": "prussian-carp",
+    "src": "./fish/prussian-carp.jpg",
+    "alt": "Giebel (Carassius gibelio)",
+    "creator": "George Chernilevsky",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carassius_gibelio_2008_G1.jpg",
+    "sourceFile": "Carassius_gibelio_2008_G1.jpg"
+  },
+  {
+    "fishId": "bleak",
+    "src": "./fish/bleak.jpg",
+    "alt": "Ukelei (Alburnus alburnus)",
+    "creator": "Piet Spaans",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AlburnusAlburnus1.JPG",
+    "sourceFile": "AlburnusAlburnus1.JPG"
+  },
+  {
+    "fishId": "sunbleak",
+    "src": "./fish/sunbleak.jpg",
+    "alt": "Moderlieschen (Leucaspius delineatus)",
+    "creator": "Viridiflavus",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:LeucaspiusDelineatusMale.JPG",
+    "sourceFile": "LeucaspiusDelineatusMale.JPG"
+  },
+  {
+    "fishId": "brown-trout",
+    "src": "./fish/brown-trout.jpg",
+    "alt": "Bachforelle (Salmo trutta)",
+    "creator": "USFWS Mountain Prairie",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brown_Trout_(Salmo_trutta)_(53678765394).jpg",
+    "sourceFile": "Brown_Trout_(Salmo_trutta)_(53678765394).jpg"
+  }
+]
