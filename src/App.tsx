@@ -3,6 +3,7 @@ import {useRegisterSW} from 'virtual:pwa-register/react';
 import {loadFishinatorData} from './data';
 import {DEFAULT_MAX_QUESTIONS, FishinatorEngine,} from './engine/FishinatorEngine';
 import type {Answer, EngineSnapshot, Fish, FishDetail, FishImage, FishinatorData,} from './models/types';
+import {sortProfilesByFrequency} from './resultSorting';
 
 type DataResult =
     | { data: FishinatorData; error: null }
@@ -269,11 +270,11 @@ function ResultScreen({
 }) {
   if (!snapshot.finishReason) return null;
   const copy = resultCopy[snapshot.finishReason];
-  const profiles = snapshot.candidates.flatMap((fish) => {
+  const profiles = sortProfilesByFrequency(snapshot.candidates.flatMap((fish) => {
     const detail = detailsByFishId.get(fish.id);
     const image = imagesByFishId.get(fish.id);
     return detail && image ? [{fish, detail, image}] : [];
-  });
+  }));
   const firstAmbiguityNote = profiles[0]?.detail.ambiguityNote;
   const sharedAmbiguityNote =
       profiles.length > 1 &&
